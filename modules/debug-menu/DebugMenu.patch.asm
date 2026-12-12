@@ -154,7 +154,7 @@ GlobalInputHandler! {
     ; === CLEANUP (shared by all exit paths) ===
 
   gi_cleanup_16:
-    JSL $@vram_buffer_clear.ClearVramBufferPartial
+    JSL $@vram_buffer_clear.ClearBg3TilemapBuffer_PreserveHud
     SEP #$20
 
   gi_cleanup_8:

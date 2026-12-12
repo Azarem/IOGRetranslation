@@ -2,244 +2,244 @@
 ?INCLUDE 'scene_actors'
 
 
-scene_event_0C8200_value! `TEST MAP`
-scene_event_0C821F_value! ``
-scene_event_0C8221_value! `South Cape`
-scene_event_0C8325_value! `Coastal Cave`
-scene_event_0C835E_value! `[NAM:4]'s House`
-scene_event_0C8390_value! `[NAM:3]'s House`
-scene_event_0C83C9_value! `[NAM:5]'s House`
-scene_event_0C83FB_value! `[NAM:0]'s House`
-scene_event_0C845E_value! ``
-scene_event_0C8483_value! `Church`
-scene_event_0C84BC_value! ``
-scene_event_0C84DA_value! `Edward Castle`
-scene_event_0C8612_value! `Edward Castle Prison`
-scene_event_0C867A_value! ``
-scene_event_0C86AC_value! `Underground Aqueduct`
-scene_event_0C875C_value! ``
-scene_event_0C8847_value! ``
-scene_event_0C8935_value! ``
-scene_event_0C894C_value! ``
-scene_event_0C8986_value! ``
-scene_event_0C8AA9_value! ``
-scene_event_0C8AC7_value! ``
-scene_event_0C8AD7_value! `Village of the Itory Clan`
-scene_event_0C8B64_value! ``
-scene_event_0C8B7B_value! `[NAM:2]'s House`
-scene_event_0C8BA0_value! ``
-scene_event_0C8BBE_value! ``
-scene_event_0C8BDC_value! `Moon Race's Habitat`
-scene_event_0C8C33_value! ``
-scene_event_0C8C87_value! `Entrance to Incan Ruins`
-scene_event_0C8CC4_value! `Larai Cliff`
-scene_event_0C8D85_value! ``
-scene_event_0C8DBF_value! ``
-scene_event_0C8E16_value! ``
-scene_event_0C8E75_value! ``
-scene_event_0C8F57_value! ``
-scene_event_0C9029_value! ``
-scene_event_0C90D5_value! ``
-scene_event_0C90F3_value! ``
-scene_event_0C91A0_value! ``
-scene_event_0C9242_value! ``
-scene_event_0C92F2_value! ``
-scene_event_0C935F_value! ``
-scene_event_0C938D_value! ``
-scene_event_0C93B2_value! ``
-scene_event_0C9401_value! ``
-scene_event_0C945E_value! ``
-scene_event_0C94B4_value! ``
-scene_event_0C94F5_value! ``
-scene_event_0C951A_value! ``
-scene_event_0C954D_value! ``
-scene_event_0C9572_value! `Flower Capital [NAM:12]`
-scene_event_0C9699_value! ``
-scene_event_0C96B7_value! ``
-scene_event_0C96D5_value! `Forced Labor Camp`
-scene_event_0C970B_value! ``
-scene_event_0C9729_value! ``
-scene_event_0C9747_value! ``
-scene_event_0C9773_value! ``
-scene_event_0C97AD_value! ``
-scene_event_0C97D2_value! ``
-scene_event_0C97F0_value! `Slave Market`
-scene_event_0C9836_value! ``
-scene_event_0C98B7_value! `Diamond Mine`
-scene_event_0C991A_value! ``
-scene_event_0C9A41_value! ``
-scene_event_0C9A95_value! ``
-scene_event_0C9B39_value! ``
-scene_event_0C9B57_value! ``
-scene_event_0C9B8A_value! ``
-scene_event_0C9BA1_value! `Corpse Storehouse`
-scene_event_0C9BF4_value! ``
-scene_event_0C9C5C_value! ``
-scene_event_0C9C81_value! `Neil's Cottage`
-scene_event_0C9CE1_value! ``
-scene_event_0C9CF1_value! `Nazca Plain`
-scene_event_0C9D45_value! `Mid-air Garden`
-scene_event_0C9DB3_value! `Mid-air Garden`
-scene_event_0C9E92_value! `Inverse of Garden`
-scene_event_0C9F53_value! `Mid-air Garden`
-scene_event_0CA01A_value! `Inverse of Garden`
-scene_event_0CA0CB_value! `Mid-air Garden`
-scene_event_0CA192_value! `Inverse of Garden`
-scene_event_0CA247_value! `Mid-air Garden`
-scene_event_0CA335_value! `Inverse of Garden`
-scene_event_0CA43B_value! ``
-scene_event_0CA4F5_value! ``
-scene_event_0CA50C_value! ``
-scene_event_0CA554_value! ``
-scene_event_0CA55D_value! ``
-scene_event_0CA5D6_value! ``
-scene_event_0CA610_value! ``
-scene_event_0CA6E6_value! ``
-scene_event_0CA704_value! ``
-scene_event_0CA71B_value! `Continent of Mu`
-scene_event_0CA7ED_value! ``
-scene_event_0CA934_value! ``
-scene_event_0CAA7B_value! ``
-scene_event_0CAB28_value! `Prayer Room`
-scene_event_0CAB4B_value! ``
-scene_event_0CABD4_value! ``
-scene_event_0CACC3_value! ``
-scene_event_0CACEF_value! ``
-scene_event_0CAD42_value! `Undersea Tunnel`
-scene_event_0CAD99_value! ``
-scene_event_0CADE1_value! ``
-scene_event_0CAE1B_value! `Fallen Angels' Village`
-scene_event_0CAEB6_value! ``
-scene_event_0CAF6E_value! ``
-scene_event_0CB04B_value! ``
-scene_event_0CB13E_value! ``
-scene_event_0CB1AE_value! ``
-scene_event_0CB258_value! `Passageway of Wind`
-scene_event_0CB29E_value! ``
-scene_event_0CB355_value! ``
-scene_event_0CB388_value! ``
-scene_event_0CB3AD_value! ``
-scene_event_0CB41F_value! `Floating City Watermia`
-scene_event_0CB572_value! ``
-scene_event_0CB5AC_value! ``
-scene_event_0CB5D1_value! `Gambling House`
-scene_event_0CB62D_value! ``
-scene_event_0CB64B_value! ``
-scene_event_0CB670_value! ``
-scene_event_0CB695_value! ``
-scene_event_0CB6C1_value! `Great Wall of China`
-scene_event_0CB845_value! ``
-scene_event_0CB966_value! ``
-scene_event_0CB97D_value! ``
-scene_event_0CBB18_value! ``
-scene_event_0CBB87_value! ``
-scene_event_0CBC3B_value! ``
-scene_event_0CBD0A_value! ``
-scene_event_0CBD1A_value! ``
-scene_event_0CBD41_value! ``
-scene_event_0CBD5F_value! ``
-scene_event_0CBD76_value! ``
-scene_event_0CBD86_value! ``
-scene_event_0CBDAB_value! ``
-scene_event_0CBDBB_value! ``
-scene_event_0CBDC4_value! `[NAM:13] Euro`
-scene_event_0CBF65_value! ``
-scene_event_0CBF8A_value! ``
-scene_event_0CBFA8_value! `Reuleck Corporation`
-scene_event_0CBFD6_value! `Reuleck Mansion`
-scene_event_0CC012_value! `Guest Room`
-scene_event_0CC048_value! ``
-scene_event_0CC07B_value! ``
-scene_event_0CC099_value! ``
-scene_event_0CC0BE_value! ``
-scene_event_0CC0EA_value! ``
-scene_event_0CC108_value! ``
-scene_event_0CC12D_value! `Chapel`
-scene_event_0CC18A_value! ``
-scene_event_0CC18C_value! `Mountain's Holy Ground`
-scene_event_0CC21C_value! ``
-scene_event_0CC335_value! ``
-scene_event_0CC3DF_value! ``
-scene_event_0CC4F7_value! ``
-scene_event_0CC5F8_value! ``
-scene_event_0CC703_value! ``
-scene_event_0CC7A1_value! ``
-scene_event_0CC9A3_value! ``
-scene_event_0CCA02_value! ``
-scene_event_0CCA19_value! ``
-scene_event_0CCAAE_value! ``
-scene_event_0CCADA_value! ``
-scene_event_0CCB1B_value! `Angkor Wat Entrance`
-scene_event_0CCBD8_value! `Outer Circle Pathway`
-scene_event_0CCCA5_value! ``
-scene_event_0CCD26_value! ``
-scene_event_0CCD83_value! ``
-scene_event_0CCDD7_value! ``
-scene_event_0CCE7B_value! `Courtyard`
-scene_event_0CD005_value! `Inner Circle Pathway`
-scene_event_0CD092_value! ``
-scene_event_0CD0DF_value! ``
-scene_event_0CD137_value! `Path to Main Shrine`
-scene_event_0CD197_value! `Main Shrine 1F`
-scene_event_0CD1F4_value! `Main Shrine 2F`
-scene_event_0CD29A_value! `Main Shrine 3F`
-scene_event_0CD339_value! `Main Shrine 4F`
-scene_event_0CD392_value! ``
-scene_event_0CD3A9_value! ``
-scene_event_0CD3B2_value! `Desert Town Dao`
-scene_event_0CD454_value! ``
-scene_event_0CD479_value! ``
-scene_event_0CD4B3_value! ``
-scene_event_0CD4D1_value! ``
-scene_event_0CD4FD_value! ``
-scene_event_0CD51B_value! ``
-scene_event_0CD539_value! `Pyramid`
-scene_event_0CD58C_value! ``
-scene_event_0CD5C6_value! ``
-scene_event_0CD650_value! ``
-scene_event_0CD6F3_value! ``
-scene_event_0CD752_value! ``
-scene_event_0CD81B_value! ``
-scene_event_0CD8F1_value! ``
-scene_event_0CD9A1_value! ``
-scene_event_0CDA80_value! ``
-scene_event_0CDB4B_value! ``
-scene_event_0CDC1E_value! ``
-scene_event_0CDCFD_value! ``
-scene_event_0CDE4F_value! ``
-scene_event_0CDF3C_value! ``
-scene_event_0CDF76_value! ``
-scene_event_0CDFBF_value! ``
-scene_event_0CE010_value! ``
-scene_event_0CE027_value! ``
-scene_event_0CE04C_value! ``
-scene_event_0CE09B_value! ``
-scene_event_0CE0EA_value! ``
-scene_event_0CE116_value! ``
-scene_event_0CE134_value! ``
-scene_event_0CE16E_value! ``
-scene_event_0CE193_value! ``
-scene_event_0CE1AA_value! ``
-scene_event_0CE1DD_value! `Dark Space`
-scene_event_0CE202_value! ``
-scene_event_0CE212_value! ``
-scene_event_0CE224_value! ``
-scene_event_0CE3A6_value! ``
-scene_event_0CE3CD_value! `Dark Space`
-scene_event_0CE3EB_value! `Dark Space`
-scene_event_0CE409_value! `Dark Space`
-scene_event_0CE427_value! `Dark Space`
-scene_event_0CE445_value! `Dark Space`
-scene_event_0CE463_value! ``
-scene_event_0CE46C_value! ``
-scene_event_0CE48C_value! ``
-scene_event_0CE4AC_value! ``
-scene_event_0CE4D5_value! ``
-scene_event_0CE4F5_value! ``
-scene_event_0CE538_value! `Demon Palace`
-scene_event_0CE55B_value! ``
-scene_event_0CE564_value! ``
-scene_event_0CE56D_value! ``
-scene_event_0CE57D_value! ``
-scene_event_0CE5A9_value! ``
-scene_event_0CE5B2_value! ``
+scene_default_actors_value! `TEST MAP`
+scene_00_actors_value! ``
+scene_01_actors_value! `South Cape`
+scene_02_actors_value! `Coastal Cave`
+scene_03_actors_value! `[NAM:4]'s House`
+scene_04_actors_value! `[NAM:3]'s House`
+scene_05_actors_value! `[NAM:5]'s House`
+scene_06_actors_value! `[NAM:0]'s House`
+scene_07_actors_value! ``
+scene_08_actors_value! `Church`
+scene_09_actors_value! ``
+scene_0A_actors_value! `Edward Castle`
+scene_0B_actors_value! `Edward Castle Prison`
+scene_0C_actors_value! ``
+scene_0D_actors_value! `Underground Aqueduct`
+scene_0E_actors_value! ``
+scene_0F_actors_value! ``
+scene_10_actors_value! ``
+scene_11_actors_value! ``
+scene_12_actors_value! ``
+scene_13_actors_value! ``
+scene_14_actors_value! ``
+scene_15_actors_value! `Village of the Itory Clan`
+scene_16_actors_value! ``
+scene_17_actors_value! `[NAM:2]'s House`
+scene_18_actors_value! ``
+scene_19_actors_value! ``
+scene_1A_actors_value! `Moon Race's Habitat`
+scene_1B_actors_value! ``
+scene_1C_actors_value! `Entrance to Incan Ruins`
+scene_1D_actors_value! `Larai Cliff`
+scene_1E_actors_value! ``
+scene_1F_actors_value! ``
+scene_20_actors_value! ``
+scene_21_actors_value! ``
+scene_22_actors_value! ``
+scene_23_actors_value! ``
+scene_24_actors_value! ``
+scene_25_actors_value! ``
+scene_26_actors_value! ``
+scene_27_actors_value! ``
+scene_28_actors_value! ``
+scene_29_actors_value! ``
+scene_2A_actors_value! ``
+scene_2B_actors_value! ``
+scene_2C_actors_value! ``
+scene_2D_actors_value! ``
+scene_2E_actors_value! ``
+scene_2F_actors_value! ``
+scene_30_actors_value! ``
+scene_31_actors_value! ``
+scene_32_actors_value! `Flower Capital [NAM:12]`
+scene_33_actors_value! ``
+scene_34_actors_value! ``
+scene_35_actors_value! `Forced Labor Camp`
+scene_36_actors_value! ``
+scene_37_actors_value! ``
+scene_38_actors_value! ``
+scene_39_actors_value! ``
+scene_3A_actors_value! ``
+scene_3B_actors_value! ``
+scene_3C_actors_value! `Slave Market`
+scene_3D_actors_value! ``
+scene_3E_actors_value! `Diamond Mine`
+scene_3F_actors_value! ``
+scene_40_actors_value! ``
+scene_41_actors_value! ``
+scene_42_actors_value! ``
+scene_43_actors_value! ``
+scene_44_actors_value! ``
+scene_45_actors_value! `Corpse Storehouse`
+scene_46_actors_value! ``
+scene_47_actors_value! ``
+scene_49_actors_value! `Neil's Cottage`
+scene_4A_actors_value! ``
+scene_4B_actors_value! `Nazca Plain`
+scene_4C_actors_value! `Mid-air Garden`
+scene_4D_actors_value! `Mid-air Garden`
+scene_4E_actors_value! `Inverse of Garden`
+scene_4F_actors_value! `Mid-air Garden`
+scene_50_actors_value! `Inverse of Garden`
+scene_51_actors_value! `Mid-air Garden`
+scene_52_actors_value! `Inverse of Garden`
+scene_53_actors_value! `Mid-air Garden`
+scene_54_actors_value! `Inverse of Garden`
+scene_55_actors_value! ``
+scene_56_actors_value! ``
+scene_58_actors_value! ``
+scene_59_actors_value! ``
+scene_5A_actors_value! ``
+scene_5B_actors_value! ``
+scene_5C_actors_value! ``
+scene_5D_actors_value! ``
+scene_5E_actors_value! ``
+scene_5F_actors_value! `Continent of Mu`
+scene_60_actors_value! ``
+scene_61_actors_value! ``
+scene_62_actors_value! ``
+scene_63_actors_value! `Prayer Room`
+scene_64_actors_value! ``
+scene_65_actors_value! ``
+scene_66_actors_value! ``
+scene_67_actors_value! ``
+scene_68_actors_value! `Undersea Tunnel`
+scene_69_actors_value! ``
+scene_6A_actors_value! ``
+scene_6B_actors_value! `Fallen Angels' Village`
+scene_6C_actors_value! ``
+scene_6D_actors_value! ``
+scene_6E_actors_value! ``
+scene_6F_actors_value! ``
+scene_70_actors_value! ``
+scene_71_actors_value! `Passageway of Wind`
+scene_72_actors_value! ``
+scene_73_actors_value! ``
+scene_74_actors_value! ``
+scene_75_actors_value! ``
+scene_78_actors_value! `Floating City Watermia`
+scene_79_actors_value! ``
+scene_7A_actors_value! ``
+scene_7B_actors_value! `Gambling House`
+scene_7C_actors_value! ``
+scene_7D_actors_value! ``
+scene_7E_actors_value! ``
+scene_7F_actors_value! ``
+scene_82_actors_value! `Great Wall of China`
+scene_83_actors_value! ``
+scene_84_actors_value! ``
+scene_85_actors_value! ``
+scene_86_actors_value! ``
+scene_87_actors_value! ``
+scene_88_actors_value! ``
+scene_89_actors_value! ``
+scene_8A_actors_value! ``
+scene_8B_actors_value! ``
+scene_8C_actors_value! ``
+scene_8D_actors_value! ``
+scene_8E_actors_value! ``
+scene_8F_actors_value! ``
+scene_90_actors_value! ``
+scene_91_actors_value! `[NAM:13] Euro`
+scene_92_actors_value! ``
+scene_93_actors_value! ``
+scene_94_actors_value! `Reuleck Corporation`
+scene_95_actors_value! `Reuleck Mansion`
+scene_96_actors_value! `Guest Room`
+scene_97_actors_value! ``
+scene_98_actors_value! ``
+scene_99_actors_value! ``
+scene_9A_actors_value! ``
+scene_9B_actors_value! ``
+scene_9C_actors_value! ``
+scene_9D_actors_value! `Chapel`
+scene_9F_actors_value! ``
+scene_A0_actors_value! `Mountain's Holy Ground`
+scene_A1_actors_value! ``
+scene_A2_actors_value! ``
+scene_A3_actors_value! ``
+scene_A4_actors_value! ``
+scene_A5_actors_value! ``
+scene_A6_actors_value! ``
+scene_A7_actors_value! ``
+scene_A8_actors_value! ``
+scene_A9_actors_value! ``
+scene_AC_actors_value! ``
+scene_AD_actors_value! ``
+scene_AE_actors_value! ``
+scene_B0_actors_value! `Angkor Wat Entrance`
+scene_B1_actors_value! `Outer Circle Pathway`
+scene_B2_actors_value! ``
+scene_B3_actors_value! ``
+scene_B4_actors_value! ``
+scene_B5_actors_value! ``
+scene_B6_actors_value! `Courtyard`
+scene_B7_actors_value! `Inner Circle Pathway`
+scene_B8_actors_value! ``
+scene_B9_actors_value! ``
+scene_BA_actors_value! `Path to Main Shrine`
+scene_BB_actors_value! `Main Shrine 1F`
+scene_BC_actors_value! `Main Shrine 2F`
+scene_BD_actors_value! `Main Shrine 3F`
+scene_BE_actors_value! `Main Shrine 4F`
+scene_BF_actors_value! ``
+scene_C0_actors_value! ``
+scene_C3_actors_value! `Desert Town Dao`
+scene_C4_actors_value! ``
+scene_C5_actors_value! ``
+scene_C6_actors_value! ``
+scene_C7_actors_value! ``
+scene_C8_actors_value! ``
+scene_C9_actors_value! ``
+scene_CC_actors_value! `Pyramid`
+scene_CD_actors_value! ``
+scene_CE_actors_value! ``
+scene_CF_actors_value! ``
+scene_D0_actors_value! ``
+scene_D1_actors_value! ``
+scene_D2_actors_value! ``
+scene_D3_actors_value! ``
+scene_D4_actors_value! ``
+scene_D5_actors_value! ``
+scene_D6_actors_value! ``
+scene_D7_actors_value! ``
+scene_D8_actors_value! ``
+scene_D9_actors_value! ``
+scene_DA_actors_value! ``
+scene_DB_actors_value! ``
+scene_DD_actors_value! ``
+scene_DC_actors_value! ``
+scene_DE_actors_value! ``
+scene_DF_actors_value! ``
+scene_E0_actors_value! ``
+scene_E1_actors_value! ``
+scene_E2_actors_value! ``
+scene_E3_actors_value! ``
+scene_E4_actors_value! ``
+scene_E5_actors_value! ``
+scene_F7_actors_value! ``
+scene_E6_actors_value! `Dark Space`
+scene_E7_actors_value! ``
+scene_E8_actors_value! ``
+scene_E9_actors_value! ``
+scene_EA_actors_value! ``
+scene_EB_actors_value! `Dark Space`
+scene_EC_actors_value! `Dark Space`
+scene_ED_actors_value! `Dark Space`
+scene_EE_actors_value! `Dark Space`
+scene_EF_actors_value! `Dark Space`
+scene_F0_actors_value! ``
+scene_F2_actors_value! ``
+scene_F3_actors_value! ``
+scene_F4_actors_value! ``
+scene_F5_actors_value! ``
+scene_F6_actors_value! ``
+scene_F1_actors_value! `Demon Palace`
+scene_FA_actors_value! ``
+scene_FB_actors_value! ``
+scene_FC_actors_value! ``
+scene_FD_actors_value! ``
+scene_FE_actors_value! ``
+scene_FF_actors_value! ``

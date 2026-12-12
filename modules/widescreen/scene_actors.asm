@@ -50,8 +50,8 @@
 ?INCLUDE 'awB1_goldcap'
 ?INCLUDE 'awB1_gorgon'
 ?INCLUDE 'awB1_wall_walker'
-?INCLUDE 'awB2_stair_climb'
-?INCLUDE 'awB3_vine_reveal'
+?INCLUDE 'awB2_slider_glide_trigger'
+?INCLUDE 'awB3_ledge_jump_trigger'
 ?INCLUDE 'awB4_snake_pit_entry'
 ?INCLUDE 'awB4_snake_pit_fx'
 ?INCLUDE 'awB6_bones'
@@ -216,7 +216,7 @@
 ?INCLUDE 'eu9D_altar'
 ?INCLUDE 'eu9D_bones'
 ?INCLUDE 'eu9D_slaves'
-?INCLUDE 'floor_button'
+?INCLUDE 'hit_switch'
 ?INCLUDE 'fr32_alley_guard'
 ?INCLUDE 'fr32_bg_sprite_a'
 ?INCLUDE 'fr32_bg_sprite_b'
@@ -444,7 +444,7 @@
 ?INCLUDE 'pyCD_kara'
 ?INCLUDE 'pyCD_puzzle'
 ?INCLUDE 'pyCE_tuts'
-?INCLUDE 'pyD0_breakable_wall'
+?INCLUDE 'pyD0_ledge_jump_trigger'
 ?INCLUDE 'pyD2_haunt'
 ?INCLUDE 'pyD4_falling_orb'
 ?INCLUDE 'pyD6_vader_barrier_lower'
@@ -572,7 +572,7 @@
 ?INCLUDE 'slider_glide'
 ?INCLUDE 'statue_inventory_reward'
 ?INCLUDE 'town_door'
-?INCLUDE 'visual_effect_pipeline'
+?INCLUDE 'layer1_scroll_actors'
 ?INCLUDE 'wa78_centipede_man'
 ?INCLUDE 'wa78_children'
 ?INCLUDE 'wa78_crazy_man'
@@ -607,274 +607,274 @@
 ---------------------------------------------
 
 scene_actors [
-  &scene_event_0C821F   ;00
-  &scene_event_0C8221   ;01
-  &scene_event_0C8325   ;02
-  &scene_event_0C835E   ;03
-  &scene_event_0C8390   ;04
-  &scene_event_0C83C9   ;05
-  &scene_event_0C83FB   ;06
-  &scene_event_0C845E   ;07
-  &scene_event_0C8483   ;08
-  &scene_event_0C84BC   ;09
-  &scene_event_0C84DA   ;0A
-  &scene_event_0C8612   ;0B
-  &scene_event_0C867A   ;0C
-  &scene_event_0C86AC   ;0D
-  &scene_event_0C875C   ;0E
-  &scene_event_0C8847   ;0F
-  &scene_event_0C8935   ;10
-  &scene_event_0C894C   ;11
-  &scene_event_0C8986   ;12
-  &scene_event_0C8AA9   ;13
-  &scene_event_0C8AC7   ;14
-  &scene_event_0C8AD7   ;15
-  &scene_event_0C8B64   ;16
-  &scene_event_0C8B7B   ;17
-  &scene_event_0C8BA0   ;18
-  &scene_event_0C8BBE   ;19
-  &scene_event_0C8BDC   ;1A
-  &scene_event_0C8C33   ;1B
-  &scene_event_0C8C87   ;1C
-  &scene_event_0C8CC4   ;1D
-  &scene_event_0C8D85   ;1E
-  &scene_event_0C8DBF   ;1F
-  &scene_event_0C8E16   ;20
-  &scene_event_0C8E75   ;21
-  &scene_event_0C8F57   ;22
-  &scene_event_0C9029   ;23
-  &scene_event_0C90D5   ;24
-  &scene_event_0C90F3   ;25
-  &scene_event_0C91A0   ;26
-  &scene_event_0C9242   ;27
-  &scene_event_0C92F2   ;28
-  &scene_event_0C935F   ;29
-  &scene_event_0C938D   ;2A
-  &scene_event_0C93B2   ;2B
-  &scene_event_0C9401   ;2C
-  &scene_event_0C945E   ;2D
-  &scene_event_0C94B4   ;2E
-  &scene_event_0C94F5   ;2F
-  &scene_event_0C951A   ;30
-  &scene_event_0C954D   ;31
-  &scene_event_0C9572   ;32
-  &scene_event_0C9699   ;33
-  &scene_event_0C96B7   ;34
-  &scene_event_0C96D5   ;35
-  &scene_event_0C970B   ;36
-  &scene_event_0C9729   ;37
-  &scene_event_0C9747   ;38
-  &scene_event_0C9773   ;39
-  &scene_event_0C97AD   ;3A
-  &scene_event_0C97D2   ;3B
-  &scene_event_0C97F0   ;3C
-  &scene_event_0C9836   ;3D
-  &scene_event_0C98B7   ;3E
-  &scene_event_0C991A   ;3F
-  &scene_event_0C9A41   ;40
-  &scene_event_0C9A95   ;41
-  &scene_event_0C9B39   ;42
-  &scene_event_0C9B57   ;43
-  &scene_event_0C9B8A   ;44
-  &scene_event_0C9BA1   ;45
-  &scene_event_0C9BF4   ;46
-  &scene_event_0C9C5C   ;47
-  &scene_event_0C8200   ;48
-  &scene_event_0C9C81   ;49
-  &scene_event_0C9CE1   ;4A
-  &scene_event_0C9CF1   ;4B
-  &scene_event_0C9D45   ;4C
-  &scene_event_0C9DB3   ;4D
-  &scene_event_0C9E92   ;4E
-  &scene_event_0C9F53   ;4F
-  &scene_event_0CA01A   ;50
-  &scene_event_0CA0CB   ;51
-  &scene_event_0CA192   ;52
-  &scene_event_0CA247   ;53
-  &scene_event_0CA335   ;54
-  &scene_event_0CA43B   ;55
-  &scene_event_0CA4F5   ;56
-  &scene_event_0C8200   ;57
-  &scene_event_0CA50C   ;58
-  &scene_event_0CA554   ;59
-  &scene_event_0CA55D   ;5A
-  &scene_event_0CA5D6   ;5B
-  &scene_event_0CA610   ;5C
-  &scene_event_0CA6E6   ;5D
-  &scene_event_0CA704   ;5E
-  &scene_event_0CA71B   ;5F
-  &scene_event_0CA7ED   ;60
-  &scene_event_0CA934   ;61
-  &scene_event_0CAA7B   ;62
-  &scene_event_0CAB28   ;63
-  &scene_event_0CAB4B   ;64
-  &scene_event_0CABD4   ;65
-  &scene_event_0CACC3   ;66
-  &scene_event_0CACEF   ;67
-  &scene_event_0CAD42   ;68
-  &scene_event_0CAD99   ;69
-  &scene_event_0CADE1   ;6A
-  &scene_event_0CAE1B   ;6B
-  &scene_event_0CAEB6   ;6C
-  &scene_event_0CAF6E   ;6D
-  &scene_event_0CB04B   ;6E
-  &scene_event_0CB13E   ;6F
-  &scene_event_0CB1AE   ;70
-  &scene_event_0CB258   ;71
-  &scene_event_0CB29E   ;72
-  &scene_event_0CB355   ;73
-  &scene_event_0CB388   ;74
-  &scene_event_0CB3AD   ;75
-  &scene_event_0C8200   ;76
-  &scene_event_0C8200   ;77
-  &scene_event_0CB41F   ;78
-  &scene_event_0CB572   ;79
-  &scene_event_0CB5AC   ;7A
-  &scene_event_0CB5D1   ;7B
-  &scene_event_0CB62D   ;7C
-  &scene_event_0CB64B   ;7D
-  &scene_event_0CB670   ;7E
-  &scene_event_0CB695   ;7F
-  &scene_event_0C8200   ;80
-  &scene_event_0C8200   ;81
-  &scene_event_0CB6C1   ;82
-  &scene_event_0CB845   ;83
-  &scene_event_0CB966   ;84
-  &scene_event_0CB97D   ;85
-  &scene_event_0CBB18   ;86
-  &scene_event_0CBB87   ;87
-  &scene_event_0CBC3B   ;88
-  &scene_event_0CBD0A   ;89
-  &scene_event_0CBD1A   ;8A
-  &scene_event_0CBD41   ;8B
-  &scene_event_0CBD5F   ;8C
-  &scene_event_0CBD76   ;8D
-  &scene_event_0CBD86   ;8E
-  &scene_event_0CBDAB   ;8F
-  &scene_event_0CBDBB   ;90
-  &scene_event_0CBDC4   ;91
-  &scene_event_0CBF65   ;92
-  &scene_event_0CBF8A   ;93
-  &scene_event_0CBFA8   ;94
-  &scene_event_0CBFD6   ;95
-  &scene_event_0CC012   ;96
-  &scene_event_0CC048   ;97
-  &scene_event_0CC07B   ;98
-  &scene_event_0CC099   ;99
-  &scene_event_0CC0BE   ;9A
-  &scene_event_0CC0EA   ;9B
-  &scene_event_0CC108   ;9C
-  &scene_event_0CC12D   ;9D
-  &scene_event_0C8200   ;9E
-  &scene_event_0CC18A   ;9F
-  &scene_event_0CC18C   ;A0
-  &scene_event_0CC21C   ;A1
-  &scene_event_0CC335   ;A2
-  &scene_event_0CC3DF   ;A3
-  &scene_event_0CC4F7   ;A4
-  &scene_event_0CC5F8   ;A5
-  &scene_event_0CC703   ;A6
-  &scene_event_0CC7A1   ;A7
-  &scene_event_0CC9A3   ;A8
-  &scene_event_0CCA02   ;A9
-  &scene_event_0C8200   ;AA
-  &scene_event_0C8200   ;AB
-  &scene_event_0CCA19   ;AC
-  &scene_event_0CCAAE   ;AD
-  &scene_event_0CCADA   ;AE
-  &scene_event_0C8200   ;AF
-  &scene_event_0CCB1B   ;B0
-  &scene_event_0CCBD8   ;B1
-  &scene_event_0CCCA5   ;B2
-  &scene_event_0CCD26   ;B3
-  &scene_event_0CCD83   ;B4
-  &scene_event_0CCDD7   ;B5
-  &scene_event_0CCE7B   ;B6
-  &scene_event_0CD005   ;B7
-  &scene_event_0CD092   ;B8
-  &scene_event_0CD0DF   ;B9
-  &scene_event_0CD137   ;BA
-  &scene_event_0CD197   ;BB
-  &scene_event_0CD1F4   ;BC
-  &scene_event_0CD29A   ;BD
-  &scene_event_0CD339   ;BE
-  &scene_event_0CD392   ;BF
-  &scene_event_0CD3A9   ;C0
-  &scene_event_0C8200   ;C1
-  &scene_event_0C8200   ;C2
-  &scene_event_0CD3B2   ;C3
-  &scene_event_0CD454   ;C4
-  &scene_event_0CD479   ;C5
-  &scene_event_0CD4B3   ;C6
-  &scene_event_0CD4D1   ;C7
-  &scene_event_0CD4FD   ;C8
-  &scene_event_0CD51B   ;C9
-  &scene_event_0C8200   ;CA
-  &scene_event_0C8200   ;CB
-  &scene_event_0CD539   ;CC
-  &scene_event_0CD58C   ;CD
-  &scene_event_0CD5C6   ;CE
-  &scene_event_0CD650   ;CF
-  &scene_event_0CD6F3   ;D0
-  &scene_event_0CD752   ;D1
-  &scene_event_0CD81B   ;D2
-  &scene_event_0CD8F1   ;D3
-  &scene_event_0CD9A1   ;D4
-  &scene_event_0CDA80   ;D5
-  &scene_event_0CDB4B   ;D6
-  &scene_event_0CDC1E   ;D7
-  &scene_event_0CDCFD   ;D8
-  &scene_event_0CDE4F   ;D9
-  &scene_event_0CDF3C   ;DA
-  &scene_event_0CDF76   ;DB
-  &scene_event_0CE010   ;DC
-  &scene_event_0CDFBF   ;DD
-  &scene_event_0CE027   ;DE
-  &scene_event_0CE04C   ;DF
-  &scene_event_0CE09B   ;E0
-  &scene_event_0CE0EA   ;E1
-  &scene_event_0CE116   ;E2
-  &scene_event_0CE134   ;E3
-  &scene_event_0CE16E   ;E4
-  &scene_event_0CE193   ;E5
-  &scene_event_0CE1DD   ;E6
-  &scene_event_0CE202   ;E7
-  &scene_event_0CE212   ;E8
-  &scene_event_0CE224   ;E9
-  &scene_event_0CE3A6   ;EA
-  &scene_event_0CE3CD   ;EB
-  &scene_event_0CE3EB   ;EC
-  &scene_event_0CE409   ;ED
-  &scene_event_0CE427   ;EE
-  &scene_event_0CE445   ;EF
-  &scene_event_0CE463   ;F0
-  &scene_event_0CE538   ;F1
-  &scene_event_0CE46C   ;F2
-  &scene_event_0CE48C   ;F3
-  &scene_event_0CE4AC   ;F4
-  &scene_event_0CE4D5   ;F5
-  &scene_event_0CE4F5   ;F6
-  &scene_event_0CE1AA   ;F7
-  &scene_event_0C8200   ;F8
-  &scene_event_0C8200   ;F9
-  &scene_event_0CE55B   ;FA
-  &scene_event_0CE564   ;FB
-  &scene_event_0CE56D   ;FC
-  &scene_event_0CE57D   ;FD
-  &scene_event_0CE5A9   ;FE
-  &scene_event_0CE5B2   ;FF
+  &scene_00_actors   ;00
+  &scene_01_actors   ;01
+  &scene_02_actors   ;02
+  &scene_03_actors   ;03
+  &scene_04_actors   ;04
+  &scene_05_actors   ;05
+  &scene_06_actors   ;06
+  &scene_07_actors   ;07
+  &scene_08_actors   ;08
+  &scene_09_actors   ;09
+  &scene_0A_actors   ;0A
+  &scene_0B_actors   ;0B
+  &scene_0C_actors   ;0C
+  &scene_0D_actors   ;0D
+  &scene_0E_actors   ;0E
+  &scene_0F_actors   ;0F
+  &scene_10_actors   ;10
+  &scene_11_actors   ;11
+  &scene_12_actors   ;12
+  &scene_13_actors   ;13
+  &scene_14_actors   ;14
+  &scene_15_actors   ;15
+  &scene_16_actors   ;16
+  &scene_17_actors   ;17
+  &scene_18_actors   ;18
+  &scene_19_actors   ;19
+  &scene_1A_actors   ;1A
+  &scene_1B_actors   ;1B
+  &scene_1C_actors   ;1C
+  &scene_1D_actors   ;1D
+  &scene_1E_actors   ;1E
+  &scene_1F_actors   ;1F
+  &scene_20_actors   ;20
+  &scene_21_actors   ;21
+  &scene_22_actors   ;22
+  &scene_23_actors   ;23
+  &scene_24_actors   ;24
+  &scene_25_actors   ;25
+  &scene_26_actors   ;26
+  &scene_27_actors   ;27
+  &scene_28_actors   ;28
+  &scene_29_actors   ;29
+  &scene_2A_actors   ;2A
+  &scene_2B_actors   ;2B
+  &scene_2C_actors   ;2C
+  &scene_2D_actors   ;2D
+  &scene_2E_actors   ;2E
+  &scene_2F_actors   ;2F
+  &scene_30_actors   ;30
+  &scene_31_actors   ;31
+  &scene_32_actors   ;32
+  &scene_33_actors   ;33
+  &scene_34_actors   ;34
+  &scene_35_actors   ;35
+  &scene_36_actors   ;36
+  &scene_37_actors   ;37
+  &scene_38_actors   ;38
+  &scene_39_actors   ;39
+  &scene_3A_actors   ;3A
+  &scene_3B_actors   ;3B
+  &scene_3C_actors   ;3C
+  &scene_3D_actors   ;3D
+  &scene_3E_actors   ;3E
+  &scene_3F_actors   ;3F
+  &scene_40_actors   ;40
+  &scene_41_actors   ;41
+  &scene_42_actors   ;42
+  &scene_43_actors   ;43
+  &scene_44_actors   ;44
+  &scene_45_actors   ;45
+  &scene_46_actors   ;46
+  &scene_47_actors   ;47
+  &scene_default_actors   ;48
+  &scene_49_actors   ;49
+  &scene_4A_actors   ;4A
+  &scene_4B_actors   ;4B
+  &scene_4C_actors   ;4C
+  &scene_4D_actors   ;4D
+  &scene_4E_actors   ;4E
+  &scene_4F_actors   ;4F
+  &scene_50_actors   ;50
+  &scene_51_actors   ;51
+  &scene_52_actors   ;52
+  &scene_53_actors   ;53
+  &scene_54_actors   ;54
+  &scene_55_actors   ;55
+  &scene_56_actors   ;56
+  &scene_default_actors   ;57
+  &scene_58_actors   ;58
+  &scene_59_actors   ;59
+  &scene_5A_actors   ;5A
+  &scene_5B_actors   ;5B
+  &scene_5C_actors   ;5C
+  &scene_5D_actors   ;5D
+  &scene_5E_actors   ;5E
+  &scene_5F_actors   ;5F
+  &scene_60_actors   ;60
+  &scene_61_actors   ;61
+  &scene_62_actors   ;62
+  &scene_63_actors   ;63
+  &scene_64_actors   ;64
+  &scene_65_actors   ;65
+  &scene_66_actors   ;66
+  &scene_67_actors   ;67
+  &scene_68_actors   ;68
+  &scene_69_actors   ;69
+  &scene_6A_actors   ;6A
+  &scene_6B_actors   ;6B
+  &scene_6C_actors   ;6C
+  &scene_6D_actors   ;6D
+  &scene_6E_actors   ;6E
+  &scene_6F_actors   ;6F
+  &scene_70_actors   ;70
+  &scene_71_actors   ;71
+  &scene_72_actors   ;72
+  &scene_73_actors   ;73
+  &scene_74_actors   ;74
+  &scene_75_actors   ;75
+  &scene_default_actors   ;76
+  &scene_default_actors   ;77
+  &scene_78_actors   ;78
+  &scene_79_actors   ;79
+  &scene_7A_actors   ;7A
+  &scene_7B_actors   ;7B
+  &scene_7C_actors   ;7C
+  &scene_7D_actors   ;7D
+  &scene_7E_actors   ;7E
+  &scene_7F_actors   ;7F
+  &scene_default_actors   ;80
+  &scene_default_actors   ;81
+  &scene_82_actors   ;82
+  &scene_83_actors   ;83
+  &scene_84_actors   ;84
+  &scene_85_actors   ;85
+  &scene_86_actors   ;86
+  &scene_87_actors   ;87
+  &scene_88_actors   ;88
+  &scene_89_actors   ;89
+  &scene_8A_actors   ;8A
+  &scene_8B_actors   ;8B
+  &scene_8C_actors   ;8C
+  &scene_8D_actors   ;8D
+  &scene_8E_actors   ;8E
+  &scene_8F_actors   ;8F
+  &scene_90_actors   ;90
+  &scene_91_actors   ;91
+  &scene_92_actors   ;92
+  &scene_93_actors   ;93
+  &scene_94_actors   ;94
+  &scene_95_actors   ;95
+  &scene_96_actors   ;96
+  &scene_97_actors   ;97
+  &scene_98_actors   ;98
+  &scene_99_actors   ;99
+  &scene_9A_actors   ;9A
+  &scene_9B_actors   ;9B
+  &scene_9C_actors   ;9C
+  &scene_9D_actors   ;9D
+  &scene_default_actors   ;9E
+  &scene_9F_actors   ;9F
+  &scene_A0_actors   ;A0
+  &scene_A1_actors   ;A1
+  &scene_A2_actors   ;A2
+  &scene_A3_actors   ;A3
+  &scene_A4_actors   ;A4
+  &scene_A5_actors   ;A5
+  &scene_A6_actors   ;A6
+  &scene_A7_actors   ;A7
+  &scene_A8_actors   ;A8
+  &scene_A9_actors   ;A9
+  &scene_default_actors   ;AA
+  &scene_default_actors   ;AB
+  &scene_AC_actors   ;AC
+  &scene_AD_actors   ;AD
+  &scene_AE_actors   ;AE
+  &scene_default_actors   ;AF
+  &scene_B0_actors   ;B0
+  &scene_B1_actors   ;B1
+  &scene_B2_actors   ;B2
+  &scene_B3_actors   ;B3
+  &scene_B4_actors   ;B4
+  &scene_B5_actors   ;B5
+  &scene_B6_actors   ;B6
+  &scene_B7_actors   ;B7
+  &scene_B8_actors   ;B8
+  &scene_B9_actors   ;B9
+  &scene_BA_actors   ;BA
+  &scene_BB_actors   ;BB
+  &scene_BC_actors   ;BC
+  &scene_BD_actors   ;BD
+  &scene_BE_actors   ;BE
+  &scene_BF_actors   ;BF
+  &scene_C0_actors   ;C0
+  &scene_default_actors   ;C1
+  &scene_default_actors   ;C2
+  &scene_C3_actors   ;C3
+  &scene_C4_actors   ;C4
+  &scene_C5_actors   ;C5
+  &scene_C6_actors   ;C6
+  &scene_C7_actors   ;C7
+  &scene_C8_actors   ;C8
+  &scene_C9_actors   ;C9
+  &scene_default_actors   ;CA
+  &scene_default_actors   ;CB
+  &scene_CC_actors   ;CC
+  &scene_CD_actors   ;CD
+  &scene_CE_actors   ;CE
+  &scene_CF_actors   ;CF
+  &scene_D0_actors   ;D0
+  &scene_D1_actors   ;D1
+  &scene_D2_actors   ;D2
+  &scene_D3_actors   ;D3
+  &scene_D4_actors   ;D4
+  &scene_D5_actors   ;D5
+  &scene_D6_actors   ;D6
+  &scene_D7_actors   ;D7
+  &scene_D8_actors   ;D8
+  &scene_D9_actors   ;D9
+  &scene_DA_actors   ;DA
+  &scene_DB_actors   ;DB
+  &scene_DC_actors   ;DC
+  &scene_DD_actors   ;DD
+  &scene_DE_actors   ;DE
+  &scene_DF_actors   ;DF
+  &scene_E0_actors   ;E0
+  &scene_E1_actors   ;E1
+  &scene_E2_actors   ;E2
+  &scene_E3_actors   ;E3
+  &scene_E4_actors   ;E4
+  &scene_E5_actors   ;E5
+  &scene_E6_actors   ;E6
+  &scene_E7_actors   ;E7
+  &scene_E8_actors   ;E8
+  &scene_E9_actors   ;E9
+  &scene_EA_actors   ;EA
+  &scene_EB_actors   ;EB
+  &scene_EC_actors   ;EC
+  &scene_ED_actors   ;ED
+  &scene_EE_actors   ;EE
+  &scene_EF_actors   ;EF
+  &scene_F0_actors   ;F0
+  &scene_F1_actors   ;F1
+  &scene_F2_actors   ;F2
+  &scene_F3_actors   ;F3
+  &scene_F4_actors   ;F4
+  &scene_F5_actors   ;F5
+  &scene_F6_actors   ;F6
+  &scene_F7_actors   ;F7
+  &scene_default_actors   ;F8
+  &scene_default_actors   ;F9
+  &scene_FA_actors   ;FA
+  &scene_FB_actors   ;FB
+  &scene_FC_actors   ;FC
+  &scene_FD_actors   ;FD
+  &scene_FE_actors   ;FE
+  &scene_FF_actors   ;FF
 ]
 
-scene_event_0C8200 [
+scene_default_actors [
   actor-spawn < #02, #09, #02, @player_character.PlayerCharacterDef >   ;00
   actor-spawn < #00, #00, #00, @camera_scroll_controller >   ;01
   actor-spawn < #11, #11, #00, @camera_scroll.ScrollCameraTrack >   ;02
 ]
 
-scene_event_0C821F [
+scene_00_actors [
 ]
 
-scene_event_0C8221 [
+scene_01_actors [
   actor-spawn < #39, #2F, #02, @player_character.PlayerCharacterDef >   ;00
   actor-spawn < #00, #00, #00, @camera_scroll_controller >   ;01
   actor-spawn < #11, #11, #00, @camera_scroll.ScrollCameraTrack >   ;02
@@ -913,7 +913,7 @@ scene_event_0C8221 [
   actor-spawn < #18, #0C, #03, @hidden_red_jewel >   ;23
 ]
 
-scene_event_0C8325 [
+scene_02_actors [
   actor-spawn < #05, #0A, #02, @player_character.PlayerCharacterDef >   ;00
   actor-spawn < #00, #00, #00, @camera_scroll_controller >   ;01
   actor-spawn < #06, #0A, #00, @sc02_lance >   ;02
@@ -923,7 +923,7 @@ scene_event_0C8325 [
   actor-spawn < #00, #01, #00, @sc02_entry >   ;06
 ]
 
-scene_event_0C835E [
+scene_03_actors [
   actor-spawn < #05, #0A, #02, @player_character.PlayerCharacterDef >   ;00
   actor-spawn < #00, #00, #00, @camera_scroll_controller >   ;01
   actor-spawn < #11, #11, #00, @camera_scroll.ScrollCameraTrack >   ;02
@@ -931,7 +931,7 @@ scene_event_0C835E [
   actor-spawn < #07, #18, #01, @hidden_red_jewel >   ;04
 ]
 
-scene_event_0C8390 [
+scene_04_actors [
   actor-spawn < #05, #0A, #02, @player_character.PlayerCharacterDef >   ;00
   actor-spawn < #00, #00, #00, @camera_scroll_controller >   ;01
   actor-spawn < #11, #11, #00, @camera_scroll.ScrollCameraTrack >   ;02
@@ -940,7 +940,7 @@ scene_event_0C8390 [
   actor-spawn < #18, #09, #00, @sc04_eriks_mother >   ;05
 ]
 
-scene_event_0C83C9 [
+scene_05_actors [
   actor-spawn < #05, #0A, #02, @player_character.PlayerCharacterDef >   ;00
   actor-spawn < #00, #00, #00, @camera_scroll_controller >   ;01
   actor-spawn < #11, #11, #00, @camera_scroll.ScrollCameraTrack >   ;02
@@ -948,7 +948,7 @@ scene_event_0C83C9 [
   actor-spawn < #0D, #0A, #00, @sc05_seths_father >   ;04
 ]
 
-scene_event_0C83FB [
+scene_06_actors [
   actor-spawn < #05, #0A, #02, @player_character.PlayerCharacterDef >   ;00
   actor-spawn < #00, #00, #00, @camera_scroll_controller >   ;01
   actor-spawn < #11, #11, #00, @camera_scroll.ScrollCameraTrack >   ;02
@@ -963,7 +963,7 @@ scene_event_0C83FB [
   actor-spawn < #05, #1D, #00, @sc06_kara_return >   ;0B
 ]
 
-scene_event_0C845E [
+scene_07_actors [
   actor-spawn < #05, #0A, #02, @player_character.PlayerCharacterDef >   ;00
   actor-spawn < #00, #00, #00, @camera_scroll_controller >   ;01
   actor-spawn < #11, #11, #00, @camera_scroll.ScrollCameraTrack >   ;02
@@ -971,7 +971,7 @@ scene_event_0C845E [
   actor-spawn < #06, #0A, #00, @sc07_chef >   ;04
 ]
 
-scene_event_0C8483 [
+scene_08_actors [
   actor-spawn < #09, #0B, #02, @player_character.PlayerCharacterDef >   ;00
   actor-spawn < #00, #00, #00, @camera_scroll_controller >   ;01
   actor-spawn < #11, #11, #00, @camera_scroll.ScrollCameraTrack >   ;02
@@ -981,14 +981,14 @@ scene_event_0C8483 [
   actor-spawn < #0D, #0B, #00, @sc08_erik >   ;06
 ]
 
-scene_event_0C84BC [
+scene_09_actors [
   actor-spawn < #05, #0A, #00, @player_character.PlayerCharacterDef >   ;00
   actor-spawn < #00, #00, #00, @camera_scroll_controller >   ;01
-  actor-spawn < #01, #82, #00, @visual_effect_pipeline.effect_position_update >   ;02
+  actor-spawn < #01, #82, #00, @layer1_scroll_actors.Layer1DriftWrapped >   ;02
   actor-spawn < #00, #01, #00, @sE6_gaia >   ;03
 ]
 
-scene_event_0C84DA [
+scene_0A_actors [
   actor-spawn < #05, #0A, #02, @player_character.PlayerCharacterDef >   ;00
   actor-spawn < #00, #00, #00, @camera_scroll_controller >   ;01
   actor-spawn < #00, #11, #00, @camera_scroll.ScrollCameraVertical >   ;02
@@ -1033,7 +1033,7 @@ scene_event_0C84DA [
   actor-spawn < #3C, #05, #00, @ec0A_torch2 >   ;29
 ]
 
-scene_event_0C8612 [
+scene_0B_actors [
   actor-spawn < #0A, #0A, #02, @player_character.PlayerCharacterDef >   ;00
   actor-spawn < #00, #00, #00, @camera_scroll_controller >   ;01
   actor-spawn < #11, #11, #00, @camera_scroll.ScrollCameraTrack >   ;02
@@ -1049,7 +1049,7 @@ scene_event_0C8612 [
   actor-spawn < #0C, #08, #00, @ec0B_ball >   ;0C
 ]
 
-scene_event_0C867A [
+scene_0C_actors [
   actor-spawn < #05, #0A, #00, @player_character.PlayerCharacterDef >   ;00
   actor-spawn < #00, #00, #00, @camera_scroll_controller >   ;01
   enemy-spawn < #0B, #09, #00, @ec0C_bat, #05, #01, #00 >   ;02
@@ -1058,7 +1058,7 @@ scene_event_0C867A [
   actor-spawn < #00, #01, #00, @ec0C_force_hint >   ;05
 ]
 
-scene_event_0C86AC [
+scene_0D_actors [
   actor-spawn < #0A, #0A, #00, @player_character.PlayerCharacterDef >   ;00
   actor-spawn < #00, #00, #00, @camera_scroll_controller >   ;01
   actor-spawn < #11, #11, #00, @camera_scroll.ScrollCameraTrack >   ;02
@@ -1079,7 +1079,7 @@ scene_event_0C86AC [
   enemy-spawn < #0D, #32, #00, @ec0C_ribber, #01, #12, #00 >   ;11
 ]
 
-scene_event_0C875C [
+scene_0E_actors [
   actor-spawn < #05, #0A, #00, @player_character.PlayerCharacterDef >   ;00
   actor-spawn < #00, #00, #00, @camera_scroll_controller >   ;01
   actor-spawn < #11, #11, #00, @camera_scroll.ScrollCameraTrack >   ;02
@@ -1111,7 +1111,7 @@ scene_event_0C875C [
   actor-spawn < #3D, #0E, #00, @ec0E_lily >   ;1C
 ]
 
-scene_event_0C8847 [
+scene_0F_actors [
   actor-spawn < #05, #0A, #00, @player_character.PlayerCharacterDef >   ;00
   actor-spawn < #00, #00, #00, @camera_scroll_controller >   ;01
   actor-spawn < #11, #11, #00, @camera_scroll.ScrollCameraTrack >   ;02
@@ -1144,13 +1144,13 @@ scene_event_0C8847 [
   actor-spawn < #16, #2E, #80, @ec0E_spiney >   ;1D
 ]
 
-scene_event_0C8935 [
+scene_10_actors [
   actor-spawn < #05, #0A, #02, @player_character.PlayerCharacterDef >   ;00
   actor-spawn < #00, #00, #00, @camera_scroll_controller >   ;01
   actor-spawn < #02, #06, #00, @ec10_dp_hint_spirit >   ;02
 ]
 
-scene_event_0C894C [
+scene_11_actors [
   actor-spawn < #05, #0A, #00, @player_character.PlayerCharacterDef >   ;00
   actor-spawn < #00, #00, #00, @camera_scroll_controller >   ;01
   actor-spawn < #11, #11, #00, @camera_scroll.ScrollCameraTrack >   ;02
@@ -1161,7 +1161,7 @@ scene_event_0C894C [
   actor-spawn < #0B, #0B, #00, @ec11_aqueduct_gate_sprite >   ;07
 ]
 
-scene_event_0C8986 [
+scene_12_actors [
   actor-spawn < #05, #0A, #00, @player_character.PlayerCharacterDef >   ;00
   actor-spawn < #00, #00, #00, @camera_scroll_controller >   ;01
   actor-spawn < #11, #11, #00, @camera_scroll.ScrollCameraTrack >   ;02
@@ -1199,19 +1199,19 @@ scene_event_0C8986 [
   actor-spawn < #00, #01, #00, @ec12_aqueduct_dark_space >   ;22
 ]
 
-scene_event_0C8AA9 [
+scene_13_actors [
   actor-spawn < #05, #0A, #00, @player_character.PlayerCharacterDef >   ;00
   actor-spawn < #00, #00, #00, @camera_scroll_controller >   ;01
   actor-spawn < #07, #08, #00, @ec13_lily >   ;02
   actor-spawn < #0D, #18, #05, @hidden_red_jewel >   ;03
 ]
 
-scene_event_0C8AC7 [
+scene_14_actors [
   actor-spawn < #05, #0A, #00, @player_character.PlayerCharacterDef >   ;00
   actor-spawn < #00, #00, #00, @camera_scroll_controller >   ;01
 ]
 
-scene_event_0C8AD7 [
+scene_15_actors [
   actor-spawn < #2D, #2B, #02, @player_character.PlayerCharacterDef >   ;00
   actor-spawn < #00, #00, #00, @camera_scroll_controller >   ;01
   actor-spawn < #21, #00, #00, @camera_scroll.ScrollCameraVertical >   ;02
@@ -1232,34 +1232,34 @@ scene_event_0C8AD7 [
   actor-spawn < #25, #28, #07, @hidden_red_jewel >   ;11
 ]
 
-scene_event_0C8B64 [
+scene_16_actors [
   actor-spawn < #05, #0A, #02, @player_character.PlayerCharacterDef >   ;00
   actor-spawn < #00, #00, #00, @camera_scroll_controller >   ;01
   actor-spawn < #04, #09, #00, @it16_song_woman >   ;02
 ]
 
-scene_event_0C8B7B [
+scene_17_actors [
   actor-spawn < #05, #0A, #02, @player_character.PlayerCharacterDef >   ;00
   actor-spawn < #00, #00, #00, @camera_scroll_controller >   ;01
   actor-spawn < #06, #0D, #00, @it17_kara >   ;02
   actor-spawn < #08, #0B, #00, @it17_lily >   ;03
 ]
 
-scene_event_0C8BA0 [
+scene_18_actors [
   actor-spawn < #05, #0A, #02, @player_character.PlayerCharacterDef >   ;00
   actor-spawn < #00, #00, #00, @camera_scroll_controller >   ;01
   actor-spawn < #09, #0A, #00, @it18_warning_man >   ;02
   actor-spawn < #0B, #0B, #00, @it18_warning_woman >   ;03
 ]
 
-scene_event_0C8BBE [
+scene_19_actors [
   actor-spawn < #05, #0A, #00, @player_character.PlayerCharacterDef >   ;00
   actor-spawn < #00, #00, #00, @camera_scroll_controller >   ;01
   actor-spawn < #07, #29, #00, @it19_inca_statue_a >   ;02
   actor-spawn < #09, #07, #00, @it19_breakable_wall >   ;03
 ]
 
-scene_event_0C8BDC [
+scene_1A_actors [
   actor-spawn < #05, #0A, #02, @player_character.PlayerCharacterDef >   ;00
   actor-spawn < #00, #00, #00, @camera_scroll_controller >   ;01
   actor-spawn < #21, #00, #00, @camera_scroll.ScrollCameraVertical >   ;02
@@ -1272,7 +1272,7 @@ scene_event_0C8BDC [
   actor-spawn < #0B, #12, #00, @it1A_moon_tribe.it1A_moon_tribe5 >   ;09
 ]
 
-scene_event_0C8C33 [
+scene_1B_actors [
   actor-spawn < #05, #0A, #00, @player_character.PlayerCharacterDef >   ;00
   actor-spawn < #00, #00, #00, @camera_scroll_controller >   ;01
   actor-spawn < #00, #01, #00, @it1B_trial >   ;02
@@ -1285,7 +1285,7 @@ scene_event_0C8C33 [
   enemy-spawn < #18, #0B, #00, @ir1B_slugger, #0B, #00, #00 >   ;09
 ]
 
-scene_event_0C8C87 [
+scene_1C_actors [
   actor-spawn < #05, #0A, #02, @player_character.PlayerCharacterDef >   ;00
   actor-spawn < #00, #00, #00, @camera_scroll_controller >   ;01
   actor-spawn < #21, #00, #00, @camera_scroll.ScrollCameraVertical >   ;02
@@ -1294,7 +1294,7 @@ scene_event_0C8C87 [
   actor-spawn < #00, #01, #00, @overworld_exit >   ;05
 ]
 
-scene_event_0C8CC4 [
+scene_1D_actors [
   actor-spawn < #05, #0A, #00, @player_character.PlayerCharacterDef >   ;00
   actor-spawn < #00, #00, #00, @camera_scroll_controller >   ;01
   actor-spawn < #00, #11, #00, @camera_scroll.ScrollCameraVertical >   ;02
@@ -1319,7 +1319,7 @@ scene_event_0C8CC4 [
   actor-spawn < #02, #3E, #00, @ir1D_bones >   ;15
 ]
 
-scene_event_0C8D85 [
+scene_1E_actors [
   actor-spawn < #05, #0A, #02, @player_character.PlayerCharacterDef >   ;00
   actor-spawn < #00, #00, #00, @camera_scroll_controller >   ;01
   actor-spawn < #11, #11, #00, @camera_scroll.ScrollCameraTrack >   ;02
@@ -1330,7 +1330,7 @@ scene_event_0C8D85 [
   actor-spawn < #2C, #05, #03, @dark_space.dark_space2 >   ;07
 ]
 
-scene_event_0C8DBF [
+scene_1F_actors [
   actor-spawn < #05, #0A, #00, @player_character.PlayerCharacterDef >   ;00
   actor-spawn < #00, #00, #00, @camera_scroll_controller >   ;01
   enemy-spawn < #05, #0F, #00, @ir1F_stone_lord.ir1F_stone_lord4, #0D, #00, #00 >   ;02
@@ -1344,7 +1344,7 @@ scene_event_0C8DBF [
   actor-spawn < #00, #01, #00, @ir1F_plate_gate_opener >   ;0A
 ]
 
-scene_event_0C8E16 [
+scene_20_actors [
   actor-spawn < #05, #0A, #00, @player_character.PlayerCharacterDef >   ;00
   actor-spawn < #00, #00, #00, @camera_scroll_controller >   ;01
   enemy-spawn < #1B, #06, #00, @ir1D_mudpit, #0A, #10, #00 >   ;02
@@ -1358,7 +1358,7 @@ scene_event_0C8E16 [
   actor-spawn < #07, #17, #00, @ir20_statue >   ;0A
 ]
 
-scene_event_0C8E75 [
+scene_21_actors [
   actor-spawn < #05, #0A, #00, @player_character.PlayerCharacterDef >   ;00
   actor-spawn < #00, #00, #00, @camera_scroll_controller >   ;01
   actor-spawn < #25, #15, #0B, @ramps.ramp_south >   ;02
@@ -1387,7 +1387,7 @@ scene_event_0C8E75 [
   enemy-spawn < #29, #11, #00, @ir21_frozen_whirligig, #0E, #2C, #0C >   ;19
 ]
 
-scene_event_0C8F57 [
+scene_22_actors [
   actor-spawn < #05, #0A, #00, @player_character.PlayerCharacterDef >   ;00
   actor-spawn < #00, #00, #00, @camera_scroll_controller >   ;01
   enemy-spawn < #22, #19, #00, @ir1F_stone_guard.ir1F_stone_guard1, #0D, #2D, #00 >   ;02
@@ -1414,7 +1414,7 @@ scene_event_0C8F57 [
   actor-spawn < #10, #0B, #00, @large_ramps.large_ramp_booster >   ;17
 ]
 
-scene_event_0C9029 [
+scene_23_actors [
   actor-spawn < #05, #0A, #00, @player_character.PlayerCharacterDef >   ;00
   actor-spawn < #00, #00, #00, @camera_scroll_controller >   ;01
   actor-spawn < #21, #21, #00, @camera_scroll.ScrollCameraTrack >   ;02
@@ -1437,14 +1437,14 @@ scene_event_0C9029 [
   enemy-spawn < #2B, #1C, #00, @ir21_frozen_whirligig, #0E, #4F, #0B >   ;13
 ]
 
-scene_event_0C90D5 [
+scene_24_actors [
   actor-spawn < #05, #0A, #00, @player_character.PlayerCharacterDef >   ;00
   actor-spawn < #00, #00, #00, @camera_scroll_controller >   ;01
   actor-spawn < #11, #11, #00, @camera_scroll.ScrollCameraTrack >   ;02
   actor-spawn < #00, #01, #00, @ir24_glowing_tile >   ;03
 ]
 
-scene_event_0C90F3 [
+scene_25_actors [
   actor-spawn < #05, #0A, #00, @player_character.PlayerCharacterDef >   ;00
   actor-spawn < #00, #00, #00, @camera_scroll_controller >   ;01
   actor-spawn < #08, #1A, #00, @ir25_ceiling_tile >   ;02
@@ -1468,7 +1468,7 @@ scene_event_0C90F3 [
   enemy-spawn < #0E, #1C, #00, @ir1D_four_way, #0C, #5D, #00 >   ;14
 ]
 
-scene_event_0C91A0 [
+scene_26_actors [
   actor-spawn < #05, #0A, #00, @player_character.PlayerCharacterDef >   ;00
   actor-spawn < #00, #00, #00, @camera_scroll_controller >   ;01
   enemy-spawn < #0E, #05, #00, @ir1D_mudpit, #0A, #5E, #00 >   ;02
@@ -1491,7 +1491,7 @@ scene_event_0C91A0 [
   actor-spawn < #1C, #14, #03, @dark_space.dark_space2 >   ;13
 ]
 
-scene_event_0C9242 [
+scene_27_actors [
   actor-spawn < #05, #0A, #30, @player_character.PlayerCharacterDef >   ;00
   actor-spawn < #00, #00, #00, @camera_scroll_controller >   ;01
   actor-spawn < #21, #21, #00, @camera_scroll.ScrollCameraTrack >   ;02
@@ -1514,7 +1514,7 @@ scene_event_0C9242 [
   enemy-spawn < #33, #1C, #00, @ir1B_slugger, #0B, #7E, #00 >   ;13
 ]
 
-scene_event_0C92F2 [
+scene_28_actors [
   actor-spawn < #05, #0A, #00, @player_character.PlayerCharacterDef >   ;00
   actor-spawn < #00, #00, #00, @camera_scroll_controller >   ;01
   actor-spawn < #11, #08, #03, @dark_space.dark_space2 >   ;02
@@ -1530,7 +1530,7 @@ scene_event_0C92F2 [
   actor-spawn < #1B, #13, #00, @ir28_bones >   ;0C
 ]
 
-scene_event_0C935F [
+scene_29_actors [
   actor-spawn < #0D, #0A, #30, @player_character.PlayerCharacterDef >   ;00
   actor-spawn < #00, #00, #00, @camera_scroll_controller >   ;01
   actor-spawn < #11, #11, #00, @camera_scroll.ScrollCameraTrack >   ;02
@@ -1539,7 +1539,7 @@ scene_event_0C935F [
   actor-spawn < #00, #01, #01, @boss_clear_reward_handler >   ;05
 ]
 
-scene_event_0C938D [
+scene_2A_actors [
   actor-spawn < #05, #0A, #02, @player_character.PlayerCharacterDef >   ;00
   actor-spawn < #00, #00, #00, @camera_scroll_controller >   ;01
   actor-spawn < #11, #11, #00, @camera_scroll.ScrollCameraTrack >   ;02
@@ -1547,7 +1547,7 @@ scene_event_0C938D [
   actor-spawn < #00, #01, #01, @dream_zoom_controller >   ;04
 ]
 
-scene_event_0C93B2 [
+scene_2B_actors [
   actor-spawn < #05, #0A, #02, @player_character.PlayerCharacterDef >   ;00
   actor-spawn < #00, #00, #00, @camera_scroll_controller >   ;01
   actor-spawn < #00, #01, #00, @gs2B_wreck_wave_motion >   ;02
@@ -1561,7 +1561,7 @@ scene_event_0C93B2 [
   actor-spawn < #0B, #24, #00, @gs2B_seth >   ;0A
 ]
 
-scene_event_0C9401 [
+scene_2C_actors [
   actor-spawn < #05, #0A, #02, @player_character.PlayerCharacterDef >   ;00
   actor-spawn < #00, #00, #00, @camera_scroll_controller >   ;01
   actor-spawn < #00, #01, #00, @gs2B_wreck_wave_motion >   ;02
@@ -1577,7 +1577,7 @@ scene_event_0C9401 [
   actor-spawn < #11, #27, #00, @gs2C_rain_particle >   ;0C
 ]
 
-scene_event_0C945E [
+scene_2D_actors [
   actor-spawn < #05, #0A, #02, @player_character.PlayerCharacterDef >   ;00
   actor-spawn < #00, #00, #00, @camera_scroll_controller >   ;01
   actor-spawn < #00, #01, #00, @gs2B_wreck_wave_motion >   ;02
@@ -1592,7 +1592,7 @@ scene_event_0C945E [
   actor-spawn < #2B, #0B, #00, @gs2D_mummy >   ;0B
 ]
 
-scene_event_0C94B4 [
+scene_2E_actors [
   actor-spawn < #05, #0A, #02, @player_character.PlayerCharacterDef >   ;00
   actor-spawn < #00, #00, #00, @camera_scroll_controller >   ;01
   actor-spawn < #00, #01, #00, @gs2B_wreck_wave_motion >   ;02
@@ -1604,7 +1604,7 @@ scene_event_0C94B4 [
   actor-spawn < #2B, #0B, #00, @gs2E_queen >   ;08
 ]
 
-scene_event_0C94F5 [
+scene_2F_actors [
   actor-spawn < #05, #0A, #30, @player_character.PlayerCharacterDef >   ;00
   actor-spawn < #00, #01, #00, @gs2B_wreck_wave_motion >   ;01
   actor-spawn < #00, #01, #00, @scene_flag_init >   ;02
@@ -1612,7 +1612,7 @@ scene_event_0C94F5 [
   actor-spawn < #00, #01, #00, @dc2F_adrift_fx >   ;04
 ]
 
-scene_event_0C951A [
+scene_30_actors [
   actor-spawn < #05, #0A, #02, @player_character.PlayerCharacterDef >   ;00
   actor-spawn < #00, #00, #00, @camera_scroll_controller >   ;01
   actor-spawn < #11, #11, #00, @camera_scroll.ScrollCameraTrack >   ;02
@@ -1622,7 +1622,7 @@ scene_event_0C951A [
   actor-spawn < #0F, #0A, #09, @hidden_red_jewel >   ;06
 ]
 
-scene_event_0C954D [
+scene_31_actors [
   actor-spawn < #0A, #07, #02, @player_character.PlayerCharacterDef >   ;00
   actor-spawn < #00, #00, #00, @camera_scroll_controller >   ;01
   actor-spawn < #11, #11, #00, @camera_scroll.ScrollCameraTrack >   ;02
@@ -1630,10 +1630,10 @@ scene_event_0C954D [
   actor-spawn < #05, #0A, #00, @dc31_kara >   ;04
 ]
 
-scene_event_0C9572 [
+scene_32_actors [
   actor-spawn < #13, #36, #02, @player_character.PlayerCharacterDef >   ;00
   actor-spawn < #00, #00, #00, @camera_scroll_controller >   ;01
-  actor-spawn < #01, #82, #00, @visual_effect_pipeline.effect_position_update >   ;02
+  actor-spawn < #01, #82, #00, @layer1_scroll_actors.Layer1DriftWrapped >   ;02
   actor-spawn < #00, #01, #00, @overworld_exit >   ;03
   actor-spawn < #00, #01, #00, @scene_flag_init >   ;04
   actor-spawn < #00, #01, #00, @fr32_laborer_npc >   ;05
@@ -1673,21 +1673,21 @@ scene_event_0C9572 [
   actor-spawn < #1C, #1C, #01, @jeweler_gem >   ;27
 ]
 
-scene_event_0C9699 [
+scene_33_actors [
   actor-spawn < #05, #0A, #02, @player_character.PlayerCharacterDef >   ;00
   actor-spawn < #00, #00, #00, @camera_scroll_controller >   ;01
   actor-spawn < #11, #11, #00, @camera_scroll.ScrollCameraTrack >   ;02
   actor-spawn < #06, #08, #00, @fr33_erik >   ;03
 ]
 
-scene_event_0C96B7 [
+scene_34_actors [
   actor-spawn < #05, #0A, #02, @player_character.PlayerCharacterDef >   ;00
   actor-spawn < #00, #00, #00, @camera_scroll_controller >   ;01
   actor-spawn < #11, #11, #00, @camera_scroll.ScrollCameraTrack >   ;02
   actor-spawn < #04, #09, #01, @dark_space.dark_space2 >   ;03
 ]
 
-scene_event_0C96D5 [
+scene_35_actors [
   actor-spawn < #05, #0A, #02, @player_character.PlayerCharacterDef >   ;00
   actor-spawn < #00, #00, #00, @camera_scroll_controller >   ;01
   actor-spawn < #11, #11, #00, @camera_scroll.ScrollCameraTrack >   ;02
@@ -1696,21 +1696,21 @@ scene_event_0C96D5 [
   actor-spawn < #09, #09, #00, @fr35_slave3 >   ;05
 ]
 
-scene_event_0C970B [
+scene_36_actors [
   actor-spawn < #05, #0A, #02, @player_character.PlayerCharacterDef >   ;00
   actor-spawn < #00, #00, #00, @camera_scroll_controller >   ;01
   actor-spawn < #11, #11, #00, @camera_scroll.ScrollCameraTrack >   ;02
   actor-spawn < #0C, #0C, #00, @fr36_mother >   ;03
 ]
 
-scene_event_0C9729 [
+scene_37_actors [
   actor-spawn < #05, #0A, #02, @player_character.PlayerCharacterDef >   ;00
   actor-spawn < #00, #00, #00, @camera_scroll_controller >   ;01
   actor-spawn < #11, #11, #00, @camera_scroll.ScrollCameraTrack >   ;02
   actor-spawn < #03, #1B, #00, @fr37_caution >   ;03
 ]
 
-scene_event_0C9747 [
+scene_38_actors [
   actor-spawn < #05, #0A, #02, @player_character.PlayerCharacterDef >   ;00
   actor-spawn < #00, #00, #00, @camera_scroll_controller >   ;01
   actor-spawn < #11, #11, #00, @camera_scroll.ScrollCameraTrack >   ;02
@@ -1719,7 +1719,7 @@ scene_event_0C9747 [
   actor-spawn < #0B, #0D, #00, @fr38_boyfriend >   ;05
 ]
 
-scene_event_0C9773 [
+scene_39_actors [
   actor-spawn < #04, #1D, #02, @player_character.PlayerCharacterDef >   ;00
   actor-spawn < #00, #00, #00, @camera_scroll_controller >   ;01
   actor-spawn < #11, #11, #00, @camera_scroll.ScrollCameraTrack >   ;02
@@ -1730,7 +1730,7 @@ scene_event_0C9773 [
   actor-spawn < #27, #08, #0B, @hidden_red_jewel >   ;07
 ]
 
-scene_event_0C97AD [
+scene_3A_actors [
   actor-spawn < #05, #0A, #02, @player_character.PlayerCharacterDef >   ;00
   actor-spawn < #00, #00, #00, @camera_scroll_controller >   ;01
   actor-spawn < #11, #11, #00, @camera_scroll.ScrollCameraTrack >   ;02
@@ -1738,14 +1738,14 @@ scene_event_0C97AD [
   actor-spawn < #08, #0A, #00, @fr3A_harborer >   ;04
 ]
 
-scene_event_0C97D2 [
+scene_3B_actors [
   actor-spawn < #05, #0A, #02, @player_character.PlayerCharacterDef >   ;00
   actor-spawn < #00, #00, #00, @camera_scroll_controller >   ;01
   actor-spawn < #11, #11, #00, @camera_scroll.ScrollCameraTrack >   ;02
   actor-spawn < #05, #0A, #00, @fr3B_tornado >   ;03
 ]
 
-scene_event_0C97F0 [
+scene_3C_actors [
   actor-spawn < #05, #0A, #02, @player_character.PlayerCharacterDef >   ;00
   actor-spawn < #00, #00, #00, @camera_scroll_controller >   ;01
   actor-spawn < #05, #07, #00, @fr3C_imas >   ;02
@@ -1756,7 +1756,7 @@ scene_event_0C97F0 [
   actor-spawn < #0B, #08, #00, @fr3C_man2 >   ;07
 ]
 
-scene_event_0C9836 [
+scene_3D_actors [
   actor-spawn < #05, #08, #00, @player_character.PlayerCharacterDef >   ;00
   actor-spawn < #00, #00, #00, @camera_scroll_controller >   ;01
   enemy-spawn < #03, #3A, #00, @dm3D_flayzer.dm3D_flayzer3, #18, #01, #00 >   ;02
@@ -1774,7 +1774,7 @@ scene_event_0C9836 [
   actor-spawn < #0D, #0B, #03, @dark_space.dark_space2 >   ;0E
 ]
 
-scene_event_0C98B7 [
+scene_3E_actors [
   actor-spawn < #0A, #3E, #00, @player_character.PlayerCharacterDef >   ;00
   actor-spawn < #00, #00, #00, @camera_scroll_controller >   ;01
   enemy-spawn < #07, #24, #00, @dm3D_grundit, #1A, #10, #00 >   ;02
@@ -1788,7 +1788,7 @@ scene_event_0C98B7 [
   actor-spawn < #00, #01, #00, @overworld_exit >   ;0A
 ]
 
-scene_event_0C991A [
+scene_3F_actors [
   actor-spawn < #0B, #3C, #00, @player_character.PlayerCharacterDef >   ;00
   actor-spawn < #00, #00, #00, @camera_scroll_controller >   ;01
   enemy-spawn < #19, #0C, #20, @dm3D_grundit, #1A, #21, #22 >   ;02
@@ -1826,7 +1826,7 @@ scene_event_0C991A [
   actor-spawn < #18, #36, #00, @dm3F_elevator_door >   ;22
 ]
 
-scene_event_0C9A41 [
+scene_40_actors [
   actor-spawn < #0B, #1C, #00, @player_character.PlayerCharacterDef >   ;00
   actor-spawn < #00, #00, #00, @camera_scroll_controller >   ;01
   enemy-spawn < #1B, #06, #00, @dm3D_flayzer.dm3D_flayzer3, #18, #40, #00 >   ;02
@@ -1839,7 +1839,7 @@ scene_event_0C9A41 [
   actor-spawn < #08, #14, #00, @dm40_trapped_slave >   ;09
 ]
 
-scene_event_0C9A95 [
+scene_41_actors [
   actor-spawn < #05, #0A, #00, @player_character.PlayerCharacterDef >   ;00
   actor-spawn < #00, #00, #00, @camera_scroll_controller >   ;01
   actor-spawn < #23, #23, #00, @camera_scroll.ScrollCameraTrack >   ;02
@@ -1862,14 +1862,14 @@ scene_event_0C9A95 [
   actor-spawn < #1B, #0B, #00, @large_ramps.large_ramp_booster >   ;13
 ]
 
-scene_event_0C9B39 [
+scene_42_actors [
   actor-spawn < #05, #0A, #00, @player_character.PlayerCharacterDef >   ;00
   actor-spawn < #00, #00, #00, @camera_scroll_controller >   ;01
   actor-spawn < #27, #06, #05, @dark_space.dark_space2 >   ;02
   actor-spawn < #28, #17, #07, @dm3F_laborer >   ;03
 ]
 
-scene_event_0C9B57 [
+scene_43_actors [
   actor-spawn < #05, #0A, #32, @player_character.PlayerCharacterDef >   ;00
   actor-spawn < #00, #00, #00, @camera_scroll_controller >   ;01
   actor-spawn < #21, #21, #00, @camera_scroll.ScrollCameraTrack >   ;02
@@ -1879,13 +1879,13 @@ scene_event_0C9B57 [
   actor-spawn < #15, #3D, #00, @dm43_elevator.dm43_elevator_stop_x >   ;06
 ]
 
-scene_event_0C9B8A [
+scene_44_actors [
   actor-spawn < #05, #0A, #00, @player_character.PlayerCharacterDef >   ;00
   actor-spawn < #00, #00, #00, @camera_scroll_controller >   ;01
   actor-spawn < #0F, #18, #00, @dm44_cell_door >   ;02
 ]
 
-scene_event_0C9BA1 [
+scene_45_actors [
   actor-spawn < #05, #0A, #00, @player_character.PlayerCharacterDef >   ;00
   actor-spawn < #00, #00, #00, @camera_scroll_controller >   ;01
   enemy-spawn < #07, #0B, #00, @dm3D_grundit, #1A, #60, #00 >   ;02
@@ -1897,7 +1897,7 @@ scene_event_0C9BA1 [
   actor-spawn < #1B, #1C, #00, @dm45_key >   ;08
 ]
 
-scene_event_0C9BF4 [
+scene_46_actors [
   actor-spawn < #05, #0A, #00, @player_character.PlayerCharacterDef >   ;00
   actor-spawn < #00, #00, #00, @camera_scroll_controller >   ;01
   enemy-spawn < #18, #0F, #00, @dm3D_eye_stalker.dm3D_eye_stalker3, #19, #70, #00 >   ;02
@@ -1912,7 +1912,7 @@ scene_event_0C9BF4 [
   actor-spawn < #04, #0B, #05, @dm3F_laborer >   ;0B
 ]
 
-scene_event_0C9C5C [
+scene_47_actors [
   actor-spawn < #05, #0A, #00, @player_character.PlayerCharacterDef >   ;00
   actor-spawn < #00, #00, #00, @camera_scroll_controller >   ;01
   actor-spawn < #0B, #25, #00, @dm47_imas >   ;02
@@ -1920,7 +1920,7 @@ scene_event_0C9C5C [
   actor-spawn < #02, #2A, #00, @dm47_sam >   ;04
 ]
 
-scene_event_0C9C81 [
+scene_49_actors [
   actor-spawn < #09, #0C, #02, @player_character.PlayerCharacterDef >   ;00
   actor-spawn < #00, #00, #00, @camera_scroll_controller >   ;01
   actor-spawn < #11, #11, #00, @camera_scroll.ScrollCameraTrack >   ;02
@@ -1935,12 +1935,12 @@ scene_event_0C9C81 [
   actor-spawn < #0C, #0B, #00, @na49_camera >   ;0B
 ]
 
-scene_event_0C9CE1 [
+scene_4A_actors [
   actor-spawn < #05, #0E, #02, @player_character.PlayerCharacterDef >   ;00
   actor-spawn < #00, #00, #00, @camera_scroll_controller >   ;01
 ]
 
-scene_event_0C9CF1 [
+scene_4B_actors [
   actor-spawn < #12, #09, #02, @player_character.PlayerCharacterDef >   ;00
   actor-spawn < #00, #00, #00, @camera_scroll_controller >   ;01
   actor-spawn < #11, #11, #00, @camera_scroll.ScrollCameraTrack >   ;02
@@ -1953,7 +1953,7 @@ scene_event_0C9CF1 [
   actor-spawn < #1D, #2C, #00, @na4B_buried_tile >   ;09
 ]
 
-scene_event_0C9D45 [
+scene_4C_actors [
   actor-spawn < #0F, #14, #00, @player_character.PlayerCharacterDef >   ;00
   actor-spawn < #00, #00, #00, @camera_scroll_controller >   ;01
   actor-spawn < #41, #41, #00, @camera_scroll.ScrollCameraTrack >   ;02
@@ -1970,7 +1970,7 @@ scene_event_0C9D45 [
   actor-spawn < #00, #01, #00, @sg4C_auto_advance >   ;0D
 ]
 
-scene_event_0C9DB3 [
+scene_4D_actors [
   actor-spawn < #07, #08, #00, @player_character.PlayerCharacterDef >   ;00
   actor-spawn < #00, #00, #00, @camera_scroll_controller >   ;01
   actor-spawn < #41, #41, #00, @camera_scroll.ScrollCameraTrack >   ;02
@@ -1998,10 +1998,10 @@ scene_event_0C9DB3 [
   actor-spawn < #00, #01, #00, @sg4C_auto_advance >   ;18
 ]
 
-scene_event_0C9E92 [
+scene_4E_actors [
   actor-spawn < #3C, #14, #00, @player_character.PlayerCharacterDef >   ;00
   actor-spawn < #00, #00, #00, @camera_scroll_controller >   ;01
-  actor-spawn < #02, #02, #00, @visual_effect_pipeline.effect_velocity_init >   ;02
+  actor-spawn < #02, #02, #00, @layer1_scroll_actors.Layer1DriftUnbounded >   ;02
   actor-spawn < #00, #01, #00, @sg4D_jump_handler >   ;03
   actor-spawn < #00, #01, #00, @scene_flag_init >   ;04
   enemy-spawn < #09, #1A, #00, @sg4D_cyber.sg4D_red_cyber, #1E, #20, #00 >   ;05
@@ -2023,7 +2023,7 @@ scene_event_0C9E92 [
   actor-spawn < #00, #01, #00, @sg4C_auto_advance >   ;15
 ]
 
-scene_event_0C9F53 [
+scene_4F_actors [
   actor-spawn < #05, #0A, #00, @player_character.PlayerCharacterDef >   ;00
   actor-spawn < #00, #00, #00, @camera_scroll_controller >   ;01
   actor-spawn < #41, #41, #00, @camera_scroll.ScrollCameraTrack >   ;02
@@ -2049,10 +2049,10 @@ scene_event_0C9F53 [
   actor-spawn < #00, #01, #00, @sg4C_auto_advance >   ;16
 ]
 
-scene_event_0CA01A [
+scene_50_actors [
   actor-spawn < #05, #0A, #00, @player_character.PlayerCharacterDef >   ;00
   actor-spawn < #00, #00, #00, @camera_scroll_controller >   ;01
-  actor-spawn < #02, #02, #00, @visual_effect_pipeline.effect_velocity_init >   ;02
+  actor-spawn < #02, #02, #00, @layer1_scroll_actors.Layer1DriftUnbounded >   ;02
   actor-spawn < #00, #01, #00, @scene_flag_init >   ;03
   actor-spawn < #00, #01, #00, @sg4D_jump_handler >   ;04
   enemy-spawn < #1F, #0B, #00, @sg4D_cyber.sg4D_red_cyber, #1E, #60, #00 >   ;05
@@ -2072,7 +2072,7 @@ scene_event_0CA01A [
   actor-spawn < #00, #01, #00, @sg4C_auto_advance >   ;13
 ]
 
-scene_event_0CA0CB [
+scene_51_actors [
   actor-spawn < #05, #0A, #00, @player_character.PlayerCharacterDef >   ;00
   actor-spawn < #00, #00, #00, @camera_scroll_controller >   ;01
   actor-spawn < #41, #41, #00, @camera_scroll.ScrollCameraTrack >   ;02
@@ -2098,10 +2098,10 @@ scene_event_0CA0CB [
   actor-spawn < #00, #01, #00, @sg4C_auto_advance >   ;16
 ]
 
-scene_event_0CA192 [
+scene_52_actors [
   actor-spawn < #05, #0A, #00, @player_character.PlayerCharacterDef >   ;00
   actor-spawn < #00, #00, #00, @camera_scroll_controller >   ;01
-  actor-spawn < #02, #02, #00, @visual_effect_pipeline.effect_velocity_init >   ;02
+  actor-spawn < #02, #02, #00, @layer1_scroll_actors.Layer1DriftUnbounded >   ;02
   actor-spawn < #38, #33, #00, @sg4D_knight_armor.sg4F_knight_armor2 >   ;03
   enemy-spawn < #25, #33, #00, @sg4D_cyber.sg4D_red_cyber, #1E, #A0, #00 >   ;04
   enemy-spawn < #38, #1C, #00, @sg4D_cyber.sg4D_red_cyber, #1E, #A1, #00 >   ;05
@@ -2123,7 +2123,7 @@ scene_event_0CA192 [
   actor-spawn < #00, #01, #00, @sg4C_auto_advance >   ;15
 ]
 
-scene_event_0CA247 [
+scene_53_actors [
   actor-spawn < #05, #0A, #00, @player_character.PlayerCharacterDef >   ;00
   actor-spawn < #00, #00, #00, @camera_scroll_controller >   ;01
   actor-spawn < #41, #41, #00, @camera_scroll.ScrollCameraTrack >   ;02
@@ -2154,10 +2154,10 @@ scene_event_0CA247 [
   actor-spawn < #00, #01, #00, @sg4C_auto_advance >   ;1B
 ]
 
-scene_event_0CA335 [
+scene_54_actors [
   actor-spawn < #05, #0A, #00, @player_character.PlayerCharacterDef >   ;00
   actor-spawn < #00, #00, #00, @camera_scroll_controller >   ;01
-  actor-spawn < #02, #02, #00, @visual_effect_pipeline.effect_velocity_init >   ;02
+  actor-spawn < #02, #02, #00, @layer1_scroll_actors.Layer1DriftUnbounded >   ;02
   actor-spawn < #3A, #2F, #00, @sg4D_knight_armor.sg4F_knight_armor4 >   ;03
   actor-spawn < #34, #2E, #00, @sg54_pressure_switch >   ;04
   enemy-spawn < #1C, #2C, #00, @sg4D_cyber.sg4D_red_cyber, #1E, #E0, #00 >   ;05
@@ -2188,7 +2188,7 @@ scene_event_0CA335 [
   actor-spawn < #00, #01, #00, @sg4C_auto_advance >   ;1E
 ]
 
-scene_event_0CA43B [
+scene_55_actors [
   actor-spawn < #05, #0A, #30, @player_character.PlayerCharacterDef >   ;00
   actor-spawn < #00, #00, #00, @camera_scroll_controller >   ;01
   actor-spawn < #00, #01, #00, @scene_flag_init >   ;02
@@ -2217,15 +2217,15 @@ scene_event_0CA43B [
   actor-spawn < #00, #01, #01, @boss_clear_reward_handler >   ;19
 ]
 
-scene_event_0CA4F5 [
+scene_56_actors [
   actor-spawn < #05, #0A, #00, @player_character.PlayerCharacterDef >   ;00
   actor-spawn < #00, #00, #00, @camera_scroll_controller >   ;01
   actor-spawn < #07, #09, #03, @dark_space.dark_space2 >   ;02
 ]
 
-scene_event_0CA50C [
+scene_58_actors [
   actor-spawn < #00, #01, #00, @player_character.PlayerCharacterDef >   ;00
-  actor-spawn < #00, #0C, #00, @visual_effect_pipeline.effect_velocity_init >   ;01
+  actor-spawn < #00, #0C, #00, @layer1_scroll_actors.Layer1DriftUnbounded >   ;01
   actor-spawn < #08, #01, #00, @sp58_descent_cutscene >   ;02
   actor-spawn < #00, #0B, #00, @sp58_missed_flight >   ;03
   actor-spawn < #08, #0B, #00, @sp58_red_eye >   ;04
@@ -2236,11 +2236,11 @@ scene_event_0CA50C [
   actor-spawn < #0C, #05, #00, @sp58_monologue.sp58_monologue >   ;09
 ]
 
-scene_event_0CA554 [
+scene_59_actors [
   actor-spawn < #05, #03, #00, @garden_crash_cutscene.GardenCrashCutscene >
 ]
 
-scene_event_0CA55D [
+scene_5A_actors [
   actor-spawn < #05, #0A, #00, @player_character.PlayerCharacterDef >   ;00
   actor-spawn < #00, #00, #00, @camera_scroll_controller >   ;01
   actor-spawn < #21, #51, #00, @camera_scroll.ScrollCameraTrack >   ;02
@@ -2260,7 +2260,7 @@ scene_event_0CA55D [
   actor-spawn < #00, #01, #00, @sp5A_monologue >   ;10
 ]
 
-scene_event_0CA5D6 [
+scene_5B_actors [
   actor-spawn < #05, #0A, #00, @player_character.PlayerCharacterDef >   ;00
   actor-spawn < #00, #00, #00, @camera_scroll_controller >   ;01
   actor-spawn < #21, #51, #00, @camera_scroll.ScrollCameraTrack >   ;02
@@ -2271,7 +2271,7 @@ scene_event_0CA5D6 [
   actor-spawn < #0A, #28, #00, @sp5B_neil >   ;07
 ]
 
-scene_event_0CA610 [
+scene_5C_actors [
   actor-spawn < #05, #0A, #00, @player_character.PlayerCharacterDef >   ;00
   actor-spawn < #00, #00, #00, @camera_scroll_controller >   ;01
   actor-spawn < #21, #41, #00, @camera_scroll.ScrollCameraTrack >   ;02
@@ -2300,20 +2300,20 @@ scene_event_0CA610 [
   enemy-spawn < #32, #3C, #00, @sp5C_skuddle.sp5C_ceiling_skuddle, #2B, #00, #00 >   ;19
 ]
 
-scene_event_0CA6E6 [
+scene_5D_actors [
   actor-spawn < #05, #0A, #02, @player_character.PlayerCharacterDef >   ;00
   actor-spawn < #00, #00, #00, @camera_scroll_controller >   ;01
   actor-spawn < #11, #11, #00, @camera_scroll.ScrollCameraTrack >   ;02
   actor-spawn < #00, #01, #00, @sp5D_fountain >   ;03
 ]
 
-scene_event_0CA704 [
+scene_5E_actors [
   actor-spawn < #05, #0A, #00, @player_character.PlayerCharacterDef >   ;00
   actor-spawn < #00, #00, #00, @camera_scroll_controller >   ;01
   actor-spawn < #00, #01, #00, @sp5E_passageway >   ;02
 ]
 
-scene_event_0CA71B [
+scene_5F_actors [
   actor-spawn < #05, #0A, #30, @player_character.PlayerCharacterDef >   ;00
   actor-spawn < #00, #00, #00, @camera_scroll_controller >   ;01
   actor-spawn < #11, #11, #00, @camera_scroll.ScrollCameraTrack >   ;02
@@ -2340,7 +2340,7 @@ scene_event_0CA71B [
   actor-spawn < #33, #3E, #09, @slider_glide.SliderGlideTriggerSouth >   ;17
 ]
 
-scene_event_0CA7ED [
+scene_60_actors [
   actor-spawn < #05, #0A, #30, @player_character.PlayerCharacterDef >   ;00
   actor-spawn < #00, #00, #00, @camera_scroll_controller >   ;01
   actor-spawn < #11, #11, #00, @camera_scroll.ScrollCameraTrack >   ;02
@@ -2382,7 +2382,7 @@ scene_event_0CA7ED [
   actor-spawn < #07, #23, #03, @dark_space.dark_space2 >   ;26
 ]
 
-scene_event_0CA934 [
+scene_61_actors [
   actor-spawn < #05, #0A, #30, @player_character.PlayerCharacterDef >   ;00
   actor-spawn < #00, #00, #00, @camera_scroll_controller >   ;01
   actor-spawn < #11, #11, #00, @camera_scroll.ScrollCameraTrack >   ;02
@@ -2424,7 +2424,7 @@ scene_event_0CA934 [
   actor-spawn < #00, #01, #00, @sp5A_monologue >   ;26
 ]
 
-scene_event_0CAA7B [
+scene_62_actors [
   actor-spawn < #05, #0A, #30, @player_character.PlayerCharacterDef >   ;00
   actor-spawn < #00, #00, #00, @camera_scroll_controller >   ;01
   actor-spawn < #11, #11, #00, @camera_scroll.ScrollCameraTrack >   ;02
@@ -2448,13 +2448,13 @@ scene_event_0CAA7B [
   actor-spawn < #33, #05, #0B, @slider_glide.SliderGlideTriggerNorth >   ;14
 ]
 
-scene_event_0CAB28 [
+scene_63_actors [
   actor-spawn < #05, #0A, #02, @player_character.PlayerCharacterDef >   ;00
   actor-spawn < #00, #00, #00, @camera_scroll_controller >   ;01
   actor-spawn < #00, #01, #00, @mu63_spirits >   ;02
 ]
 
-scene_event_0CAB4B [
+scene_64_actors [
   actor-spawn < #05, #0A, #30, @player_character.PlayerCharacterDef >   ;00
   actor-spawn < #00, #00, #00, @camera_scroll_controller >   ;01
   actor-spawn < #11, #11, #00, @camera_scroll.ScrollCameraTrack >   ;02
@@ -2474,7 +2474,7 @@ scene_event_0CAB4B [
   actor-spawn < #1B, #27, #00, @mu64_switch_spikes >   ;10
 ]
 
-scene_event_0CABD4 [
+scene_65_actors [
   actor-spawn < #05, #0A, #30, @player_character.PlayerCharacterDef >   ;00
   actor-spawn < #00, #00, #00, @camera_scroll_controller >   ;01
   actor-spawn < #11, #11, #00, @camera_scroll.ScrollCameraTrack >   ;02
@@ -2506,7 +2506,7 @@ scene_event_0CABD4 [
   actor-spawn < #2C, #3D, #30, @mu60_floor_spikes >   ;1C
 ]
 
-scene_event_0CACC3 [
+scene_66_actors [
   actor-spawn < #05, #0A, #32, @player_character.PlayerCharacterDef >   ;00
   actor-spawn < #00, #00, #00, @camera_scroll_controller >   ;01
   actor-spawn < #24, #08, #00, @mu66_altar1 >   ;02
@@ -2515,7 +2515,7 @@ scene_event_0CACC3 [
   actor-spawn < #0F, #07, #00, @mu66_rama_spirits >   ;05
 ]
 
-scene_event_0CACEF [
+scene_67_actors [
   actor-spawn < #05, #0A, #30, @player_character.PlayerCharacterDef >   ;00
   actor-spawn < #00, #00, #00, @camera_scroll_controller >   ;01
   actor-spawn < #11, #11, #00, @camera_scroll.ScrollCameraTrack >   ;02
@@ -2529,7 +2529,7 @@ scene_event_0CACEF [
   actor-spawn < #00, #01, #01, @boss_clear_reward_handler >   ;0A
 ]
 
-scene_event_0CAD42 [
+scene_68_actors [
   actor-spawn < #07, #0D, #02, @player_character.PlayerCharacterDef >   ;00
   actor-spawn < #00, #00, #00, @camera_scroll_controller >   ;01
   actor-spawn < #11, #11, #00, @camera_scroll.ScrollCameraTrack >   ;02
@@ -2543,7 +2543,7 @@ scene_event_0CAD42 [
   actor-spawn < #00, #01, #00, @st68_ambient_bubbles >   ;0A
 ]
 
-scene_event_0CAD99 [
+scene_69_actors [
   actor-spawn < #2A, #0D, #02, @player_character.PlayerCharacterDef >   ;00
   actor-spawn < #00, #00, #00, @camera_scroll_controller >   ;01
   actor-spawn < #29, #0C, #00, @av69_lance >   ;02
@@ -2556,7 +2556,7 @@ scene_event_0CAD99 [
   actor-spawn < #00, #01, #00, @overworld_exit >   ;09
 ]
 
-scene_event_0CADE1 [
+scene_6A_actors [
   actor-spawn < #05, #0A, #02, @player_character.PlayerCharacterDef >   ;00
   actor-spawn < #00, #00, #00, @camera_scroll_controller >   ;01
   actor-spawn < #11, #11, #00, @camera_scroll.ScrollCameraTrack >   ;02
@@ -2567,7 +2567,7 @@ scene_event_0CADE1 [
   actor-spawn < #1A, #0B, #00, @av6A_kara >   ;07
 ]
 
-scene_event_0CAE1B [
+scene_6B_actors [
   actor-spawn < #05, #0A, #02, @player_character.PlayerCharacterDef >   ;00
   actor-spawn < #00, #00, #00, @camera_scroll_controller >   ;01
   actor-spawn < #11, #11, #00, @camera_scroll.ScrollCameraTrack >   ;02
@@ -2590,7 +2590,7 @@ scene_event_0CAE1B [
   actor-spawn < #3A, #28, #00, @av6B_door >   ;13
 ]
 
-scene_event_0CAEB6 [
+scene_6C_actors [
   actor-spawn < #05, #0A, #02, @player_character.PlayerCharacterDef >   ;00
   actor-spawn < #00, #00, #00, @camera_scroll_controller >   ;01
   actor-spawn < #11, #11, #00, @camera_scroll.ScrollCameraTrack >   ;02
@@ -2619,7 +2619,7 @@ scene_event_0CAEB6 [
   actor-spawn < #19, #0A, #01, @dark_space.dark_space2 >   ;19
 ]
 
-scene_event_0CAF6E [
+scene_6D_actors [
   actor-spawn < #05, #0A, #00, @player_character.PlayerCharacterDef >   ;00
   actor-spawn < #00, #00, #00, @camera_scroll_controller >   ;01
   actor-spawn < #11, #11, #00, @camera_scroll.ScrollCameraTrack >   ;02
@@ -2649,7 +2649,7 @@ scene_event_0CAF6E [
   enemy-spawn < #20, #25, #00, @av6D_dive_bat, #2D, #0F, #00 >   ;1A
 ]
 
-scene_event_0CB04B [
+scene_6E_actors [
   actor-spawn < #05, #0A, #00, @player_character.PlayerCharacterDef >   ;00
   actor-spawn < #00, #00, #00, @camera_scroll_controller >   ;01
   actor-spawn < #11, #11, #00, @camera_scroll.ScrollCameraTrack >   ;02
@@ -2681,7 +2681,7 @@ scene_event_0CB04B [
   enemy-spawn < #39, #29, #00, @av6E_draco, #2E, #22, #00 >   ;1C
 ]
 
-scene_event_0CB13E [
+scene_6F_actors [
   actor-spawn < #05, #0A, #00, @player_character.PlayerCharacterDef >   ;00
   actor-spawn < #00, #00, #00, @camera_scroll_controller >   ;01
   actor-spawn < #11, #11, #00, @camera_scroll.ScrollCameraTrack >   ;02
@@ -2698,7 +2698,7 @@ scene_event_0CB13E [
   enemy-spawn < #24, #05, #00, @av6D_dive_bat, #2D, #28, #00 >   ;0D
 ]
 
-scene_event_0CB1AE [
+scene_70_actors [
   actor-spawn < #05, #0A, #00, @player_character.PlayerCharacterDef >   ;00
   actor-spawn < #00, #00, #00, @camera_scroll_controller >   ;01
   actor-spawn < #11, #11, #00, @camera_scroll.ScrollCameraTrack >   ;02
@@ -2723,7 +2723,7 @@ scene_event_0CB1AE [
   actor-spawn < #0A, #2E, #09, @slider_glide.SliderGlideTriggerSouth >   ;15
 ]
 
-scene_event_0CB258 [
+scene_71_actors [
   actor-spawn < #05, #0A, #00, @player_character.PlayerCharacterDef >   ;00
   actor-spawn < #00, #00, #00, @camera_scroll_controller >   ;01
   actor-spawn < #00, #01, #00, @scene_flag_init >   ;02
@@ -2734,7 +2734,7 @@ scene_event_0CB258 [
   enemy-spawn < #1E, #0E, #00, @av70_ramskull, #2E, #38, #00 >   ;07
 ]
 
-scene_event_0CB29E [
+scene_72_actors [
   actor-spawn < #05, #0A, #00, @player_character.PlayerCharacterDef >   ;00
   actor-spawn < #00, #00, #00, @camera_scroll_controller >   ;01
   actor-spawn < #00, #01, #00, @scene_flag_init >   ;02
@@ -2758,7 +2758,7 @@ scene_event_0CB29E [
   actor-spawn < #57, #08, #09, @slider_glide.SliderGlideTriggerNorthEntry >   ;14
 ]
 
-scene_event_0CB355 [
+scene_73_actors [
   actor-spawn < #05, #0A, #00, @player_character.PlayerCharacterDef >   ;00
   actor-spawn < #00, #00, #00, @camera_scroll_controller >   ;01
   actor-spawn < #11, #11, #00, @camera_scroll.ScrollCameraTrack >   ;02
@@ -2768,7 +2768,7 @@ scene_event_0CB355 [
   actor-spawn < #00, #01, #00, @av73_waterfall_sound >   ;06
 ]
 
-scene_event_0CB388 [
+scene_74_actors [
   actor-spawn < #05, #0A, #02, @player_character.PlayerCharacterDef >   ;00
   actor-spawn < #00, #00, #00, @camera_scroll_controller >   ;01
   actor-spawn < #07, #08, #00, @av74_kara >   ;02
@@ -2776,7 +2776,7 @@ scene_event_0CB388 [
   actor-spawn < #15, #09, #0F, @hidden_red_jewel >   ;04
 ]
 
-scene_event_0CB3AD [
+scene_75_actors [
   actor-spawn < #05, #0A, #02, @player_character.PlayerCharacterDef >   ;00
   actor-spawn < #00, #00, #00, @camera_scroll_controller >   ;01
   actor-spawn < #08, #1A, #01, @av75_voice_doors >   ;02
@@ -2795,7 +2795,7 @@ scene_event_0CB3AD [
   actor-spawn < #39, #08, #00, @av6C_portrait.av6C_portrait3 >   ;0F
 ]
 
-scene_event_0CB41F [
+scene_78_actors [
   actor-spawn < #25, #38, #02, @player_character.PlayerCharacterDef >   ;00
   actor-spawn < #00, #00, #00, @camera_scroll_controller >   ;01
   actor-spawn < #11, #11, #00, @camera_scroll.ScrollCameraTrack >   ;02
@@ -2845,7 +2845,7 @@ scene_event_0CB41F [
   actor-spawn < #12, #38, #11, @hidden_red_jewel >   ;2E
 ]
 
-scene_event_0CB572 [
+scene_79_actors [
   actor-spawn < #05, #09, #02, @player_character.PlayerCharacterDef >   ;00
   actor-spawn < #00, #00, #00, @camera_scroll_controller >   ;01
   actor-spawn < #11, #11, #00, @camera_scroll.ScrollCameraTrack >   ;02
@@ -2856,7 +2856,7 @@ scene_event_0CB572 [
   actor-spawn < #07, #0C, #00, @wa79_lance >   ;07
 ]
 
-scene_event_0CB5AC [
+scene_7A_actors [
   actor-spawn < #05, #09, #02, @player_character.PlayerCharacterDef >   ;00
   actor-spawn < #00, #00, #00, @camera_scroll_controller >   ;01
   actor-spawn < #11, #11, #00, @camera_scroll.ScrollCameraTrack >   ;02
@@ -2864,7 +2864,7 @@ scene_event_0CB5AC [
   actor-spawn < #0B, #0B, #00, @wa7A_lance >   ;04
 ]
 
-scene_event_0CB5D1 [
+scene_7B_actors [
   actor-spawn < #05, #09, #02, @player_character.PlayerCharacterDef >   ;00
   actor-spawn < #00, #00, #00, @camera_scroll_controller >   ;01
   actor-spawn < #11, #11, #00, @camera_scroll.ScrollCameraTrack >   ;02
@@ -2879,14 +2879,14 @@ scene_event_0CB5D1 [
   actor-spawn < #1A, #07, #13, @hidden_red_jewel >   ;0B
 ]
 
-scene_event_0CB62D [
+scene_7C_actors [
   actor-spawn < #05, #09, #02, @player_character.PlayerCharacterDef >   ;00
   actor-spawn < #00, #00, #00, @camera_scroll_controller >   ;01
   actor-spawn < #11, #11, #00, @camera_scroll.ScrollCameraTrack >   ;02
   actor-spawn < #04, #09, #01, @dark_space.dark_space2 >   ;03
 ]
 
-scene_event_0CB64B [
+scene_7D_actors [
   actor-spawn < #05, #09, #02, @player_character.PlayerCharacterDef >   ;00
   actor-spawn < #00, #00, #00, @camera_scroll_controller >   ;01
   actor-spawn < #11, #11, #00, @camera_scroll.ScrollCameraTrack >   ;02
@@ -2894,7 +2894,7 @@ scene_event_0CB64B [
   actor-spawn < #07, #08, #09, @wa78_women >   ;04
 ]
 
-scene_event_0CB670 [
+scene_7E_actors [
   actor-spawn < #05, #09, #02, @player_character.PlayerCharacterDef >   ;00
   actor-spawn < #00, #00, #00, @camera_scroll_controller >   ;01
   actor-spawn < #11, #11, #00, @camera_scroll.ScrollCameraTrack >   ;02
@@ -2902,7 +2902,7 @@ scene_event_0CB670 [
   actor-spawn < #03, #0A, #6B, @wa78_women >   ;04
 ]
 
-scene_event_0CB695 [
+scene_7F_actors [
   actor-spawn < #2E, #0C, #02, @player_character.PlayerCharacterDef >   ;00
   actor-spawn < #00, #00, #00, @camera_scroll_controller >   ;01
   actor-spawn < #11, #11, #00, @camera_scroll.ScrollCameraTrack >   ;02
@@ -2911,7 +2911,7 @@ scene_event_0CB695 [
   actor-spawn < #2B, #0B, #00, @wa7F_lance >   ;05
 ]
 
-scene_event_0CB6C1 [
+scene_82_actors [
   actor-spawn < #05, #0A, #00, @player_character.PlayerCharacterDef >   ;00
   actor-spawn < #00, #00, #00, @camera_scroll_controller >   ;01
   actor-spawn < #11, #11, #00, @camera_scroll.ScrollCameraVertical >   ;02
@@ -2958,7 +2958,7 @@ scene_event_0CB6C1 [
   actor-spawn < #40, #09, #03, @ramps.ramp_east >   ;2B
 ]
 
-scene_event_0CB845 [
+scene_83_actors [
   actor-spawn < #05, #0A, #00, @player_character.PlayerCharacterDef >   ;00
   actor-spawn < #00, #00, #00, @camera_scroll_controller >   ;01
   actor-spawn < #11, #11, #00, @camera_scroll.ScrollCameraVertical >   ;02
@@ -2988,7 +2988,7 @@ scene_event_0CB845 [
   actor-spawn < #31, #08, #11, @gw82_wall_spear >   ;1A
   actor-spawn < #32, #08, #21, @gw82_wall_spear >   ;1B
   actor-spawn < #33, #08, #31, @gw82_wall_spear >   ;1C
-  actor-spawn < #35, #1B, #03, @floor_button >   ;1D
+  actor-spawn < #35, #1B, #03, @hit_switch >   ;1D
   actor-spawn < #35, #1B, #00, @gw83_switch >   ;1E
   actor-spawn < #35, #29, #03, @gw82_necklace_stone >   ;1F
   actor-spawn < #2E, #05, #00, @gw83_lily >   ;20
@@ -2996,13 +2996,13 @@ scene_event_0CB845 [
   actor-spawn < #18, #09, #03, @ramps.ramp_east >   ;22
 ]
 
-scene_event_0CB966 [
+scene_84_actors [
   actor-spawn < #05, #0A, #00, @player_character.PlayerCharacterDef >   ;00
   actor-spawn < #00, #00, #00, @camera_scroll_controller >   ;01
   actor-spawn < #11, #11, #00, @camera_scroll.ScrollCameraVertical >   ;02
 ]
 
-scene_event_0CB97D [
+scene_85_actors [
   actor-spawn < #05, #0A, #00, @player_character.PlayerCharacterDef >   ;00
   actor-spawn < #00, #00, #00, @camera_scroll_controller >   ;01
   actor-spawn < #11, #11, #00, @camera_scroll.ScrollCameraVertical >   ;02
@@ -3047,16 +3047,16 @@ scene_event_0CB97D [
   actor-spawn < #34, #29, #00, @gw85_long_switch_spear >   ;29
   actor-spawn < #64, #19, #00, @gw85_multi_switch_spear >   ;2A
   actor-spawn < #65, #19, #00, @gw85_multi_switch_spear >   ;2B
-  actor-spawn < #18, #1A, #03, @floor_button >   ;2C
-  actor-spawn < #3B, #29, #05, @floor_button >   ;2D
-  actor-spawn < #29, #2B, #05, @floor_button >   ;2E
-  actor-spawn < #37, #2C, #07, @floor_button >   ;2F
-  actor-spawn < #64, #1D, #09, @floor_button >   ;30
+  actor-spawn < #18, #1A, #03, @hit_switch >   ;2C
+  actor-spawn < #3B, #29, #05, @hit_switch >   ;2D
+  actor-spawn < #29, #2B, #05, @hit_switch >   ;2E
+  actor-spawn < #37, #2C, #07, @hit_switch >   ;2F
+  actor-spawn < #64, #1D, #09, @hit_switch >   ;30
   actor-spawn < #00, #01, #00, @gw85_spin_dash_gate >   ;31
   actor-spawn < #06, #2B, #03, @dark_space.dark_space2 >   ;32
 ]
 
-scene_event_0CBB18 [
+scene_86_actors [
   actor-spawn < #05, #0A, #00, @player_character.PlayerCharacterDef >   ;00
   actor-spawn < #00, #00, #00, @camera_scroll_controller >   ;01
   actor-spawn < #11, #11, #00, @camera_scroll.ScrollCameraVertical >   ;02
@@ -3072,7 +3072,7 @@ scene_event_0CBB18 [
   actor-spawn < #15, #47, #05, @dark_space.dark_space2 >   ;0C
 ]
 
-scene_event_0CBB87 [
+scene_87_actors [
   actor-spawn < #05, #0A, #00, @player_character.PlayerCharacterDef >   ;00
   actor-spawn < #00, #00, #00, @camera_scroll_controller >   ;01
   actor-spawn < #11, #11, #00, @camera_scroll.ScrollCameraVertical >   ;02
@@ -3088,7 +3088,7 @@ scene_event_0CBB87 [
   enemy-spawn < #26, #2B, #00, @gw82_archer.gw87_statue_archer, #46, #98, #00 >   ;0C
   enemy-spawn < #2F, #2B, #00, @gw82_archer.gw87_statue_archer, #46, #99, #00 >   ;0D
   enemy-spawn < #28, #14, #00, @gw82_fire_bug, #33, #9A, #00 >   ;0E
-  actor-spawn < #2F, #28, #1F, @floor_button >   ;0F
+  actor-spawn < #2F, #28, #1F, @hit_switch >   ;0F
   actor-spawn < #27, #17, #01, @gw82_wall_spear >   ;10
   actor-spawn < #28, #17, #21, @gw82_wall_spear >   ;11
   actor-spawn < #29, #17, #41, @gw82_wall_spear >   ;12
@@ -3097,7 +3097,7 @@ scene_event_0CBB87 [
   actor-spawn < #2F, #17, #01, @gw82_wall_spear >   ;15
 ]
 
-scene_event_0CBC3B [
+scene_88_actors [
   actor-spawn < #05, #0A, #00, @player_character.PlayerCharacterDef >   ;00
   actor-spawn < #00, #00, #00, @camera_scroll_controller >   ;01
   actor-spawn < #11, #11, #00, @camera_scroll.ScrollCameraVertical >   ;02
@@ -3125,12 +3125,12 @@ scene_event_0CBC3B [
   actor-spawn < #17, #17, #01, @gw88_short_wall_spear >   ;18
 ]
 
-scene_event_0CBD0A [
+scene_89_actors [
   actor-spawn < #00, #00, #00, @camera_scroll_controller >   ;00
   actor-spawn < #00, #01, #00, @s89_new_babel >   ;01
 ]
 
-scene_event_0CBD1A [
+scene_8A_actors [
   actor-spawn < #05, #0A, #00, @player_character.PlayerCharacterDef >   ;00
   actor-spawn < #00, #00, #00, @camera_scroll_controller >   ;01
   actor-spawn < #11, #11, #00, @camera_scroll.ScrollCameraVertical >   ;02
@@ -3138,42 +3138,42 @@ scene_event_0CBD1A [
   actor-spawn < #00, #01, #01, @boss_clear_reward_handler >   ;04
 ]
 
-scene_event_0CBD41 [
+scene_8B_actors [
   actor-spawn < #05, #0A, #02, @player_character.PlayerCharacterDef >   ;00
   actor-spawn < #00, #00, #00, @camera_scroll_controller >   ;01
   actor-spawn < #11, #11, #00, @camera_scroll.ScrollCameraVertical >   ;02
   actor-spawn < #04, #1A, #00, @gw8B_lance_lily.gw8B_lance >   ;03
 ]
 
-scene_event_0CBD5F [
+scene_8C_actors [
   actor-spawn < #00, #01, #00, @pr8C_prologue1 >   ;00
   actor-spawn < #00, #01, #00, @pr8C_prologue5 >   ;01
-  actor-spawn < #00, #01, #00, @sFC_title_start_handler.sFC_actor_0BC9BD >   ;02
+  actor-spawn < #00, #01, #00, @sFC_title_start_handler.sFC_title_start_poll >   ;02
 ]
 
-scene_event_0CBD76 [
+scene_8D_actors [
   actor-spawn < #00, #01, #00, @pr8D_prologue2 >   ;00
-  actor-spawn < #00, #01, #00, @sFC_title_start_handler.sFC_actor_0BC9BD >   ;01
+  actor-spawn < #00, #01, #00, @sFC_title_start_handler.sFC_title_start_poll >   ;01
 ]
 
-scene_event_0CBD86 [
+scene_8E_actors [
   actor-spawn < #05, #0A, #00, @player_character.PlayerCharacterDef >   ;00
   actor-spawn < #00, #00, #00, @camera_scroll_controller >   ;01
   actor-spawn < #00, #12, #00, @camera_scroll.ScrollCameraTrack >   ;02
   actor-spawn < #00, #01, #00, @pr8E_prologue3 >   ;03
-  actor-spawn < #00, #01, #00, @sFC_title_start_handler.sFC_actor_0BC9BD >   ;04
+  actor-spawn < #00, #01, #00, @sFC_title_start_handler.sFC_title_start_poll >   ;04
 ]
 
-scene_event_0CBDAB [
+scene_8F_actors [
   actor-spawn < #00, #01, #00, @pr8F_prologue4 >   ;00
-  actor-spawn < #00, #01, #00, @sFC_title_start_handler.sFC_actor_0BC9BD >   ;01
+  actor-spawn < #00, #01, #00, @sFC_title_start_handler.sFC_title_start_poll >   ;01
 ]
 
-scene_event_0CBDBB [
+scene_90_actors [
   actor-spawn < #00, #01, #00, @s90_changed_world >
 ]
 
-scene_event_0CBDC4 [
+scene_91_actors [
   actor-spawn < #37, #44, #02, @player_character.PlayerCharacterDef >   ;00
   actor-spawn < #00, #00, #00, @camera_scroll_controller >   ;01
   actor-spawn < #11, #11, #00, @camera_scroll.ScrollCameraTrack >   ;02
@@ -3234,7 +3234,7 @@ scene_event_0CBDC4 [
   actor-spawn < #27, #32, #15, @hidden_red_jewel >   ;39
 ]
 
-scene_event_0CBF65 [
+scene_92_actors [
   actor-spawn < #05, #0A, #02, @player_character.PlayerCharacterDef >   ;00
   actor-spawn < #00, #00, #00, @camera_scroll_controller >   ;01
   actor-spawn < #11, #11, #00, @camera_scroll.ScrollCameraTrack >   ;02
@@ -3242,14 +3242,14 @@ scene_event_0CBF65 [
   actor-spawn < #08, #09, #00, @eu92_rofsky >   ;04
 ]
 
-scene_event_0CBF8A [
+scene_93_actors [
   actor-spawn < #05, #0A, #02, @player_character.PlayerCharacterDef >   ;00
   actor-spawn < #00, #00, #00, @camera_scroll_controller >   ;01
   actor-spawn < #11, #11, #00, @camera_scroll.ScrollCameraTrack >   ;02
   actor-spawn < #07, #09, #00, @eu93_found >   ;03
 ]
 
-scene_event_0CBFA8 [
+scene_94_actors [
   actor-spawn < #05, #0A, #02, @player_character.PlayerCharacterDef >   ;00
   actor-spawn < #00, #00, #00, @camera_scroll_controller >   ;01
   actor-spawn < #11, #11, #00, @camera_scroll.ScrollCameraTrack >   ;02
@@ -3257,7 +3257,7 @@ scene_event_0CBFA8 [
   actor-spawn < #0B, #0C, #6D, @eu91_men1 >   ;04
 ]
 
-scene_event_0CBFD6 [
+scene_95_actors [
   actor-spawn < #05, #0A, #02, @player_character.PlayerCharacterDef >   ;00
   actor-spawn < #00, #00, #00, @camera_scroll_controller >   ;01
   actor-spawn < #11, #11, #00, @camera_scroll.ScrollCameraTrack >   ;02
@@ -3267,7 +3267,7 @@ scene_event_0CBFD6 [
   actor-spawn < #2A, #0B, #00, @eu95_neil >   ;06
 ]
 
-scene_event_0CC012 [
+scene_96_actors [
   actor-spawn < #05, #0A, #02, @player_character.PlayerCharacterDef >   ;00
   actor-spawn < #00, #00, #00, @camera_scroll_controller >   ;01
   actor-spawn < #11, #11, #00, @camera_scroll.ScrollCameraTrack >   ;02
@@ -3276,7 +3276,7 @@ scene_event_0CC012 [
   actor-spawn < #0A, #0D, #00, @eu96_neil >   ;05
 ]
 
-scene_event_0CC048 [
+scene_97_actors [
   actor-spawn < #05, #0A, #02, @player_character.PlayerCharacterDef >   ;00
   actor-spawn < #00, #00, #00, @camera_scroll_controller >   ;01
   actor-spawn < #11, #11, #00, @camera_scroll.ScrollCameraTrack >   ;02
@@ -3286,14 +3286,14 @@ scene_event_0CC048 [
   actor-spawn < #10, #08, #00, @eu97_dark_medicine >   ;06
 ]
 
-scene_event_0CC07B [
+scene_98_actors [
   actor-spawn < #05, #0A, #02, @player_character.PlayerCharacterDef >   ;00
   actor-spawn < #00, #00, #00, @camera_scroll_controller >   ;01
   actor-spawn < #11, #11, #00, @camera_scroll.ScrollCameraTrack >   ;02
   actor-spawn < #07, #0A, #07, @eu91_women2 >   ;03
 ]
 
-scene_event_0CC099 [
+scene_99_actors [
   actor-spawn < #05, #0A, #02, @player_character.PlayerCharacterDef >   ;00
   actor-spawn < #00, #00, #00, @camera_scroll_controller >   ;01
   actor-spawn < #11, #11, #00, @camera_scroll.ScrollCameraTrack >   ;02
@@ -3301,7 +3301,7 @@ scene_event_0CC099 [
   actor-spawn < #04, #1A, #05, @eu91_men2 >   ;04
 ]
 
-scene_event_0CC0BE [
+scene_9A_actors [
   actor-spawn < #05, #0A, #02, @player_character.PlayerCharacterDef >   ;00
   actor-spawn < #00, #00, #00, @camera_scroll_controller >   ;01
   actor-spawn < #11, #11, #00, @camera_scroll.ScrollCameraTrack >   ;02
@@ -3310,14 +3310,14 @@ scene_event_0CC0BE [
   actor-spawn < #0A, #0A, #00, @eu9A_rudy >   ;05
 ]
 
-scene_event_0CC0EA [
+scene_9B_actors [
   actor-spawn < #05, #0A, #02, @player_character.PlayerCharacterDef >   ;00
   actor-spawn < #00, #00, #00, @camera_scroll_controller >   ;01
   actor-spawn < #11, #11, #00, @camera_scroll.ScrollCameraTrack >   ;02
   actor-spawn < #03, #0C, #01, @jeweler_gem >   ;03
 ]
 
-scene_event_0CC108 [
+scene_9C_actors [
   actor-spawn < #05, #0A, #02, @player_character.PlayerCharacterDef >   ;00
   actor-spawn < #00, #00, #00, @camera_scroll_controller >   ;01
   actor-spawn < #11, #11, #00, @camera_scroll.ScrollCameraTrack >   ;02
@@ -3325,7 +3325,7 @@ scene_event_0CC108 [
   actor-spawn < #03, #0B, #11, @eu91_men1 >   ;04
 ]
 
-scene_event_0CC12D [
+scene_9D_actors [
   actor-spawn < #05, #0A, #02, @player_character.PlayerCharacterDef >   ;00
   actor-spawn < #00, #00, #00, @camera_scroll_controller >   ;01
   actor-spawn < #11, #11, #00, @camera_scroll.ScrollCameraTrack >   ;02
@@ -3340,10 +3340,10 @@ scene_event_0CC12D [
   actor-spawn < #1E, #1C, #17, @hidden_red_jewel >   ;0B
 ]
 
-scene_event_0CC18A [
+scene_9F_actors [
 ]
 
-scene_event_0CC18C [
+scene_A0_actors [
   actor-spawn < #05, #0A, #00, @player_character.PlayerCharacterDef >   ;00
   actor-spawn < #00, #00, #00, @camera_scroll_controller >   ;01
   actor-spawn < #DF, #DF, #00, @camera_scroll.ScrollCameraInit >   ;02
@@ -3362,7 +3362,7 @@ scene_event_0CC18C [
   enemy-spawn < #18, #04, #30, @mtA0_acid_spider.mtA0_acid_spider5, #3C, #0B, #00 >   ;0F
 ]
 
-scene_event_0CC21C [
+scene_A1_actors [
   actor-spawn < #05, #0A, #00, @player_character.PlayerCharacterDef >   ;00
   actor-spawn < #00, #00, #00, @camera_scroll_controller >   ;01
   actor-spawn < #DF, #DF, #00, @camera_scroll.ScrollCameraInit >   ;02
@@ -3398,7 +3398,7 @@ scene_event_0CC21C [
   actor-spawn < #36, #28, #01, @movement_speed_zones.speed_zone_ns_slow >   ;20
 ]
 
-scene_event_0CC335 [
+scene_A2_actors [
   actor-spawn < #05, #0A, #00, @player_character.PlayerCharacterDef >   ;00
   actor-spawn < #00, #00, #00, @camera_scroll_controller >   ;01
   actor-spawn < #DF, #DF, #00, @camera_scroll.ScrollCameraInit >   ;02
@@ -3421,7 +3421,7 @@ scene_event_0CC335 [
   actor-spawn < #0C, #2E, #01, @movement_speed_zones.speed_zone_ns_slow >   ;13
 ]
 
-scene_event_0CC3DF [
+scene_A3_actors [
   actor-spawn < #05, #0A, #00, @player_character.PlayerCharacterDef >   ;00
   actor-spawn < #00, #00, #00, @camera_scroll_controller >   ;01
   actor-spawn < #DF, #DF, #00, @camera_scroll.ScrollCameraInit >   ;02
@@ -3458,7 +3458,7 @@ scene_event_0CC3DF [
   actor-spawn < #25, #11, #01, @movement_speed_zones.speed_zone_ew_slow >   ;21
 ]
 
-scene_event_0CC4F7 [
+scene_A4_actors [
   actor-spawn < #05, #0A, #00, @player_character.PlayerCharacterDef >   ;00
   actor-spawn < #00, #00, #00, @camera_scroll_controller >   ;01
   actor-spawn < #DF, #DF, #00, @camera_scroll.ScrollCameraInit >   ;02
@@ -3490,7 +3490,7 @@ scene_event_0CC4F7 [
   enemy-spawn < #16, #12, #30, @mtA0_acid_spider.mtA0_acid_spider5, #3C, #79, #00 >   ;1C
 ]
 
-scene_event_0CC5F8 [
+scene_A5_actors [
   actor-spawn < #05, #0A, #00, @player_character.PlayerCharacterDef >   ;00
   actor-spawn < #00, #00, #00, @camera_scroll_controller >   ;01
   actor-spawn < #DF, #DF, #00, @camera_scroll.ScrollCameraInit >   ;02
@@ -3524,7 +3524,7 @@ scene_event_0CC5F8 [
   actor-spawn < #14, #0E, #01, @movement_speed_zones.speed_zone_ew_slow >   ;1E
 ]
 
-scene_event_0CC703 [
+scene_A6_actors [
   actor-spawn < #05, #0A, #00, @player_character.PlayerCharacterDef >   ;00
   actor-spawn < #00, #00, #00, @camera_scroll_controller >   ;01
   actor-spawn < #DF, #DF, #00, @camera_scroll.ScrollCameraInit >   ;02
@@ -3545,7 +3545,7 @@ scene_event_0CC703 [
   enemy-spawn < #3C, #2B, #30, @mtA0_acid_spider.mtA0_acid_spider5, #3C, #AE, #00 >   ;11
 ]
 
-scene_event_0CC7A1 [
+scene_A7_actors [
   actor-spawn < #05, #0A, #00, @player_character.PlayerCharacterDef >   ;00
   actor-spawn < #00, #00, #00, @camera_scroll_controller >   ;01
   actor-spawn < #DF, #DF, #00, @camera_scroll.ScrollCameraInit >   ;02
@@ -3610,7 +3610,7 @@ scene_event_0CC7A1 [
   actor-spawn < #22, #29, #01, @movement_speed_zones.speed_zone_ns_slow >   ;3D
 ]
 
-scene_event_0CC9A3 [
+scene_A8_actors [
   actor-spawn < #05, #0A, #00, @player_character.PlayerCharacterDef >   ;00
   actor-spawn < #00, #00, #00, @camera_scroll_controller >   ;01
   actor-spawn < #DF, #DF, #00, @camera_scroll.ScrollCameraInit >   ;02
@@ -3624,13 +3624,13 @@ scene_event_0CC9A3 [
   enemy-spawn < #14, #0F, #30, @mtA1_yorrick_ns.mtA1_yorrick_1, #3D, #E7, #00 >   ;0A
 ]
 
-scene_event_0CCA02 [
+scene_A9_actors [
   actor-spawn < #05, #0A, #00, @player_character.PlayerCharacterDef >   ;00
   actor-spawn < #00, #00, #00, @camera_scroll_controller >   ;01
   actor-spawn < #DF, #DF, #00, @camera_scroll.ScrollCameraInit >   ;02
 ]
 
-scene_event_0CCA19 [
+scene_AC_actors [
   actor-spawn < #1C, #1E, #02, @player_character.PlayerCharacterDef >   ;00
   actor-spawn < #00, #00, #00, @camera_scroll_controller >   ;01
   actor-spawn < #11, #11, #00, @camera_scroll.ScrollCameraTrack >   ;02
@@ -3654,7 +3654,7 @@ scene_event_0CCA19 [
   actor-spawn < #0A, #0F, #00, @nvAC_staring_man.nvAC_staring_man2 >   ;14
 ]
 
-scene_event_0CCAAE [
+scene_AD_actors [
   actor-spawn < #05, #0A, #02, @player_character.PlayerCharacterDef >   ;00
   actor-spawn < #00, #00, #00, @camera_scroll_controller >   ;01
   actor-spawn < #11, #11, #00, @camera_scroll.ScrollCameraTrack >   ;02
@@ -3663,7 +3663,7 @@ scene_event_0CCAAE [
   actor-spawn < #08, #0E, #00, @nvAD_hamlet >   ;05
 ]
 
-scene_event_0CCADA [
+scene_AE_actors [
   actor-spawn < #05, #0A, #02, @player_character.PlayerCharacterDef >   ;00
   actor-spawn < #00, #00, #00, @camera_scroll_controller >   ;01
   actor-spawn < #11, #11, #00, @camera_scroll.ScrollCameraTrack >   ;02
@@ -3675,7 +3675,7 @@ scene_event_0CCADA [
   actor-spawn < #03, #0D, #19, @hidden_red_jewel >   ;08
 ]
 
-scene_event_0CCB1B [
+scene_B0_actors [
   actor-spawn < #05, #0A, #00, @player_character.PlayerCharacterDef >   ;00
   actor-spawn < #00, #00, #00, @camera_scroll_controller >   ;01
   actor-spawn < #11, #11, #00, @camera_scroll.ScrollCameraTrack >   ;02
@@ -3698,7 +3698,7 @@ scene_event_0CCB1B [
   enemy-spawn < #21, #1C, #00, @awB0_zombie, #46, #0F, #00 >   ;13
 ]
 
-scene_event_0CCBD8 [
+scene_B1_actors [
   actor-spawn < #05, #0A, #00, @player_character.PlayerCharacterDef >   ;00
   actor-spawn < #00, #00, #00, @camera_scroll_controller >   ;01
   enemy-spawn < #0B, #15, #00, @awB1_goldcap, #42, #10, #00 >   ;02
@@ -3722,10 +3722,10 @@ scene_event_0CCBD8 [
   enemy-spawn < #7A, #08, #00, @awB1_gorgon.awB1_gorgon2, #45, #22, #00 >   ;14
 ]
 
-scene_event_0CCCA5 [
+scene_B2_actors [
   actor-spawn < #05, #0A, #00, @player_character.PlayerCharacterDef >   ;00
   actor-spawn < #00, #00, #00, @camera_scroll_controller >   ;01
-  actor-spawn < #07, #27, #00, @awB2_stair_climb >   ;02
+  actor-spawn < #07, #27, #00, @awB2_slider_glide_trigger >   ;02
   actor-spawn < #07, #1E, #13, @slider_glide.SliderGlideTriggerSouth >   ;03
   enemy-spawn < #0B, #6D, #00, @awB1_goldcap, #42, #30, #00 >   ;04
   enemy-spawn < #08, #0C, #00, @awB1_goldcap, #42, #31, #00 >   ;05
@@ -3740,11 +3740,11 @@ scene_event_0CCCA5 [
   enemy-spawn < #0B, #09, #00, @awB1_gorgon.awB1_gorgon2, #45, #3A, #00 >   ;0E
 ]
 
-scene_event_0CCD26 [
+scene_B3_actors [
   actor-spawn < #05, #0A, #00, @player_character.PlayerCharacterDef >   ;00
   actor-spawn < #00, #00, #00, @camera_scroll_controller >   ;01
   actor-spawn < #66, #07, #03, @ramps.ramp_west >   ;02
-  actor-spawn < #00, #01, #00, @awB3_vine_reveal >   ;03
+  actor-spawn < #00, #01, #00, @awB3_ledge_jump_trigger >   ;03
   enemy-spawn < #18, #13, #00, @awB1_goldcap, #42, #40, #00 >   ;04
   enemy-spawn < #71, #05, #06, @awB1_wall_walker.awB1_wall_walker4, #43, #41, #00 >   ;05
   enemy-spawn < #71, #10, #02, @awB1_wall_walker.awB1_wall_walker4, #43, #42, #00 >   ;06
@@ -3754,7 +3754,7 @@ scene_event_0CCD26 [
   enemy-spawn < #47, #05, #00, @awB1_wall_walker.awB1_wall_walker2, #44, #46, #00 >   ;0A
 ]
 
-scene_event_0CCD83 [
+scene_B4_actors [
   actor-spawn < #05, #0A, #00, @player_character.PlayerCharacterDef >   ;00
   actor-spawn < #00, #00, #00, @camera_scroll_controller >   ;01
   actor-spawn < #00, #01, #00, @awB4_snake_pit_entry >   ;02
@@ -3767,7 +3767,7 @@ scene_event_0CCD83 [
   enemy-spawn < #13, #15, #00, @awB1_wall_walker.awB1_wall_walker4, #43, #55, #00 >   ;09
 ]
 
-scene_event_0CCDD7 [
+scene_B5_actors [
   actor-spawn < #05, #0A, #00, @player_character.PlayerCharacterDef >   ;00
   actor-spawn < #00, #00, #00, @camera_scroll_controller >   ;01
   actor-spawn < #06, #0E, #0F, @slider_glide.SliderGlideTriggerSouth >   ;02
@@ -3790,7 +3790,7 @@ scene_event_0CCDD7 [
   enemy-spawn < #0C, #74, #00, @awB1_gorgon, #45, #6A, #00 >   ;13
 ]
 
-scene_event_0CCE7B [
+scene_B6_actors [
   actor-spawn < #05, #0A, #00, @player_character.PlayerCharacterDef >   ;00
   actor-spawn < #00, #00, #00, @camera_scroll_controller >   ;01
   actor-spawn < #11, #11, #00, @camera_scroll.ScrollCameraTrack >   ;02
@@ -3837,7 +3837,7 @@ scene_event_0CCE7B [
   actor-spawn < #53, #28, #00, @awB6_bones >   ;2B
 ]
 
-scene_event_0CD005 [
+scene_B7_actors [
   actor-spawn < #05, #0A, #00, @player_character.PlayerCharacterDef >   ;00
   actor-spawn < #00, #00, #00, @camera_scroll_controller >   ;01
   enemy-spawn < #03, #10, #00, @awB7_sliding_gate, #45, #A0, #00 >   ;02
@@ -3854,7 +3854,7 @@ scene_event_0CD005 [
   enemy-spawn < #4A, #15, #06, @awB1_wall_walker.awB1_wall_walker3, #43, #AB, #00 >   ;0D
 ]
 
-scene_event_0CD092 [
+scene_B8_actors [
   actor-spawn < #05, #0A, #00, @player_character.PlayerCharacterDef >   ;00
   actor-spawn < #00, #00, #00, @camera_scroll_controller >   ;01
   actor-spawn < #08, #06, #05, @dark_space.dark_space2 >   ;02
@@ -3866,7 +3866,7 @@ scene_event_0CD092 [
   enemy-spawn < #0C, #3D, #02, @awB1_wall_walker.awB1_wall_walker4, #43, #B5, #6F >   ;08
 ]
 
-scene_event_0CD0DF [
+scene_B9_actors [
   actor-spawn < #05, #0A, #00, @player_character.PlayerCharacterDef >   ;00
   actor-spawn < #00, #00, #00, @camera_scroll_controller >   ;01
   enemy-spawn < #07, #16, #00, @awB1_goldcap, #42, #B8, #00 >   ;02
@@ -3879,7 +3879,7 @@ scene_event_0CD0DF [
   enemy-spawn < #0B, #45, #00, @awB1_wall_walker.awB1_wall_walker2, #3A, #BF, #00 >   ;09
 ]
 
-scene_event_0CD137 [
+scene_BA_actors [
   actor-spawn < #05, #0A, #00, @player_character.PlayerCharacterDef >   ;00
   actor-spawn < #00, #00, #00, @camera_scroll_controller >   ;01
   actor-spawn < #11, #11, #00, @camera_scroll.ScrollCameraTrack >   ;02
@@ -3892,7 +3892,7 @@ scene_event_0CD137 [
   actor-spawn < #03, #42, #00, @awBA_bones >   ;09
 ]
 
-scene_event_0CD197 [
+scene_BB_actors [
   actor-spawn < #05, #0A, #00, @player_character.PlayerCharacterDef >   ;00
   actor-spawn < #00, #00, #00, @camera_scroll_controller >   ;01
   actor-spawn < #2B, #1B, #03, @dark_space.dark_space2 >   ;02
@@ -3905,7 +3905,7 @@ scene_event_0CD197 [
   enemy-spawn < #21, #07, #06, @awB1_wall_walker.awB1_wall_walker4, #43, #CD, #00 >   ;09
 ]
 
-scene_event_0CD1F4 [
+scene_BC_actors [
   actor-spawn < #05, #0A, #00, @player_character.PlayerCharacterDef >   ;00
   actor-spawn < #00, #00, #00, @camera_scroll_controller >   ;01
   actor-spawn < #00, #01, #00, @awBC_blinding_light >   ;02
@@ -3928,7 +3928,7 @@ scene_event_0CD1F4 [
   enemy-spawn < #03, #10, #02, @awB1_wall_walker.awB1_wall_walker4, #43, #D6, #00 >   ;13
 ]
 
-scene_event_0CD29A [
+scene_BD_actors [
   actor-spawn < #05, #0A, #00, @player_character.PlayerCharacterDef >   ;00
   actor-spawn < #00, #00, #00, @camera_scroll_controller >   ;01
   actor-spawn < #00, #01, #00, @awBD_fall_trigger >   ;02
@@ -3949,7 +3949,7 @@ scene_event_0CD29A [
   enemy-spawn < #0E, #1C, #00, @awB1_gorgon.awB1_gorgon2, #45, #EA, #00 >   ;11
 ]
 
-scene_event_0CD339 [
+scene_BE_actors [
   actor-spawn < #05, #0A, #00, @player_character.PlayerCharacterDef >   ;00
   actor-spawn < #00, #00, #00, @camera_scroll_controller >   ;01
   enemy-spawn < #20, #2B, #04, @awB1_wall_walker.awB1_wall_walker3, #43, #F0, #00 >   ;02
@@ -3961,20 +3961,20 @@ scene_event_0CD339 [
   enemy-spawn < #25, #2B, #00, @awB1_gorgon.awB1_gorgon2, #45, #F6, #00 >   ;08
 ]
 
-scene_event_0CD392 [
+scene_BF_actors [
   actor-spawn < #05, #0A, #02, @player_character.PlayerCharacterDef >   ;00
   actor-spawn < #00, #00, #00, @camera_scroll_controller >   ;01
   actor-spawn < #0F, #0B, #00, @awBF_spirit_guide >   ;02
 ]
 
-scene_event_0CD3A9 [
+scene_C0_actors [
   actor-spawn < #00, #01, #00, @future_vision_cutscene.FutureVisionCutscene >
 ]
 
-scene_event_0CD3B2 [
+scene_C3_actors [
   actor-spawn < #05, #0A, #32, @player_character.PlayerCharacterDef >   ;00
   actor-spawn < #00, #00, #00, @camera_scroll_controller >   ;01
-  actor-spawn < #03, #02, #00, @visual_effect_pipeline.effect_position_update >   ;02
+  actor-spawn < #03, #02, #00, @layer1_scroll_actors.Layer1DriftWrapped >   ;02
   actor-spawn < #00, #01, #00, @overworld_exit >   ;03
   actor-spawn < #02, #07, #01, @dark_space >   ;04
   actor-spawn < #0E, #10, #30, @daC3_man1 >   ;05
@@ -3995,7 +3995,7 @@ scene_event_0CD3B2 [
   actor-spawn < #28, #05, #1B, @hidden_red_jewel >   ;14
 ]
 
-scene_event_0CD454 [
+scene_C4_actors [
   actor-spawn < #07, #0B, #02, @player_character.PlayerCharacterDef >   ;00
   actor-spawn < #00, #00, #00, @camera_scroll_controller >   ;01
   actor-spawn < #11, #11, #00, @camera_scroll.ScrollCameraTrack >   ;02
@@ -4003,7 +4003,7 @@ scene_event_0CD454 [
   actor-spawn < #08, #09, #00, @daC4_erik >   ;04
 ]
 
-scene_event_0CD479 [
+scene_C5_actors [
   actor-spawn < #05, #0A, #02, @player_character.PlayerCharacterDef >   ;00
   actor-spawn < #00, #00, #00, @camera_scroll_controller >   ;01
   actor-spawn < #11, #11, #00, @camera_scroll.ScrollCameraTrack >   ;02
@@ -4014,14 +4014,14 @@ scene_event_0CD479 [
   actor-spawn < #09, #0B, #07, @daC5_weaver >   ;07
 ]
 
-scene_event_0CD4B3 [
+scene_C6_actors [
   actor-spawn < #05, #0A, #02, @player_character.PlayerCharacterDef >   ;00
   actor-spawn < #00, #00, #00, @camera_scroll_controller >   ;01
   actor-spawn < #11, #11, #00, @camera_scroll.ScrollCameraTrack >   ;02
   actor-spawn < #07, #09, #00, @daC6_snake_panic >   ;03
 ]
 
-scene_event_0CD4D1 [
+scene_C7_actors [
   actor-spawn < #05, #0A, #02, @player_character.PlayerCharacterDef >   ;00
   actor-spawn < #00, #00, #00, @camera_scroll_controller >   ;01
   actor-spawn < #11, #11, #00, @camera_scroll.ScrollCameraTrack >   ;02
@@ -4030,21 +4030,21 @@ scene_event_0CD4D1 [
   actor-spawn < #08, #0A, #00, @daC7_explorer3 >   ;05
 ]
 
-scene_event_0CD4FD [
+scene_C8_actors [
   actor-spawn < #05, #0A, #02, @player_character.PlayerCharacterDef >   ;00
   actor-spawn < #00, #00, #00, @camera_scroll_controller >   ;01
   actor-spawn < #11, #11, #00, @camera_scroll.ScrollCameraTrack >   ;02
   actor-spawn < #07, #09, #00, @daC8_neil >   ;03
 ]
 
-scene_event_0CD51B [
+scene_C9_actors [
   actor-spawn < #05, #0A, #02, @player_character.PlayerCharacterDef >   ;00
   actor-spawn < #00, #00, #00, @camera_scroll_controller >   ;01
   actor-spawn < #11, #11, #00, @camera_scroll.ScrollCameraTrack >   ;02
   actor-spawn < #07, #0A, #00, @daC9_businessman >   ;03
 ]
 
-scene_event_0CD539 [
+scene_CC_actors [
   actor-spawn < #05, #0A, #30, @player_character.PlayerCharacterDef >   ;00
   actor-spawn < #00, #00, #00, @camera_scroll_controller >   ;01
   actor-spawn < #00, #01, #00, @overworld_exit >   ;02
@@ -4057,7 +4057,7 @@ scene_event_0CD539 [
   actor-spawn < #36, #2A, #1D, @hidden_red_jewel >   ;09
 ]
 
-scene_event_0CD58C [
+scene_CD_actors [
   actor-spawn < #05, #0A, #32, @player_character.PlayerCharacterDef >   ;00
   actor-spawn < #00, #00, #00, @camera_scroll_controller >   ;01
   actor-spawn < #02, #0B, #00, @pyCD_flame_statue >   ;02
@@ -4068,7 +4068,7 @@ scene_event_0CD58C [
   actor-spawn < #00, #01, #00, @pyCD_puzzle >   ;07
 ]
 
-scene_event_0CD5C6 [
+scene_CE_actors [
   actor-spawn < #05, #0A, #30, @player_character.PlayerCharacterDef >   ;00
   actor-spawn < #00, #00, #00, @camera_scroll_controller >   ;01
   actor-spawn < #31, #0E, #03, @ramps.ramp_east >   ;02
@@ -4087,7 +4087,7 @@ scene_event_0CD5C6 [
   enemy-spawn < #10, #3D, #00, @pyCC_mystic_ball.pyCC_mystic_ball2, #4F, #0E, #00 >   ;0F
 ]
 
-scene_event_0CD650 [
+scene_CF_actors [
   actor-spawn < #05, #0A, #30, @player_character.PlayerCharacterDef >   ;00
   actor-spawn < #00, #00, #00, @camera_scroll_controller >   ;01
   actor-spawn < #31, #3C, #03, @ramps.ramp_east >   ;02
@@ -4109,10 +4109,10 @@ scene_event_0CD650 [
   enemy-spawn < #48, #2F, #00, @pyCE_tuts, #4E, #1D, #00 >   ;12
 ]
 
-scene_event_0CD6F3 [
+scene_D0_actors [
   actor-spawn < #05, #0A, #30, @player_character.PlayerCharacterDef >   ;00
   actor-spawn < #00, #00, #00, @camera_scroll_controller >   ;01
-  actor-spawn < #26, #15, #01, @pyD0_breakable_wall >   ;02
+  actor-spawn < #26, #15, #01, @pyD0_ledge_jump_trigger >   ;02
   enemy-spawn < #2B, #15, #00, @pyCC_mystic_ball.pyCC_mystic_ball3, #4F, #20, #00 >   ;03
   enemy-spawn < #1E, #15, #00, @pyCC_mystic_ball.pyCC_mystic_ball3, #4F, #21, #00 >   ;04
   enemy-spawn < #27, #12, #00, @pyCC_mystic_ball.pyCC_mystic_ball2, #4F, #22, #00 >   ;05
@@ -4123,10 +4123,10 @@ scene_event_0CD6F3 [
   enemy-spawn < #33, #4D, #00, @pyCE_tuts, #4E, #27, #00 >   ;0A
 ]
 
-scene_event_0CD752 [
+scene_D1_actors [
   actor-spawn < #05, #0A, #30, @player_character.PlayerCharacterDef >   ;00
   actor-spawn < #00, #00, #00, @camera_scroll_controller >   ;01
-  actor-spawn < #36, #19, #03, @pyD0_breakable_wall >   ;02
+  actor-spawn < #36, #19, #03, @pyD0_ledge_jump_trigger >   ;02
   actor-spawn < #32, #49, #00, @pyCC_entrance_portal >   ;03
   enemy-spawn < #35, #19, #00, @pyCC_mystic_ball.pyCC_mystic_ball3, #4F, #30, #00 >   ;04
   enemy-spawn < #36, #19, #00, @pyCC_mystic_ball.pyCC_mystic_ball3, #4F, #31, #00 >   ;05
@@ -4149,7 +4149,7 @@ scene_event_0CD752 [
   enemy-spawn < #27, #5C, #00, @pyCE_tuts, #4E, #42, #00 >   ;16
 ]
 
-scene_event_0CD81B [
+scene_D2_actors [
   actor-spawn < #05, #0A, #30, @player_character.PlayerCharacterDef >   ;00
   actor-spawn < #00, #00, #00, @camera_scroll_controller >   ;01
   enemy-spawn < #26, #15, #00, @pyD2_haunt, #4C, #48, #00 >   ;02
@@ -4176,7 +4176,7 @@ scene_event_0CD81B [
   enemy-spawn < #10, #3B, #00, @pyCE_tuts, #4E, #5D, #00 >   ;17
 ]
 
-scene_event_0CD8F1 [
+scene_D3_actors [
   actor-spawn < #05, #0A, #30, @player_character.PlayerCharacterDef >   ;00
   actor-spawn < #00, #00, #00, @camera_scroll_controller >   ;01
   actor-spawn < #79, #25, #00, @pyCC_entrance_portal >   ;02
@@ -4199,7 +4199,7 @@ scene_event_0CD8F1 [
   enemy-spawn < #44, #28, #00, @pyCE_tuts, #4E, #70, #00 >   ;13
 ]
 
-scene_event_0CD9A1 [
+scene_D4_actors [
   actor-spawn < #05, #0A, #30, @player_character.PlayerCharacterDef >   ;00
   actor-spawn < #00, #00, #00, @camera_scroll_controller >   ;01
   actor-spawn < #22, #1B, #E5, @pyD4_falling_orb >   ;02
@@ -4229,7 +4229,7 @@ scene_event_0CD9A1 [
   actor-spawn < #42, #4C, #00, @pyCC_entrance_portal >   ;1A
 ]
 
-scene_event_0CDA80 [
+scene_D5_actors [
   actor-spawn < #05, #0A, #30, @player_character.PlayerCharacterDef >   ;00
   actor-spawn < #00, #00, #00, @camera_scroll_controller >   ;01
   actor-spawn < #04, #4C, #00, @pyCC_entrance_portal >   ;02
@@ -4255,7 +4255,7 @@ scene_event_0CDA80 [
   enemy-spawn < #4D, #4B, #00, @pyCC_blaster, #51, #A3, #00 >   ;16
 ]
 
-scene_event_0CDB4B [
+scene_D6_actors [
   actor-spawn < #05, #0A, #30, @player_character.PlayerCharacterDef >   ;00
   actor-spawn < #00, #00, #00, @camera_scroll_controller >   ;01
   actor-spawn < #11, #11, #00, @camera_scroll.ScrollCameraAccumulate >   ;02
@@ -4283,7 +4283,7 @@ scene_event_0CDB4B [
   enemy-spawn < #29, #3D, #00, @pyCC_blaster, #51, #B8, #00 >   ;18
 ]
 
-scene_event_0CDC1E [
+scene_D7_actors [
   actor-spawn < #05, #0A, #30, @player_character.PlayerCharacterDef >   ;00
   actor-spawn < #00, #00, #00, @camera_scroll_controller >   ;01
   actor-spawn < #11, #11, #00, @camera_scroll.ScrollCameraAccumulate >   ;02
@@ -4313,7 +4313,7 @@ scene_event_0CDC1E [
   enemy-spawn < #34, #5D, #00, @pyCC_blaster, #51, #CF, #00 >   ;1A
 ]
 
-scene_event_0CDCFD [
+scene_D8_actors [
   actor-spawn < #05, #0A, #30, @player_character.PlayerCharacterDef >   ;00
   actor-spawn < #00, #00, #00, @camera_scroll_controller >   ;01
   actor-spawn < #44, #1C, #00, @pyCC_entrance_portal >   ;02
@@ -4354,7 +4354,7 @@ scene_event_0CDCFD [
   enemy-spawn < #02, #4D, #00, @pyCC_blaster, #51, #F2, #00 >   ;25
 ]
 
-scene_event_0CDE4F [
+scene_D9_actors [
   actor-spawn < #05, #0A, #00, @player_character.PlayerCharacterDef >   ;00
   actor-spawn < #00, #00, #00, @camera_scroll_controller >   ;01
   actor-spawn < #11, #11, #00, @camera_scroll.ScrollCameraAccumulate >   ;02
@@ -4384,7 +4384,7 @@ scene_event_0CDE4F [
   enemy-spawn < #7D, #2D, #00, @pyD2_haunt.pyD5_haunt2, #4C, #FD, #00 >   ;1A
 ]
 
-scene_event_0CDF3C [
+scene_DA_actors [
   actor-spawn < #05, #0A, #30, @player_character.PlayerCharacterDef >   ;00
   actor-spawn < #00, #00, #00, @camera_scroll_controller >   ;01
   actor-spawn < #07, #07, #00, @pyDA_lithograph1 >   ;02
@@ -4395,7 +4395,7 @@ scene_event_0CDF3C [
   actor-spawn < #57, #07, #00, @pyDA_lithograph6 >   ;07
 ]
 
-scene_event_0CDF76 [
+scene_DB_actors [
   actor-spawn < #05, #0A, #00, @player_character.PlayerCharacterDef >   ;00
   actor-spawn < #00, #00, #00, @camera_scroll_controller >   ;01
   actor-spawn < #11, #11, #00, @camera_scroll.ScrollCameraAccumulate >   ;02
@@ -4407,7 +4407,7 @@ scene_event_0CDF76 [
   enemy-spawn < #6C, #0F, #00, @pyCC_mystic_ball, #4F, #BF, #00 >   ;08
 ]
 
-scene_event_0CDFBF [
+scene_DD_actors [
   actor-spawn < #05, #0A, #30, @player_character.PlayerCharacterDef >   ;00
   actor-spawn < #00, #00, #00, @camera_scroll_controller >   ;01
   actor-spawn < #11, #11, #00, @camera_scroll.ScrollCameraTrack >   ;02
@@ -4421,13 +4421,13 @@ scene_event_0CDFBF [
   actor-spawn < #00, #01, #01, @boss_clear_reward_handler >   ;0A
 ]
 
-scene_event_0CE010 [
+scene_DC_actors [
   actor-spawn < #00, #01, #00, @player_character.PlayerCharacterDef >   ;00
-  actor-spawn < #00, #00, #00, @visual_effect_pipeline.effect_velocity_init >   ;01
+  actor-spawn < #00, #00, #00, @layer1_scroll_actors.Layer1DriftUnbounded >   ;01
   actor-spawn < #08, #0B, #00, @btDC_plane_jumping >   ;02
 ]
 
-scene_event_0CE027 [
+scene_DE_actors [
   actor-spawn < #05, #0A, #32, @player_character.PlayerCharacterDef >   ;00
   actor-spawn < #00, #00, #00, @camera_scroll_controller >   ;01
   actor-spawn < #17, #0B, #00, @btDE_olman >   ;02
@@ -4435,7 +4435,7 @@ scene_event_0CE027 [
   actor-spawn < #00, #01, #00, @btDE_monologue >   ;04
 ]
 
-scene_event_0CE04C [
+scene_DF_actors [
   actor-spawn < #07, #0E, #02, @player_character.PlayerCharacterDef >   ;00
   actor-spawn < #00, #00, #00, @camera_scroll_controller >   ;01
   actor-spawn < #11, #11, #00, @camera_scroll.ScrollCameraTrack >   ;02
@@ -4449,7 +4449,7 @@ scene_event_0CE04C [
   actor-spawn < #3F, #1A, #1F, @hidden_red_jewel >   ;0A
 ]
 
-scene_event_0CE09B [
+scene_E0_actors [
   actor-spawn < #07, #0E, #02, @player_character.PlayerCharacterDef >   ;00
   actor-spawn < #00, #00, #00, @camera_scroll_controller >   ;01
   actor-spawn < #11, #11, #00, @camera_scroll.ScrollCameraTrack >   ;02
@@ -4463,7 +4463,7 @@ scene_event_0CE09B [
   actor-spawn < #3A, #3A, #09, @btDF_spirits >   ;0A
 ]
 
-scene_event_0CE0EA [
+scene_E1_actors [
   actor-spawn < #07, #0E, #02, @player_character.PlayerCharacterDef >   ;00
   actor-spawn < #00, #00, #00, @camera_scroll_controller >   ;01
   actor-spawn < #11, #11, #00, @camera_scroll.ScrollCameraTrack >   ;02
@@ -4472,14 +4472,14 @@ scene_event_0CE0EA [
   actor-spawn < #15, #6E, #00, @btE1_comet_soon >   ;05
 ]
 
-scene_event_0CE116 [
+scene_E2_actors [
   actor-spawn < #07, #0E, #02, @player_character.PlayerCharacterDef >   ;00
   actor-spawn < #00, #00, #00, @camera_scroll_controller >   ;01
   actor-spawn < #11, #11, #00, @camera_scroll.ScrollCameraTrack >   ;02
   actor-spawn < #18, #70, #00, @btE2_brought_back >   ;03
 ]
 
-scene_event_0CE134 [
+scene_E3_actors [
   actor-spawn < #07, #0E, #02, @player_character.PlayerCharacterDef >   ;00
   actor-spawn < #00, #00, #00, @camera_scroll_controller >   ;01
   actor-spawn < #11, #11, #00, @camera_scroll.ScrollCameraTrack >   ;02
@@ -4490,7 +4490,7 @@ scene_event_0CE134 [
   actor-spawn < #28, #1A, #00, @btE3_dao_travel_spirit >   ;07
 ]
 
-scene_event_0CE16E [
+scene_E4_actors [
   actor-spawn < #07, #0E, #02, @player_character.PlayerCharacterDef >   ;00
   actor-spawn < #00, #00, #00, @camera_scroll_controller >   ;01
   actor-spawn < #11, #41, #00, @camera_scroll.ScrollCameraTrack >   ;02
@@ -4498,13 +4498,13 @@ scene_event_0CE16E [
   actor-spawn < #11, #15, #00, @btE4_kara >   ;04
 ]
 
-scene_event_0CE193 [
+scene_E5_actors [
   actor-spawn < #09, #0B, #32, @player_character.PlayerCharacterDef >   ;00
   actor-spawn < #00, #00, #00, @camera_scroll_controller >   ;01
   actor-spawn < #07, #0B, #30, @sE5_epilogue >   ;02
 ]
 
-scene_event_0CE1AA [
+scene_F7_actors [
   actor-spawn < #12, #01, #00, @sF7_credits_player.sF7_actor_09DFF8 >   ;00
   actor-spawn < #12, #01, #00, @sF7_credits_npc_a.sF7_actor_09E26C >   ;01
   actor-spawn < #12, #01, #00, @sF7_credits_npc_b.sF7_actor_09E3EB >   ;02
@@ -4514,27 +4514,27 @@ scene_event_0CE1AA [
   actor-spawn < #00, #01, #00, @sF7_credits >   ;06
 ]
 
-scene_event_0CE1DD [
+scene_E6_actors [
   actor-spawn < #05, #0A, #00, @player_character.PlayerCharacterDef >   ;00
   actor-spawn < #00, #00, #00, @camera_scroll_controller >   ;01
-  actor-spawn < #01, #82, #00, @visual_effect_pipeline.effect_position_update >   ;02
+  actor-spawn < #01, #82, #00, @layer1_scroll_actors.Layer1DriftWrapped >   ;02
   actor-spawn < #00, #01, #00, @sE6_gaia >   ;03
 ]
 
-scene_event_0CE202 [
+scene_E7_actors [
   actor-spawn < #05, #0A, #00, @player_character.PlayerCharacterDef >   ;00
   actor-spawn < #00, #01, #00, @sE7_space_flight_controller >   ;01
 ]
 
-scene_event_0CE212 [
+scene_E8_actors [
   actor-spawn < #05, #0A, #00, @player_character.PlayerCharacterDef >   ;00
   enemy-spawn < #00, #01, #00, @sE8_dark_gaia, #54, #00, #00 >   ;01
 ]
 
-scene_event_0CE224 [
+scene_E9_actors [
   actor-spawn < #33, #3E, #00, @player_character.PlayerCharacterDef >   ;00
   actor-spawn < #00, #00, #00, @camera_scroll_controller >   ;01
-  actor-spawn < #81, #02, #00, @visual_effect_pipeline.effect_position_update >   ;02
+  actor-spawn < #81, #02, #00, @layer1_scroll_actors.Layer1DriftWrapped >   ;02
   actor-spawn < #28, #2E, #17, @slider_glide.SliderGlideTriggerNorth >   ;03
   actor-spawn < #28, #23, #17, @slider_glide.SliderGlideTriggerSouth >   ;04
   actor-spawn < #00, #01, #00, @sE9_mansion_intro >   ;05
@@ -4578,63 +4578,63 @@ scene_event_0CE224 [
   enemy-spawn < #29, #13, #00, @dm3D_grundit, #63, #00, #00 >   ;2B
 ]
 
-scene_event_0CE3A6 [
+scene_EA_actors [
   actor-spawn < #05, #0A, #00, @player_character.PlayerCharacterDef >   ;00
   actor-spawn < #00, #00, #00, @camera_scroll_controller >   ;01
-  actor-spawn < #83, #04, #00, @visual_effect_pipeline.effect_position_update >   ;02
+  actor-spawn < #83, #04, #00, @layer1_scroll_actors.Layer1DriftWrapped >   ;02
   actor-spawn < #00, #01, #00, @btEA_conveyor_controller >   ;03
   enemy-spawn < #08, #07, #00, @sEA_solid_arm, #5F, #00, #00 >   ;04
 ]
 
-scene_event_0CE3CD [
+scene_EB_actors [
   actor-spawn < #05, #0A, #00, @player_character.PlayerCharacterDef >   ;00
   actor-spawn < #00, #00, #00, @camera_scroll_controller >   ;01
-  actor-spawn < #03, #86, #00, @visual_effect_pipeline.effect_position_update >   ;02
+  actor-spawn < #03, #86, #00, @layer1_scroll_actors.Layer1DriftWrapped >   ;02
 ]
 
-scene_event_0CE3EB [
+scene_EC_actors [
   actor-spawn < #05, #0A, #00, @player_character.PlayerCharacterDef >   ;00
   actor-spawn < #00, #00, #00, @camera_scroll_controller >   ;01
-  actor-spawn < #01, #82, #00, @visual_effect_pipeline.effect_position_update >   ;02
+  actor-spawn < #01, #82, #00, @layer1_scroll_actors.Layer1DriftWrapped >   ;02
 ]
 
-scene_event_0CE409 [
+scene_ED_actors [
   actor-spawn < #05, #0A, #00, @player_character.PlayerCharacterDef >   ;00
   actor-spawn < #00, #00, #00, @camera_scroll_controller >   ;01
-  actor-spawn < #01, #82, #00, @visual_effect_pipeline.effect_position_update >   ;02
+  actor-spawn < #01, #82, #00, @layer1_scroll_actors.Layer1DriftWrapped >   ;02
 ]
 
-scene_event_0CE427 [
+scene_EE_actors [
   actor-spawn < #05, #0A, #00, @player_character.PlayerCharacterDef >   ;00
   actor-spawn < #00, #00, #00, @camera_scroll_controller >   ;01
-  actor-spawn < #01, #82, #00, @visual_effect_pipeline.effect_position_update >   ;02
+  actor-spawn < #01, #82, #00, @layer1_scroll_actors.Layer1DriftWrapped >   ;02
 ]
 
-scene_event_0CE445 [
+scene_EF_actors [
   actor-spawn < #05, #0A, #00, @player_character.PlayerCharacterDef >   ;00
   actor-spawn < #00, #00, #00, @camera_scroll_controller >   ;01
-  actor-spawn < #01, #82, #00, @visual_effect_pipeline.effect_position_update >   ;02
+  actor-spawn < #01, #82, #00, @layer1_scroll_actors.Layer1DriftWrapped >   ;02
 ]
 
-scene_event_0CE463 [
+scene_F0_actors [
   actor-spawn < #00, #01, #00, @sF0_class_dismissed >
 ]
 
-scene_event_0CE46C [
+scene_F2_actors [
   actor-spawn < #05, #0A, #30, @player_character.PlayerCharacterDef >   ;00
   actor-spawn < #00, #00, #00, @camera_scroll_controller >   ;01
-  actor-spawn < #11, #82, #00, @visual_effect_pipeline.effect_position_update >   ;02
+  actor-spawn < #11, #82, #00, @layer1_scroll_actors.Layer1DriftWrapped >   ;02
   enemy-spawn < #07, #09, #00, @ir29_castoth.btF2_neo_castoth, #5A, #01, #00 >   ;03
 ]
 
-scene_event_0CE48C [
+scene_F3_actors [
   actor-spawn < #05, #0A, #00, @player_character.PlayerCharacterDef >   ;00
   actor-spawn < #00, #00, #00, @camera_scroll_controller >   ;01
-  actor-spawn < #06, #86, #00, @visual_effect_pipeline.effect_position_update >   ;02
+  actor-spawn < #06, #86, #00, @layer1_scroll_actors.Layer1DriftWrapped >   ;02
   enemy-spawn < #10, #05, #30, @sg55_viper.btF3_neo_viper, #5B, #02, #00 >   ;03
 ]
 
-scene_event_0CE4AC [
+scene_F4_actors [
   actor-spawn < #05, #0A, #00, @player_character.PlayerCharacterDef >   ;00
   actor-spawn < #00, #00, #00, @camera_scroll_controller >   ;01
   actor-spawn < #21, #21, #00, @camera_scroll.ScrollCameraTrack >   ;02
@@ -4642,17 +4642,17 @@ scene_event_0CE4AC [
   enemy-spawn < #05, #09, #30, @mu67_vampires.btF4_neo_female_vampire, #5C, #03, #00 >   ;04
 ]
 
-scene_event_0CE4D5 [
+scene_F5_actors [
   actor-spawn < #05, #0A, #00, @player_character.PlayerCharacterDef >   ;00
   actor-spawn < #00, #00, #00, @camera_scroll_controller >   ;01
-  actor-spawn < #06, #81, #00, @visual_effect_pipeline.effect_position_update >   ;02
+  actor-spawn < #06, #81, #00, @layer1_scroll_actors.Layer1DriftWrapped >   ;02
   enemy-spawn < #27, #30, #00, @gw8A_sand_fanger.btF5_neo_fanger, #5D, #04, #00 >   ;03
 ]
 
-scene_event_0CE4F5 [
+scene_F6_actors [
   actor-spawn < #05, #0A, #00, @player_character.PlayerCharacterDef >   ;00
   actor-spawn < #00, #00, #00, @camera_scroll_controller >   ;01
-  actor-spawn < #81, #02, #00, @visual_effect_pipeline.effect_position_update >   ;02
+  actor-spawn < #81, #02, #00, @layer1_scroll_actors.Layer1DriftWrapped >   ;02
   actor-spawn < #04, #0C, #30, @pyDD_queen_invincible_orb >   ;03
   actor-spawn < #04, #1B, #30, @pyDD_teleporter >   ;04
   actor-spawn < #1B, #0C, #30, @pyDD_queen_invincible_orb >   ;05
@@ -4661,26 +4661,26 @@ scene_event_0CE4F5 [
   actor-spawn < #00, #01, #01, @pyDD_queen_arena_boundary >   ;08
 ]
 
-scene_event_0CE538 [
+scene_F1_actors [
   actor-spawn < #05, #0A, #02, @player_character.PlayerCharacterDef >   ;00
   actor-spawn < #00, #00, #00, @camera_scroll_controller >   ;01
-  actor-spawn < #81, #02, #00, @visual_effect_pipeline.effect_position_update >   ;02
+  actor-spawn < #81, #02, #00, @layer1_scroll_actors.Layer1DriftWrapped >   ;02
 ]
 
-scene_event_0CE55B [
+scene_FA_actors [
   actor-spawn < #00, #01, #00, @sFA_diary_menu >
 ]
 
-scene_event_0CE564 [
+scene_FB_actors [
   actor-spawn < #07, #08, #01, @sFB_boot_logo >
 ]
 
-scene_event_0CE56D [
+scene_FC_actors [
   actor-spawn < #00, #01, #00, @sFC_title_intro >   ;00
   actor-spawn < #00, #01, #00, @sFC_title_start_handler >   ;01
 ]
 
-scene_event_0CE57D [
+scene_FD_actors [
   actor-spawn < #02, #03, #21, @statue_inventory_reward >   ;00
   actor-spawn < #01, #05, #03, @statue_inventory_reward >   ;01
   actor-spawn < #02, #08, #05, @statue_inventory_reward >   ;02
@@ -4689,11 +4689,11 @@ scene_event_0CE57D [
   actor-spawn < #0C, #08, #0B, @statue_inventory_reward >   ;05
 ]
 
-scene_event_0CE5A9 [
+scene_FE_actors [
   actor-spawn < #00, #01, #00, @WorldMapController >
 ]
 
-scene_event_0CE5B2 [
+scene_FF_actors [
   actor-spawn < #00, #01, #00, @inventory_menu.InventoryMenuDef >   ;00
   actor-spawn < #02, #03, #21, @inventory_statue_slot >   ;01
   actor-spawn < #01, #05, #03, @inventory_statue_slot >   ;02
@@ -4704,742 +4704,742 @@ scene_event_0CE5B2 [
 ]
 
 scene_actors_extract_table [
-  &scene_event_0C821F_value   ;00
-  &scene_event_0C8221_value   ;01
-  &scene_event_0C8325_value   ;02
-  &scene_event_0C835E_value   ;03
-  &scene_event_0C8390_value   ;04
-  &scene_event_0C83C9_value   ;05
-  &scene_event_0C83FB_value   ;06
-  &scene_event_0C845E_value   ;07
-  &scene_event_0C8483_value   ;08
-  &scene_event_0C84BC_value   ;09
-  &scene_event_0C84DA_value   ;0A
-  &scene_event_0C8612_value   ;0B
-  &scene_event_0C867A_value   ;0C
-  &scene_event_0C86AC_value   ;0D
-  &scene_event_0C875C_value   ;0E
-  &scene_event_0C8847_value   ;0F
-  &scene_event_0C8935_value   ;10
-  &scene_event_0C894C_value   ;11
-  &scene_event_0C8986_value   ;12
-  &scene_event_0C8AA9_value   ;13
-  &scene_event_0C8AC7_value   ;14
-  &scene_event_0C8AD7_value   ;15
-  &scene_event_0C8B64_value   ;16
-  &scene_event_0C8B7B_value   ;17
-  &scene_event_0C8BA0_value   ;18
-  &scene_event_0C8BBE_value   ;19
-  &scene_event_0C8BDC_value   ;1A
-  &scene_event_0C8C33_value   ;1B
-  &scene_event_0C8C87_value   ;1C
-  &scene_event_0C8CC4_value   ;1D
-  &scene_event_0C8D85_value   ;1E
-  &scene_event_0C8DBF_value   ;1F
-  &scene_event_0C8E16_value   ;20
-  &scene_event_0C8E75_value   ;21
-  &scene_event_0C8F57_value   ;22
-  &scene_event_0C9029_value   ;23
-  &scene_event_0C90D5_value   ;24
-  &scene_event_0C90F3_value   ;25
-  &scene_event_0C91A0_value   ;26
-  &scene_event_0C9242_value   ;27
-  &scene_event_0C92F2_value   ;28
-  &scene_event_0C935F_value   ;29
-  &scene_event_0C938D_value   ;2A
-  &scene_event_0C93B2_value   ;2B
-  &scene_event_0C9401_value   ;2C
-  &scene_event_0C945E_value   ;2D
-  &scene_event_0C94B4_value   ;2E
-  &scene_event_0C94F5_value   ;2F
-  &scene_event_0C951A_value   ;30
-  &scene_event_0C954D_value   ;31
-  &scene_event_0C9572_value   ;32
-  &scene_event_0C9699_value   ;33
-  &scene_event_0C96B7_value   ;34
-  &scene_event_0C96D5_value   ;35
-  &scene_event_0C970B_value   ;36
-  &scene_event_0C9729_value   ;37
-  &scene_event_0C9747_value   ;38
-  &scene_event_0C9773_value   ;39
-  &scene_event_0C97AD_value   ;3A
-  &scene_event_0C97D2_value   ;3B
-  &scene_event_0C97F0_value   ;3C
-  &scene_event_0C9836_value   ;3D
-  &scene_event_0C98B7_value   ;3E
-  &scene_event_0C991A_value   ;3F
-  &scene_event_0C9A41_value   ;40
-  &scene_event_0C9A95_value   ;41
-  &scene_event_0C9B39_value   ;42
-  &scene_event_0C9B57_value   ;43
-  &scene_event_0C9B8A_value   ;44
-  &scene_event_0C9BA1_value   ;45
-  &scene_event_0C9BF4_value   ;46
-  &scene_event_0C9C5C_value   ;47
-  &scene_event_0C8200_value   ;48
-  &scene_event_0C9C81_value   ;49
-  &scene_event_0C9CE1_value   ;4A
-  &scene_event_0C9CF1_value   ;4B
-  &scene_event_0C9D45_value   ;4C
-  &scene_event_0C9DB3_value   ;4D
-  &scene_event_0C9E92_value   ;4E
-  &scene_event_0C9F53_value   ;4F
-  &scene_event_0CA01A_value   ;50
-  &scene_event_0CA0CB_value   ;51
-  &scene_event_0CA192_value   ;52
-  &scene_event_0CA247_value   ;53
-  &scene_event_0CA335_value   ;54
-  &scene_event_0CA43B_value   ;55
-  &scene_event_0CA4F5_value   ;56
-  &scene_event_0C8200_value   ;57
-  &scene_event_0CA50C_value   ;58
-  &scene_event_0CA554_value   ;59
-  &scene_event_0CA55D_value   ;5A
-  &scene_event_0CA5D6_value   ;5B
-  &scene_event_0CA610_value   ;5C
-  &scene_event_0CA6E6_value   ;5D
-  &scene_event_0CA704_value   ;5E
-  &scene_event_0CA71B_value   ;5F
-  &scene_event_0CA7ED_value   ;60
-  &scene_event_0CA934_value   ;61
-  &scene_event_0CAA7B_value   ;62
-  &scene_event_0CAB28_value   ;63
-  &scene_event_0CAB4B_value   ;64
-  &scene_event_0CABD4_value   ;65
-  &scene_event_0CACC3_value   ;66
-  &scene_event_0CACEF_value   ;67
-  &scene_event_0CAD42_value   ;68
-  &scene_event_0CAD99_value   ;69
-  &scene_event_0CADE1_value   ;6A
-  &scene_event_0CAE1B_value   ;6B
-  &scene_event_0CAEB6_value   ;6C
-  &scene_event_0CAF6E_value   ;6D
-  &scene_event_0CB04B_value   ;6E
-  &scene_event_0CB13E_value   ;6F
-  &scene_event_0CB1AE_value   ;70
-  &scene_event_0CB258_value   ;71
-  &scene_event_0CB29E_value   ;72
-  &scene_event_0CB355_value   ;73
-  &scene_event_0CB388_value   ;74
-  &scene_event_0CB3AD_value   ;75
-  &scene_event_0C8200_value   ;76
-  &scene_event_0C8200_value   ;77
-  &scene_event_0CB41F_value   ;78
-  &scene_event_0CB572_value   ;79
-  &scene_event_0CB5AC_value   ;7A
-  &scene_event_0CB5D1_value   ;7B
-  &scene_event_0CB62D_value   ;7C
-  &scene_event_0CB64B_value   ;7D
-  &scene_event_0CB670_value   ;7E
-  &scene_event_0CB695_value   ;7F
-  &scene_event_0C8200_value   ;80
-  &scene_event_0C8200_value   ;81
-  &scene_event_0CB6C1_value   ;82
-  &scene_event_0CB845_value   ;83
-  &scene_event_0CB966_value   ;84
-  &scene_event_0CB97D_value   ;85
-  &scene_event_0CBB18_value   ;86
-  &scene_event_0CBB87_value   ;87
-  &scene_event_0CBC3B_value   ;88
-  &scene_event_0CBD0A_value   ;89
-  &scene_event_0CBD1A_value   ;8A
-  &scene_event_0CBD41_value   ;8B
-  &scene_event_0CBD5F_value   ;8C
-  &scene_event_0CBD76_value   ;8D
-  &scene_event_0CBD86_value   ;8E
-  &scene_event_0CBDAB_value   ;8F
-  &scene_event_0CBDBB_value   ;90
-  &scene_event_0CBDC4_value   ;91
-  &scene_event_0CBF65_value   ;92
-  &scene_event_0CBF8A_value   ;93
-  &scene_event_0CBFA8_value   ;94
-  &scene_event_0CBFD6_value   ;95
-  &scene_event_0CC012_value   ;96
-  &scene_event_0CC048_value   ;97
-  &scene_event_0CC07B_value   ;98
-  &scene_event_0CC099_value   ;99
-  &scene_event_0CC0BE_value   ;9A
-  &scene_event_0CC0EA_value   ;9B
-  &scene_event_0CC108_value   ;9C
-  &scene_event_0CC12D_value   ;9D
-  &scene_event_0C8200_value   ;9E
-  &scene_event_0CC18A_value   ;9F
-  &scene_event_0CC18C_value   ;A0
-  &scene_event_0CC21C_value   ;A1
-  &scene_event_0CC335_value   ;A2
-  &scene_event_0CC3DF_value   ;A3
-  &scene_event_0CC4F7_value   ;A4
-  &scene_event_0CC5F8_value   ;A5
-  &scene_event_0CC703_value   ;A6
-  &scene_event_0CC7A1_value   ;A7
-  &scene_event_0CC9A3_value   ;A8
-  &scene_event_0CCA02_value   ;A9
-  &scene_event_0C8200_value   ;AA
-  &scene_event_0C8200_value   ;AB
-  &scene_event_0CCA19_value   ;AC
-  &scene_event_0CCAAE_value   ;AD
-  &scene_event_0CCADA_value   ;AE
-  &scene_event_0C8200_value   ;AF
-  &scene_event_0CCB1B_value   ;B0
-  &scene_event_0CCBD8_value   ;B1
-  &scene_event_0CCCA5_value   ;B2
-  &scene_event_0CCD26_value   ;B3
-  &scene_event_0CCD83_value   ;B4
-  &scene_event_0CCDD7_value   ;B5
-  &scene_event_0CCE7B_value   ;B6
-  &scene_event_0CD005_value   ;B7
-  &scene_event_0CD092_value   ;B8
-  &scene_event_0CD0DF_value   ;B9
-  &scene_event_0CD137_value   ;BA
-  &scene_event_0CD197_value   ;BB
-  &scene_event_0CD1F4_value   ;BC
-  &scene_event_0CD29A_value   ;BD
-  &scene_event_0CD339_value   ;BE
-  &scene_event_0CD392_value   ;BF
-  &scene_event_0CD3A9_value   ;C0
-  &scene_event_0C8200_value   ;C1
-  &scene_event_0C8200_value   ;C2
-  &scene_event_0CD3B2_value   ;C3
-  &scene_event_0CD454_value   ;C4
-  &scene_event_0CD479_value   ;C5
-  &scene_event_0CD4B3_value   ;C6
-  &scene_event_0CD4D1_value   ;C7
-  &scene_event_0CD4FD_value   ;C8
-  &scene_event_0CD51B_value   ;C9
-  &scene_event_0C8200_value   ;CA
-  &scene_event_0C8200_value   ;CB
-  &scene_event_0CD539_value   ;CC
-  &scene_event_0CD58C_value   ;CD
-  &scene_event_0CD5C6_value   ;CE
-  &scene_event_0CD650_value   ;CF
-  &scene_event_0CD6F3_value   ;D0
-  &scene_event_0CD752_value   ;D1
-  &scene_event_0CD81B_value   ;D2
-  &scene_event_0CD8F1_value   ;D3
-  &scene_event_0CD9A1_value   ;D4
-  &scene_event_0CDA80_value   ;D5
-  &scene_event_0CDB4B_value   ;D6
-  &scene_event_0CDC1E_value   ;D7
-  &scene_event_0CDCFD_value   ;D8
-  &scene_event_0CDE4F_value   ;D9
-  &scene_event_0CDF3C_value   ;DA
-  &scene_event_0CDF76_value   ;DB
-  &scene_event_0CE010_value   ;DC
-  &scene_event_0CDFBF_value   ;DD
-  &scene_event_0CE027_value   ;DE
-  &scene_event_0CE04C_value   ;DF
-  &scene_event_0CE09B_value   ;E0
-  &scene_event_0CE0EA_value   ;E1
-  &scene_event_0CE116_value   ;E2
-  &scene_event_0CE134_value   ;E3
-  &scene_event_0CE16E_value   ;E4
-  &scene_event_0CE193_value   ;E5
-  &scene_event_0CE1DD_value   ;E6
-  &scene_event_0CE202_value   ;E7
-  &scene_event_0CE212_value   ;E8
-  &scene_event_0CE224_value   ;E9
-  &scene_event_0CE3A6_value   ;EA
-  &scene_event_0CE3CD_value   ;EB
-  &scene_event_0CE3EB_value   ;EC
-  &scene_event_0CE409_value   ;ED
-  &scene_event_0CE427_value   ;EE
-  &scene_event_0CE445_value   ;EF
-  &scene_event_0CE463_value   ;F0
-  &scene_event_0CE538_value   ;F1
-  &scene_event_0CE46C_value   ;F2
-  &scene_event_0CE48C_value   ;F3
-  &scene_event_0CE4AC_value   ;F4
-  &scene_event_0CE4D5_value   ;F5
-  &scene_event_0CE4F5_value   ;F6
-  &scene_event_0CE1AA_value   ;F7
-  &scene_event_0C8200_value   ;F8
-  &scene_event_0C8200_value   ;F9
-  &scene_event_0CE55B_value   ;FA
-  &scene_event_0CE564_value   ;FB
-  &scene_event_0CE56D_value   ;FC
-  &scene_event_0CE57D_value   ;FD
-  &scene_event_0CE5A9_value   ;FE
-  &scene_event_0CE5B2_value   ;FF
+  &scene_00_actors_value   ;00
+  &scene_01_actors_value   ;01
+  &scene_02_actors_value   ;02
+  &scene_03_actors_value   ;03
+  &scene_04_actors_value   ;04
+  &scene_05_actors_value   ;05
+  &scene_06_actors_value   ;06
+  &scene_07_actors_value   ;07
+  &scene_08_actors_value   ;08
+  &scene_09_actors_value   ;09
+  &scene_0A_actors_value   ;0A
+  &scene_0B_actors_value   ;0B
+  &scene_0C_actors_value   ;0C
+  &scene_0D_actors_value   ;0D
+  &scene_0E_actors_value   ;0E
+  &scene_0F_actors_value   ;0F
+  &scene_10_actors_value   ;10
+  &scene_11_actors_value   ;11
+  &scene_12_actors_value   ;12
+  &scene_13_actors_value   ;13
+  &scene_14_actors_value   ;14
+  &scene_15_actors_value   ;15
+  &scene_16_actors_value   ;16
+  &scene_17_actors_value   ;17
+  &scene_18_actors_value   ;18
+  &scene_19_actors_value   ;19
+  &scene_1A_actors_value   ;1A
+  &scene_1B_actors_value   ;1B
+  &scene_1C_actors_value   ;1C
+  &scene_1D_actors_value   ;1D
+  &scene_1E_actors_value   ;1E
+  &scene_1F_actors_value   ;1F
+  &scene_20_actors_value   ;20
+  &scene_21_actors_value   ;21
+  &scene_22_actors_value   ;22
+  &scene_23_actors_value   ;23
+  &scene_24_actors_value   ;24
+  &scene_25_actors_value   ;25
+  &scene_26_actors_value   ;26
+  &scene_27_actors_value   ;27
+  &scene_28_actors_value   ;28
+  &scene_29_actors_value   ;29
+  &scene_2A_actors_value   ;2A
+  &scene_2B_actors_value   ;2B
+  &scene_2C_actors_value   ;2C
+  &scene_2D_actors_value   ;2D
+  &scene_2E_actors_value   ;2E
+  &scene_2F_actors_value   ;2F
+  &scene_30_actors_value   ;30
+  &scene_31_actors_value   ;31
+  &scene_32_actors_value   ;32
+  &scene_33_actors_value   ;33
+  &scene_34_actors_value   ;34
+  &scene_35_actors_value   ;35
+  &scene_36_actors_value   ;36
+  &scene_37_actors_value   ;37
+  &scene_38_actors_value   ;38
+  &scene_39_actors_value   ;39
+  &scene_3A_actors_value   ;3A
+  &scene_3B_actors_value   ;3B
+  &scene_3C_actors_value   ;3C
+  &scene_3D_actors_value   ;3D
+  &scene_3E_actors_value   ;3E
+  &scene_3F_actors_value   ;3F
+  &scene_40_actors_value   ;40
+  &scene_41_actors_value   ;41
+  &scene_42_actors_value   ;42
+  &scene_43_actors_value   ;43
+  &scene_44_actors_value   ;44
+  &scene_45_actors_value   ;45
+  &scene_46_actors_value   ;46
+  &scene_47_actors_value   ;47
+  &scene_default_actors_value   ;48
+  &scene_49_actors_value   ;49
+  &scene_4A_actors_value   ;4A
+  &scene_4B_actors_value   ;4B
+  &scene_4C_actors_value   ;4C
+  &scene_4D_actors_value   ;4D
+  &scene_4E_actors_value   ;4E
+  &scene_4F_actors_value   ;4F
+  &scene_50_actors_value   ;50
+  &scene_51_actors_value   ;51
+  &scene_52_actors_value   ;52
+  &scene_53_actors_value   ;53
+  &scene_54_actors_value   ;54
+  &scene_55_actors_value   ;55
+  &scene_56_actors_value   ;56
+  &scene_default_actors_value   ;57
+  &scene_58_actors_value   ;58
+  &scene_59_actors_value   ;59
+  &scene_5A_actors_value   ;5A
+  &scene_5B_actors_value   ;5B
+  &scene_5C_actors_value   ;5C
+  &scene_5D_actors_value   ;5D
+  &scene_5E_actors_value   ;5E
+  &scene_5F_actors_value   ;5F
+  &scene_60_actors_value   ;60
+  &scene_61_actors_value   ;61
+  &scene_62_actors_value   ;62
+  &scene_63_actors_value   ;63
+  &scene_64_actors_value   ;64
+  &scene_65_actors_value   ;65
+  &scene_66_actors_value   ;66
+  &scene_67_actors_value   ;67
+  &scene_68_actors_value   ;68
+  &scene_69_actors_value   ;69
+  &scene_6A_actors_value   ;6A
+  &scene_6B_actors_value   ;6B
+  &scene_6C_actors_value   ;6C
+  &scene_6D_actors_value   ;6D
+  &scene_6E_actors_value   ;6E
+  &scene_6F_actors_value   ;6F
+  &scene_70_actors_value   ;70
+  &scene_71_actors_value   ;71
+  &scene_72_actors_value   ;72
+  &scene_73_actors_value   ;73
+  &scene_74_actors_value   ;74
+  &scene_75_actors_value   ;75
+  &scene_default_actors_value   ;76
+  &scene_default_actors_value   ;77
+  &scene_78_actors_value   ;78
+  &scene_79_actors_value   ;79
+  &scene_7A_actors_value   ;7A
+  &scene_7B_actors_value   ;7B
+  &scene_7C_actors_value   ;7C
+  &scene_7D_actors_value   ;7D
+  &scene_7E_actors_value   ;7E
+  &scene_7F_actors_value   ;7F
+  &scene_default_actors_value   ;80
+  &scene_default_actors_value   ;81
+  &scene_82_actors_value   ;82
+  &scene_83_actors_value   ;83
+  &scene_84_actors_value   ;84
+  &scene_85_actors_value   ;85
+  &scene_86_actors_value   ;86
+  &scene_87_actors_value   ;87
+  &scene_88_actors_value   ;88
+  &scene_89_actors_value   ;89
+  &scene_8A_actors_value   ;8A
+  &scene_8B_actors_value   ;8B
+  &scene_8C_actors_value   ;8C
+  &scene_8D_actors_value   ;8D
+  &scene_8E_actors_value   ;8E
+  &scene_8F_actors_value   ;8F
+  &scene_90_actors_value   ;90
+  &scene_91_actors_value   ;91
+  &scene_92_actors_value   ;92
+  &scene_93_actors_value   ;93
+  &scene_94_actors_value   ;94
+  &scene_95_actors_value   ;95
+  &scene_96_actors_value   ;96
+  &scene_97_actors_value   ;97
+  &scene_98_actors_value   ;98
+  &scene_99_actors_value   ;99
+  &scene_9A_actors_value   ;9A
+  &scene_9B_actors_value   ;9B
+  &scene_9C_actors_value   ;9C
+  &scene_9D_actors_value   ;9D
+  &scene_default_actors_value   ;9E
+  &scene_9F_actors_value   ;9F
+  &scene_A0_actors_value   ;A0
+  &scene_A1_actors_value   ;A1
+  &scene_A2_actors_value   ;A2
+  &scene_A3_actors_value   ;A3
+  &scene_A4_actors_value   ;A4
+  &scene_A5_actors_value   ;A5
+  &scene_A6_actors_value   ;A6
+  &scene_A7_actors_value   ;A7
+  &scene_A8_actors_value   ;A8
+  &scene_A9_actors_value   ;A9
+  &scene_default_actors_value   ;AA
+  &scene_default_actors_value   ;AB
+  &scene_AC_actors_value   ;AC
+  &scene_AD_actors_value   ;AD
+  &scene_AE_actors_value   ;AE
+  &scene_default_actors_value   ;AF
+  &scene_B0_actors_value   ;B0
+  &scene_B1_actors_value   ;B1
+  &scene_B2_actors_value   ;B2
+  &scene_B3_actors_value   ;B3
+  &scene_B4_actors_value   ;B4
+  &scene_B5_actors_value   ;B5
+  &scene_B6_actors_value   ;B6
+  &scene_B7_actors_value   ;B7
+  &scene_B8_actors_value   ;B8
+  &scene_B9_actors_value   ;B9
+  &scene_BA_actors_value   ;BA
+  &scene_BB_actors_value   ;BB
+  &scene_BC_actors_value   ;BC
+  &scene_BD_actors_value   ;BD
+  &scene_BE_actors_value   ;BE
+  &scene_BF_actors_value   ;BF
+  &scene_C0_actors_value   ;C0
+  &scene_default_actors_value   ;C1
+  &scene_default_actors_value   ;C2
+  &scene_C3_actors_value   ;C3
+  &scene_C4_actors_value   ;C4
+  &scene_C5_actors_value   ;C5
+  &scene_C6_actors_value   ;C6
+  &scene_C7_actors_value   ;C7
+  &scene_C8_actors_value   ;C8
+  &scene_C9_actors_value   ;C9
+  &scene_default_actors_value   ;CA
+  &scene_default_actors_value   ;CB
+  &scene_CC_actors_value   ;CC
+  &scene_CD_actors_value   ;CD
+  &scene_CE_actors_value   ;CE
+  &scene_CF_actors_value   ;CF
+  &scene_D0_actors_value   ;D0
+  &scene_D1_actors_value   ;D1
+  &scene_D2_actors_value   ;D2
+  &scene_D3_actors_value   ;D3
+  &scene_D4_actors_value   ;D4
+  &scene_D5_actors_value   ;D5
+  &scene_D6_actors_value   ;D6
+  &scene_D7_actors_value   ;D7
+  &scene_D8_actors_value   ;D8
+  &scene_D9_actors_value   ;D9
+  &scene_DA_actors_value   ;DA
+  &scene_DB_actors_value   ;DB
+  &scene_DC_actors_value   ;DC
+  &scene_DD_actors_value   ;DD
+  &scene_DE_actors_value   ;DE
+  &scene_DF_actors_value   ;DF
+  &scene_E0_actors_value   ;E0
+  &scene_E1_actors_value   ;E1
+  &scene_E2_actors_value   ;E2
+  &scene_E3_actors_value   ;E3
+  &scene_E4_actors_value   ;E4
+  &scene_E5_actors_value   ;E5
+  &scene_E6_actors_value   ;E6
+  &scene_E7_actors_value   ;E7
+  &scene_E8_actors_value   ;E8
+  &scene_E9_actors_value   ;E9
+  &scene_EA_actors_value   ;EA
+  &scene_EB_actors_value   ;EB
+  &scene_EC_actors_value   ;EC
+  &scene_ED_actors_value   ;ED
+  &scene_EE_actors_value   ;EE
+  &scene_EF_actors_value   ;EF
+  &scene_F0_actors_value   ;F0
+  &scene_F1_actors_value   ;F1
+  &scene_F2_actors_value   ;F2
+  &scene_F3_actors_value   ;F3
+  &scene_F4_actors_value   ;F4
+  &scene_F5_actors_value   ;F5
+  &scene_F6_actors_value   ;F6
+  &scene_F7_actors_value   ;F7
+  &scene_default_actors_value   ;F8
+  &scene_default_actors_value   ;F9
+  &scene_FA_actors_value   ;FA
+  &scene_FB_actors_value   ;FB
+  &scene_FC_actors_value   ;FC
+  &scene_FD_actors_value   ;FD
+  &scene_FE_actors_value   ;FE
+  &scene_FF_actors_value   ;FF
 ]
 
-scene_event_0C8200_value `TEST MAP`
+scene_default_actors_value `TEST MAP`
 
-scene_event_0C821F_value ``
+scene_00_actors_value ``
 
-scene_event_0C8221_value `South Cape`
+scene_01_actors_value `South Cape`
 
-scene_event_0C8325_value `Seaside Cave`
+scene_02_actors_value `Seaside Cave`
 
-scene_event_0C835E_value `Lance's House`
+scene_03_actors_value `Lance's House`
 
-scene_event_0C8390_value `Erik's House`
+scene_04_actors_value `Erik's House`
 
-scene_event_0C83C9_value `Seth's House`
+scene_05_actors_value `Seth's House`
 
-scene_event_0C83FB_value `Will's House`
+scene_06_actors_value `Will's House`
 
-scene_event_0C845E_value ``
+scene_07_actors_value ``
 
-scene_event_0C8483_value `School`
+scene_08_actors_value `School`
 
-scene_event_0C84BC_value ``
+scene_09_actors_value ``
 
-scene_event_0C84DA_value `Edward's Castle`
+scene_0A_actors_value `Edward's Castle`
 
-scene_event_0C8612_value `Edward's Prison`
+scene_0B_actors_value `Edward's Prison`
 
-scene_event_0C867A_value ``
+scene_0C_actors_value ``
 
-scene_event_0C86AC_value `Underground Tunnel`
+scene_0D_actors_value `Underground Tunnel`
 
-scene_event_0C875C_value ``
+scene_0E_actors_value ``
 
-scene_event_0C8847_value ``
+scene_0F_actors_value ``
 
-scene_event_0C8935_value ``
+scene_10_actors_value ``
 
-scene_event_0C894C_value ``
+scene_11_actors_value ``
 
-scene_event_0C8986_value ``
+scene_12_actors_value ``
 
-scene_event_0C8AA9_value ``
+scene_13_actors_value ``
 
-scene_event_0C8AC7_value ``
+scene_14_actors_value ``
 
-scene_event_0C8AD7_value `Itory Village`
+scene_15_actors_value `Itory Village`
 
-scene_event_0C8B64_value ``
+scene_16_actors_value ``
 
-scene_event_0C8B7B_value `Lilly's House`
+scene_17_actors_value `Lilly's House`
 
-scene_event_0C8BA0_value ``
+scene_18_actors_value ``
 
-scene_event_0C8BBE_value ``
+scene_19_actors_value ``
 
-scene_event_0C8BDC_value `Home of Moon Tribe`
+scene_1A_actors_value `Home of Moon Tribe`
 
-scene_event_0C8C33_value ``
+scene_1B_actors_value ``
 
-scene_event_0C8C87_value `Entrance to Ruins`
+scene_1C_actors_value `Entrance to Ruins`
 
-scene_event_0C8CC4_value `Larai Cliff`
+scene_1D_actors_value `Larai Cliff`
 
-scene_event_0C8D85_value ``
+scene_1E_actors_value ``
 
-scene_event_0C8DBF_value ``
+scene_1F_actors_value ``
 
-scene_event_0C8E16_value ``
+scene_20_actors_value ``
 
-scene_event_0C8E75_value ``
+scene_21_actors_value ``
 
-scene_event_0C8F57_value ``
+scene_22_actors_value ``
 
-scene_event_0C9029_value ``
+scene_23_actors_value ``
 
-scene_event_0C90D5_value ``
+scene_24_actors_value ``
 
-scene_event_0C90F3_value ``
+scene_25_actors_value ``
 
-scene_event_0C91A0_value ``
+scene_26_actors_value ``
 
-scene_event_0C9242_value ``
+scene_27_actors_value ``
 
-scene_event_0C92F2_value ``
+scene_28_actors_value ``
 
-scene_event_0C935F_value ``
+scene_29_actors_value ``
 
-scene_event_0C938D_value ``
+scene_2A_actors_value ``
 
-scene_event_0C93B2_value ``
+scene_2B_actors_value ``
 
-scene_event_0C9401_value ``
+scene_2C_actors_value ``
 
-scene_event_0C945E_value ``
+scene_2D_actors_value ``
 
-scene_event_0C94B4_value ``
+scene_2E_actors_value ``
 
-scene_event_0C94F5_value ``
+scene_2F_actors_value ``
 
-scene_event_0C951A_value ``
+scene_30_actors_value ``
 
-scene_event_0C954D_value ``
+scene_31_actors_value ``
 
-scene_event_0C9572_value `City of Freejia`
+scene_32_actors_value `City of Freejia`
 
-scene_event_0C9699_value ``
+scene_33_actors_value ``
 
-scene_event_0C96B7_value ``
+scene_34_actors_value ``
 
-scene_event_0C96D5_value `Labor Camp`
+scene_35_actors_value `Labor Camp`
 
-scene_event_0C970B_value ``
+scene_36_actors_value ``
 
-scene_event_0C9729_value ``
+scene_37_actors_value ``
 
-scene_event_0C9747_value ``
+scene_38_actors_value ``
 
-scene_event_0C9773_value ``
+scene_39_actors_value ``
 
-scene_event_0C97AD_value ``
+scene_3A_actors_value ``
 
-scene_event_0C97D2_value ``
+scene_3B_actors_value ``
 
-scene_event_0C97F0_value `Labor Market`
+scene_3C_actors_value `Labor Market`
 
-scene_event_0C9836_value ``
+scene_3D_actors_value ``
 
-scene_event_0C98B7_value `Diamond Mine`
+scene_3E_actors_value `Diamond Mine`
 
-scene_event_0C991A_value ``
+scene_3F_actors_value ``
 
-scene_event_0C9A41_value ``
+scene_40_actors_value ``
 
-scene_event_0C9A95_value ``
+scene_41_actors_value ``
 
-scene_event_0C9B39_value ``
+scene_42_actors_value ``
 
-scene_event_0C9B57_value ``
+scene_43_actors_value ``
 
-scene_event_0C9B8A_value ``
+scene_44_actors_value ``
 
-scene_event_0C9BA1_value `Morgue`
+scene_45_actors_value `Morgue`
 
-scene_event_0C9BF4_value ``
+scene_46_actors_value ``
 
-scene_event_0C9C5C_value ``
+scene_47_actors_value ``
 
-scene_event_0C9C81_value `Neil's Cottage`
+scene_49_actors_value `Neil's Cottage`
 
-scene_event_0C9CE1_value ``
+scene_4A_actors_value ``
 
-scene_event_0C9CF1_value `Nazca Plain`
+scene_4B_actors_value `Nazca Plain`
 
-scene_event_0C9D45_value `Sky Garden`
+scene_4C_actors_value `Sky Garden`
 
-scene_event_0C9DB3_value `Sky Garden`
+scene_4D_actors_value `Sky Garden`
 
-scene_event_0C9E92_value `Back of Garden`
+scene_4E_actors_value `Back of Garden`
 
-scene_event_0C9F53_value `Sky Garden`
+scene_4F_actors_value `Sky Garden`
 
-scene_event_0CA01A_value `Back of Garden`
+scene_50_actors_value `Back of Garden`
 
-scene_event_0CA0CB_value `Sky Garden`
+scene_51_actors_value `Sky Garden`
 
-scene_event_0CA192_value `Back of Garden`
+scene_52_actors_value `Back of Garden`
 
-scene_event_0CA247_value `Sky Garden`
+scene_53_actors_value `Sky Garden`
 
-scene_event_0CA335_value `Back of Garden`
+scene_54_actors_value `Back of Garden`
 
-scene_event_0CA43B_value ``
+scene_55_actors_value ``
 
-scene_event_0CA4F5_value ``
+scene_56_actors_value ``
 
-scene_event_0CA50C_value ``
+scene_58_actors_value ``
 
-scene_event_0CA554_value ``
+scene_59_actors_value ``
 
-scene_event_0CA55D_value ``
+scene_5A_actors_value ``
 
-scene_event_0CA5D6_value ``
+scene_5B_actors_value ``
 
-scene_event_0CA610_value ``
+scene_5C_actors_value ``
 
-scene_event_0CA6E6_value ``
+scene_5D_actors_value ``
 
-scene_event_0CA704_value ``
+scene_5E_actors_value ``
 
-scene_event_0CA71B_value `Mu`
+scene_5F_actors_value `Mu`
 
-scene_event_0CA7ED_value ``
+scene_60_actors_value ``
 
-scene_event_0CA934_value ``
+scene_61_actors_value ``
 
-scene_event_0CAA7B_value ``
+scene_62_actors_value ``
 
-scene_event_0CAB28_value `Room of hope`
+scene_63_actors_value `Room of hope`
 
-scene_event_0CAB4B_value ``
+scene_64_actors_value ``
 
-scene_event_0CABD4_value ``
+scene_65_actors_value ``
 
-scene_event_0CACC3_value ``
+scene_66_actors_value ``
 
-scene_event_0CACEF_value ``
+scene_67_actors_value ``
 
-scene_event_0CAD42_value `Seaside Tunnel`
+scene_68_actors_value `Seaside Tunnel`
 
-scene_event_0CAD99_value ``
+scene_69_actors_value ``
 
-scene_event_0CADE1_value ``
+scene_6A_actors_value ``
 
-scene_event_0CAE1B_value `Angel Village`
+scene_6B_actors_value `Angel Village`
 
-scene_event_0CAEB6_value ``
+scene_6C_actors_value ``
 
-scene_event_0CAF6E_value ``
+scene_6D_actors_value ``
 
-scene_event_0CB04B_value ``
+scene_6E_actors_value ``
 
-scene_event_0CB13E_value ``
+scene_6F_actors_value ``
 
-scene_event_0CB1AE_value ``
+scene_70_actors_value ``
 
-scene_event_0CB258_value `Wind Tunnel`
+scene_71_actors_value `Wind Tunnel`
 
-scene_event_0CB29E_value ``
+scene_72_actors_value ``
 
-scene_event_0CB355_value ``
+scene_73_actors_value ``
 
-scene_event_0CB388_value ``
+scene_74_actors_value ``
 
-scene_event_0CB3AD_value ``
+scene_75_actors_value ``
 
-scene_event_0CB41F_value `Watermia`
+scene_78_actors_value `Watermia`
 
-scene_event_0CB572_value ``
+scene_79_actors_value ``
 
-scene_event_0CB5AC_value ``
+scene_7A_actors_value ``
 
-scene_event_0CB5D1_value `Desert`
+scene_7B_actors_value `Desert`
 
-scene_event_0CB62D_value ``
+scene_7C_actors_value ``
 
-scene_event_0CB64B_value ``
+scene_7D_actors_value ``
 
-scene_event_0CB670_value ``
+scene_7E_actors_value ``
 
-scene_event_0CB695_value ``
+scene_7F_actors_value ``
 
-scene_event_0CB6C1_value `China's Great Wall`
+scene_82_actors_value `China's Great Wall`
 
-scene_event_0CB845_value ``
+scene_83_actors_value ``
 
-scene_event_0CB966_value ``
+scene_84_actors_value ``
 
-scene_event_0CB97D_value ``
+scene_85_actors_value ``
 
-scene_event_0CBB18_value ``
+scene_86_actors_value ``
 
-scene_event_0CBB87_value ``
+scene_87_actors_value ``
 
-scene_event_0CBC3B_value ``
+scene_88_actors_value ``
 
-scene_event_0CBD0A_value ``
+scene_89_actors_value ``
 
-scene_event_0CBD1A_value ``
+scene_8A_actors_value ``
 
-scene_event_0CBD41_value ``
+scene_8B_actors_value ``
 
-scene_event_0CBD5F_value ``
+scene_8C_actors_value ``
 
-scene_event_0CBD76_value ``
+scene_8D_actors_value ``
 
-scene_event_0CBD86_value ``
+scene_8E_actors_value ``
 
-scene_event_0CBDAB_value ``
+scene_8F_actors_value ``
 
-scene_event_0CBDBB_value ``
+scene_90_actors_value ``
 
-scene_event_0CBDC4_value `City of Euro`
+scene_91_actors_value `City of Euro`
 
-scene_event_0CBF65_value ``
+scene_92_actors_value ``
 
-scene_event_0CBF8A_value ``
+scene_93_actors_value ``
 
-scene_event_0CBFA8_value `Rolek Company`
+scene_94_actors_value `Rolek Company`
 
-scene_event_0CBFD6_value `Rolek Mansion`
+scene_95_actors_value `Rolek Mansion`
 
-scene_event_0CC012_value `Guest Room`
+scene_96_actors_value `Guest Room`
 
-scene_event_0CC048_value ``
+scene_97_actors_value ``
 
-scene_event_0CC07B_value ``
+scene_98_actors_value ``
 
-scene_event_0CC099_value ``
+scene_99_actors_value ``
 
-scene_event_0CC0BE_value ``
+scene_9A_actors_value ``
 
-scene_event_0CC0EA_value ``
+scene_9B_actors_value ``
 
-scene_event_0CC108_value ``
+scene_9C_actors_value ``
 
-scene_event_0CC12D_value `Shrine`
+scene_9D_actors_value `Shrine`
 
-scene_event_0CC18A_value ``
+scene_9F_actors_value ``
 
-scene_event_0CC18C_value `Mountain Temple`
+scene_A0_actors_value `Mountain Temple`
 
-scene_event_0CC21C_value ``
+scene_A1_actors_value ``
 
-scene_event_0CC335_value ``
+scene_A2_actors_value ``
 
-scene_event_0CC3DF_value ``
+scene_A3_actors_value ``
 
-scene_event_0CC4F7_value ``
+scene_A4_actors_value ``
 
-scene_event_0CC5F8_value ``
+scene_A5_actors_value ``
 
-scene_event_0CC703_value ``
+scene_A6_actors_value ``
 
-scene_event_0CC7A1_value ``
+scene_A7_actors_value ``
 
-scene_event_0CC9A3_value ``
+scene_A8_actors_value ``
 
-scene_event_0CCA02_value ``
+scene_A9_actors_value ``
 
-scene_event_0CCA19_value ``
+scene_AC_actors_value ``
 
-scene_event_0CCAAE_value ``
+scene_AD_actors_value ``
 
-scene_event_0CCADA_value ``
+scene_AE_actors_value ``
 
-scene_event_0CCB1B_value `Door to Ankor Wat`
+scene_B0_actors_value `Door to Ankor Wat`
 
-scene_event_0CCBD8_value `Passage - Outside`
+scene_B1_actors_value `Passage - Outside`
 
-scene_event_0CCCA5_value ``
+scene_B2_actors_value ``
 
-scene_event_0CCD26_value ``
+scene_B3_actors_value ``
 
-scene_event_0CCD83_value ``
+scene_B4_actors_value ``
 
-scene_event_0CCDD7_value ``
+scene_B5_actors_value ``
 
-scene_event_0CCE7B_value `Garden`
+scene_B6_actors_value `Garden`
 
-scene_event_0CD005_value `Passage - Inside`
+scene_B7_actors_value `Passage - Inside`
 
-scene_event_0CD092_value ``
+scene_B8_actors_value ``
 
-scene_event_0CD0DF_value ``
+scene_B9_actors_value ``
 
-scene_event_0CD137_value `Road to Main Hall`
+scene_BA_actors_value `Road to Main Hall`
 
-scene_event_0CD197_value `Main Hall 1F`
+scene_BB_actors_value `Main Hall 1F`
 
-scene_event_0CD1F4_value `Main Hall 2F`
+scene_BC_actors_value `Main Hall 2F`
 
-scene_event_0CD29A_value `Main Hall 3F`
+scene_BD_actors_value `Main Hall 3F`
 
-scene_event_0CD339_value `Main Hall 4F`
+scene_BE_actors_value `Main Hall 4F`
 
-scene_event_0CD392_value ``
+scene_BF_actors_value ``
 
-scene_event_0CD3A9_value ``
+scene_C0_actors_value ``
 
-scene_event_0CD3B2_value `Desert Village Dao`
+scene_C3_actors_value `Desert Village Dao`
 
-scene_event_0CD454_value ``
+scene_C4_actors_value ``
 
-scene_event_0CD479_value ``
+scene_C5_actors_value ``
 
-scene_event_0CD4B3_value ``
+scene_C6_actors_value ``
 
-scene_event_0CD4D1_value ``
+scene_C7_actors_value ``
 
-scene_event_0CD4FD_value ``
+scene_C8_actors_value ``
 
-scene_event_0CD51B_value ``
+scene_C9_actors_value ``
 
-scene_event_0CD539_value `Pyramid`
+scene_CC_actors_value `Pyramid`
 
-scene_event_0CD58C_value ``
+scene_CD_actors_value ``
 
-scene_event_0CD5C6_value ``
+scene_CE_actors_value ``
 
-scene_event_0CD650_value ``
+scene_CF_actors_value ``
 
-scene_event_0CD6F3_value ``
+scene_D0_actors_value ``
 
-scene_event_0CD752_value ``
+scene_D1_actors_value ``
 
-scene_event_0CD81B_value ``
+scene_D2_actors_value ``
 
-scene_event_0CD8F1_value ``
+scene_D3_actors_value ``
 
-scene_event_0CD9A1_value ``
+scene_D4_actors_value ``
 
-scene_event_0CDA80_value ``
+scene_D5_actors_value ``
 
-scene_event_0CDB4B_value ``
+scene_D6_actors_value ``
 
-scene_event_0CDC1E_value ``
+scene_D7_actors_value ``
 
-scene_event_0CDCFD_value ``
+scene_D8_actors_value ``
 
-scene_event_0CDE4F_value ``
+scene_D9_actors_value ``
 
-scene_event_0CDF3C_value ``
+scene_DA_actors_value ``
 
-scene_event_0CDF76_value ``
+scene_DB_actors_value ``
 
-scene_event_0CDFBF_value ``
+scene_DD_actors_value ``
 
-scene_event_0CE010_value ``
+scene_DC_actors_value ``
 
-scene_event_0CE027_value ``
+scene_DE_actors_value ``
 
-scene_event_0CE04C_value ``
+scene_DF_actors_value ``
 
-scene_event_0CE09B_value ``
+scene_E0_actors_value ``
 
-scene_event_0CE0EA_value ``
+scene_E1_actors_value ``
 
-scene_event_0CE116_value ``
+scene_E2_actors_value ``
 
-scene_event_0CE134_value ``
+scene_E3_actors_value ``
 
-scene_event_0CE16E_value ``
+scene_E4_actors_value ``
 
-scene_event_0CE193_value ``
+scene_E5_actors_value ``
 
-scene_event_0CE1AA_value ``
+scene_F7_actors_value ``
 
-scene_event_0CE1DD_value `Dark Space`
+scene_E6_actors_value `Dark Space`
 
-scene_event_0CE202_value ``
+scene_E7_actors_value ``
 
-scene_event_0CE212_value ``
+scene_E8_actors_value ``
 
-scene_event_0CE224_value ``
+scene_E9_actors_value ``
 
-scene_event_0CE3A6_value ``
+scene_EA_actors_value ``
 
-scene_event_0CE3CD_value `Dark Space`
+scene_EB_actors_value `Dark Space`
 
-scene_event_0CE3EB_value `Dark Space`
+scene_EC_actors_value `Dark Space`
 
-scene_event_0CE409_value `Dark Space`
+scene_ED_actors_value `Dark Space`
 
-scene_event_0CE427_value `Dark Space`
+scene_EE_actors_value `Dark Space`
 
-scene_event_0CE445_value `Dark Space`
+scene_EF_actors_value `Dark Space`
 
-scene_event_0CE463_value ``
+scene_F0_actors_value ``
 
-scene_event_0CE46C_value ``
+scene_F2_actors_value ``
 
-scene_event_0CE48C_value ``
+scene_F3_actors_value ``
 
-scene_event_0CE4AC_value ``
+scene_F4_actors_value ``
 
-scene_event_0CE4D5_value ``
+scene_F5_actors_value ``
 
-scene_event_0CE4F5_value ``
+scene_F6_actors_value ``
 
-scene_event_0CE538_value `Demon Palace`
+scene_F1_actors_value `Demon Palace`
 
-scene_event_0CE55B_value ``
+scene_FA_actors_value ``
 
-scene_event_0CE564_value ``
+scene_FB_actors_value ``
 
-scene_event_0CE56D_value ``
+scene_FC_actors_value ``
 
-scene_event_0CE57D_value ``
+scene_FD_actors_value ``
 
-scene_event_0CE5A9_value ``
+scene_FE_actors_value ``
 
-scene_event_0CE5B2_value ``
+scene_FF_actors_value ``

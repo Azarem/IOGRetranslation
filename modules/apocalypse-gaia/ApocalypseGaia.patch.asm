@@ -87,13 +87,13 @@ scene_meta_list#1D6: &scene_meta_00EB
 ; Boss at tile (8,$17) = pixel (128, 368). Spawns off-screen
 ; to avoid a 1-frame flash at center. Brain brings boss into
 ; view via cameraDelta scrolling the M7 BG for zoom effect.
-scene_event_0CE3CD! [
+scene_EB_actors! [
   actor-spawn < #07, #0D, #00, @player_character.PlayerCharacterDef >
   actor-spawn < #00, #00, #00, @ag_tile_loader >
   enemy-spawn < #08, #14, #00, @ag_boss_def, #54, #00, #00 >
 ]
 
-scene_event_0CE3CD_value! ``
+scene_EB_actors_value! ``
 
 ; =============================================
 ; Boss uses original actor_09AA6E directly — no wrapper needed.
@@ -221,7 +221,7 @@ code_09AC55! {
 ; =============================================
 ; Explosion sprite overrides
 ;
-; The original boss code calls SetMetasprite(@spriteset_enemies)
+; The original boss code calls SetMetasprite(@spriteset_pickups_effects)
 ; for death/explosion effects, switching to the ROM enemies
 ; spriteset. In our scene, actors inherit $7E:$4000 (the packed
 ; apocalypse_gaia spritemap) via CopyActorState — so we remove
@@ -240,7 +240,7 @@ code_09B1FA! {
     COP [Die]
 }
 
-; Explosion sparkle A — #10 instead of spriteset_enemies #07
+; Explosion sparkle A — #10 instead of spriteset_pickups_effects #07
 code_09B21E! {
     JSR $&code_09B238
     COP [PlaySoundCh1] ( #06 )
@@ -249,7 +249,7 @@ code_09B21E! {
     COP [Die]
 }
 
-; Explosion sparkle B — #1D instead of spriteset_enemies #01
+; Explosion sparkle B — #1D instead of spriteset_pickups_effects #01
 code_09B22B! {
     JSR $&code_09B238
     COP [PlaySoundCh1] ( #06 )
@@ -275,7 +275,7 @@ code_09B4D8! {
 }
 
 ; Floating bomb death — bubble pop (#43) → death explosion (#31)
-; Original used spriteset_enemies #02; now uses boss explosion sprites.
+; Original used spriteset_pickups_effects #02; now uses boss explosion sprites.
 code_09B84F! {
     ;COP [StageSpriteFrame] ( #43 )
     ;COP [AnimOnce]

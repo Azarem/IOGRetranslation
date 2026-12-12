@@ -3,7 +3,7 @@
 ?INCLUDE 'overworld_options'
 -----------------------------
 
-dialogstring_01CB66! `[DLG:2,14][SIZ:E,3]Para onde quer ir?[N]`
+dialog_template_11_where_do_you_go! `[DLG:2,14][SIZ:E,3]Para onde quer ir?[N]`
 dialogstring_03B463! `[TPL:11][SFX:0] Voltar[N] Castelo Edward`
 dialogstring_03B48F! `[TPL:11][SFX:0] Voltar[N] Vila Itory`
 dialogstring_03B4BA! `[TPL:11][SFX:0] Voltar[N] Cabo do Sul`

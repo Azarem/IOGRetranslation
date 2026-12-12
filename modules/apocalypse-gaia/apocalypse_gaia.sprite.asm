@@ -284,7 +284,7 @@ ag_set_0F [
   sprite-set < #$0000, &ag_grp_shotgun_2 >
 ]
 
-; #10: Explosion sparkle A (replaces spriteset_enemies #07)
+; #10: Explosion sparkle A (replaces spriteset_pickups_effects #07)
 ag_set_10 [
   sprite-set < #$0003, &ag_grp_shotgun_1 >
   sprite-set < #$0003, &ag_grp_shotgun_2 >
@@ -338,14 +338,14 @@ ag_set_1B [
   sprite-set < #$0000, &ag_grp_bit_idle >
 ]
 
-; #1D: Explosion sparkle B (replaces spriteset_enemies #01)
+; #1D: Explosion sparkle B (replaces spriteset_pickups_effects #01)
 ag_set_1D [
   sprite-set < #$0003, &ag_grp_shotgun_2 >
   sprite-set < #$0003, &ag_grp_shotgun_1 >
   sprite-set < #$0000, &ag_grp_shotgun_2 >
 ]
 
-; #31: Death explosion (replaces spriteset_enemies #02)
+; #31: Death explosion (replaces spriteset_pickups_effects #02)
 ag_set_31 [
   sprite-set < #$0003, &ag_grp_bubble_pop1 >
   sprite-set < #$0003, &ag_grp_bubble_pop2 >

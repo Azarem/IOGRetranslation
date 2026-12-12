@@ -3,7 +3,7 @@
 
 ---------------------------------------------
 
-consolestring_01D9D8! |[PAL:4][POS:18,2]AVISO![DBL][DBL][PAL:0][POS:0,3] Esse jogo não foi feito[DBL] para o seu SUPER FAMICOM ou[DBL] Super NES.[DBL][DBL][POS:DC,4]ENIX CORPORATION|
+boot_title_strings! |[PAL:4][POS:18,2]AVISO![DBL][DBL][PAL:0][POS:0,3] Esse jogo não foi feito[DBL] para o seu SUPER FAMICOM ou[DBL] Super NES.[DBL][DBL][POS:DC,4]ENIX CORPORATION|
 
 consolestring_01DA47! |[PAL:4][POS:D0,4]APERTE START|
 
@@ -103,7 +103,7 @@ consolestring_01E9B7! |[PAL:0][POS:96,5]Selecione o item[DBL]a ser descartado.|
 
 ---------------------------------------------
 
-consolestring_01E9E2! |[PAL:0][POS:96,5][TBL:@item_menu_table,AE8][DBL]Descartar Item?[DBL]  Não[DBL]  Sim|
+consolestring_01E9E2! |[PAL:0][POS:96,5][TBL:@item_name_line_table,AE8][DBL]Descartar Item?[DBL]  Não[DBL]  Sim|
 
 ---------------------------------------------
 

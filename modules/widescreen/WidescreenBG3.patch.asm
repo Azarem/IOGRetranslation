@@ -166,7 +166,7 @@ Bg3TilemapVramDma! {
 ; VRAM BUFFER CLEAR — clears both left and right staging buffers
 ; =============================================================================
 
-ClearVramBufferFull! {
+ClearBg3TilemapBuffer_Full! {
     PHX 
     PHP 
     REP #$20
@@ -184,7 +184,7 @@ ClearVramBufferFull! {
     RTL 
 }
 
-ClearVramBufferPartial! {
+ClearBg3TilemapBuffer_PreserveHud! {
     PHX 
     PHP 
     REP #$20

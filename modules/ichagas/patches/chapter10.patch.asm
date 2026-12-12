@@ -64,7 +64,7 @@ dialogstring_058A30! `[TPL:3][TPL:A]Rainha Inca: Estou tão[N]feliz em vê-lo be
 ---------------------------------------
 ?INCLUDE 'itemget_table_01FD24'
 ---------------------------------------
-dialogstring_01FEA8! `[CLD][TPL:9][DLY:2]Você obteve uma[N]Estátua Mística!`
+item_pickup_text_38! `[CLD][TPL:9][DLY:2]Você obteve uma[N]Estátua Mística!`
 
 ---------------------------------------
 ?INCLUDE 'gs2C_crow_crew'

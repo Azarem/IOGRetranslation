@@ -63,7 +63,7 @@ thinker_spawn_ag_boss [
 ### Actor Spawns
 
 ```asm
-scene_event_0CE3CD! [
+scene_EB_actors! [
   actor-spawn < #05, #0A, #00, @player_character.PlayerCharacterDef >
   actor-spawn < #08, #07, #00, @ag_tile_loader >           ; DMA boss tiles to OBJ VRAM
   enemy-spawn < #08, #07, #00, @actor_09AA6E, #54, #00, #00 >  ; Boss actor
@@ -256,9 +256,9 @@ After EOR with actor `$0E` = `$2000`:
 
 | Index | Name | Frames | Usage |
 |-------|------|--------|-------|
-| `#10` | Explosion sparkle A | shotgun_1 → shotgun_2 → shotgun_1 | Replaces `spriteset_enemies #07` in explosions |
-| `#1D` | Explosion sparkle B | shotgun_2 → shotgun_1 → shotgun_2 | Replaces `spriteset_enemies #01` in explosions |
-| `#31` | Death explosion | bubble3 → bubble2 → shotgun_2 → shotgun_1 | Replaces `spriteset_enemies #02` for bomb/arm death |
+| `#10` | Explosion sparkle A | shotgun_1 → shotgun_2 → shotgun_1 | Replaces `spriteset_pickups_effects #07` in explosions |
+| `#1D` | Explosion sparkle B | shotgun_2 → shotgun_1 → shotgun_2 | Replaces `spriteset_pickups_effects #01` in explosions |
+| `#31` | Death explosion | bubble3 → bubble2 → shotgun_2 → shotgun_1 | Replaces `spriteset_pickups_effects #02` for bomb/arm death |
 | `#43` | Bubble death pop | bubble_death → bubble_pop → bubble_debris → bdeath_3 → bdeath_4 | Floating bomb burst before #31 explosion |
 | `#44` | Floor beam effect | shotgun_0 → bubble4 | Beam particle expanding to wide impact |
 
@@ -336,11 +336,11 @@ The packed spritemap system uses `&` (short) pointers rebased to `$4000`, matchi
 
 - **Scene-spawned actors**: Automatically get `$4000/$7E` from `InitActorFromSceneData` — no action needed
 - **Children of scene-spawned actors**: Inherit `$4000/$7E` via `CopyActorState` — no action needed
-- **Explosion/effect actors that originally call `SetMetasprite(@spriteset_enemies)`**: Remove the `SetMetasprite` call (they inherit the correct spriteset from their parent) and remap animation indices to the boss spriteset
+- **Explosion/effect actors that originally call `SetMetasprite(@spriteset_pickups_effects)`**: Remove the `SetMetasprite` call (they inherit the correct spriteset from their parent) and remap animation indices to the boss spriteset
 
 ### Contrast with ROM-based spritesets
 
-ROM spritesets like `spriteset_enemies` have `&` pointers relative to their ROM address. `SetMetasprite(@spriteset_enemies)` works because the bank byte matches the ROM bank and the `&` pointers resolve within that bank. This is the normal pattern for actors in regular scenes.
+ROM spritesets like `spriteset_pickups_effects` have `&` pointers relative to their ROM address. `SetMetasprite(@spriteset_pickups_effects)` works because the bank byte matches the ROM bank and the `&` pointers resolve within that bank. This is the normal pattern for actors in regular scenes.
 
 ## Known Issues / TODO
 
@@ -378,7 +378,7 @@ After priority was fixed, killing arm bits caused a catastrophic performance dro
 |-----------|--------|---------|
 | `SetMetasprite(@apocalypse_gaia)` — point at ROM | ❌ Wrong | ROM data has `$4000`-relative `&` pointers → garbage reads with ROM bank |
 | `SetMetasprite(@apocalypse_gaia+2)` — skip header | ❌ Wrong | Same problem — `&` pointers are still `$4000`-relative, don't resolve in ROM bank |
-| Explosion actors calling `SetMetasprite(@spriteset_enemies)` | ❌ Wrong approach | Switches to enemies ROM spriteset (wrong tiles); removing the call lets them keep inherited `$7E:$4000` |
+| Explosion actors calling `SetMetasprite(@spriteset_pickups_effects)` | ❌ Wrong approach | Switches to enemies ROM spriteset (wrong tiles); removing the call lets them keep inherited `$7E:$4000` |
 | **Root cause: packed spritemap `&` pointers are `$4000`-relative** | ✅ | Actors must use `spritesetPtr=$4000, bank=$7E` (set by `InitActorFromSceneData`, inherited by children via `CopyActorState`) |
 | **Fix: remove all `SetMetasprite` overrides** | ✅ | Let the inheritance chain provide the correct `$7E:$4000` spriteset to all actors |
 

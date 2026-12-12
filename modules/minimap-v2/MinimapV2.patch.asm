@@ -316,7 +316,7 @@ GlobalInputHandler! {
     SEP #$20
     LDA #$10
     TSB $0659
-    JSL $@vram_buffer_clear.ClearVramBufferPartial
+    JSL $@vram_buffer_clear.ClearBg3TilemapBuffer_PreserveHud
     LDA #$0F
     STA $INIDISP
     LDA #$01

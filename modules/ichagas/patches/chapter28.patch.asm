@@ -8,7 +8,7 @@ dialogstring_07E77E! `[TPL:0][TPL:E][DLY:0]Havia um lugar misterioso[N]no topo d
 
 ;Dark Fryer / Dark Fryer / A shockwave flies from the blade.
 
-dialogstring_01FE90! `[TPL:D][DLY:5]Você encontrou as[N]Gotas de Cogumelo![END]`
+item_pickup_text_1A! `[TPL:D][DLY:5]Você encontrou as[N]Gotas de Cogumelo![END]`
 
 ;Mushroom's droplets / The end of a stalk will return to life when this is spilled on it.
 
@@ -35,7 +35,7 @@ dialogstring_09A79E! `[CLD][TPL:D][DLY:5]Você adquiriu o Poder das[N]Sombras, B
 
 dialogstring_08EDF2! `[CLD][TPL:E]A Barreira de Aura é um[N]poder que somente Freedan[N]é capaz de usar.[FIN]Mantenha o botão de ataque[N]pressionado para acumular[N]seu poder sombrio.[FIN][CLD][TPL:D]Depois, aperte os botões[N]L e R, alternadamente.[END]`
 
-dialogstring_01FE7D! `[CLD][TPL:D][DLY:5]Você encontrou a[N]Jarra das Lágrimas![END]`
+item_pickup_text_15! `[CLD][TPL:D][DLY:5]Você encontrou a[N]Jarra das Lágrimas![END]`
 
 ;Tearpot / A pot said to have contain the tears of gods.
 

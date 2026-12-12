@@ -94,7 +94,7 @@ ApplySoundAndRemap! {
     LDA #$91
     STA $APUIO0
     REP #$20
-    BRA loc_0BE695
+    BRA ApplySoundAndRemap_ButtonTypeSelect
 }
 
 ----------------------------------------------

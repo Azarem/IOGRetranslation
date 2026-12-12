@@ -4,63 +4,63 @@
 ------------------------------------------
 
 world_map_options! [
-  &code_03B44F   ;00
-  &code_03B451   ;01
-  &code_03B47D   ;02
-  &code_03B4A8   ;03
-  &code_03B4CC   ;04
-  &code_03B4F0   ;05
-  &code_03B51A   ;06
-  &code_03B53F   ;07
-  &code_03B563   ;08
-  &code_03B587   ;09
-  &code_03B5A1   ;0A
-  &code_03B5C7   ;0B
-  &code_03B5F2   ;0C
-  &code_03B62A   ;0D
-  &code_03B650   ;0E
-  &code_03B697   ;0F
-  &code_03B6BD   ;10
-  &code_03B6F3   ;11
-  &code_03B719   ;12
-  &code_03B73F   ;13
-  &code_03B778   ;14
-  &code_03B7A5   ;15
-  &code_03B7B5   ;16
-  &code_03B7E2   ;17
-  &code_03B81A   ;18
-  &code_03B843   ;19
-  &code_03B88C   ;1A
-  &code_03B8D6   ;1B
+  &WorldMapMenu_00   ;00
+  &WorldMapMenu_01   ;01
+  &WorldMapMenu_02   ;02
+  &WorldMapMenu_03   ;03
+  &WorldMapMenu_04   ;04
+  &WorldMapMenu_05   ;05
+  &WorldMapMenu_06   ;06
+  &WorldMapMenu_07   ;07
+  &WorldMapMenu_08   ;08
+  &WorldMapMenu_09   ;09
+  &WorldMapMenu_0A   ;0A
+  &WorldMapMenu_0B   ;0B
+  &WorldMapMenu_0C   ;0C
+  &WorldMapMenu_0D   ;0D
+  &WorldMapMenu_0E   ;0E
+  &WorldMapMenu_0F   ;0F
+  &WorldMapMenu_10   ;10
+  &WorldMapMenu_11   ;11
+  &WorldMapMenu_12   ;12
+  &WorldMapMenu_13   ;13
+  &WorldMapMenu_14   ;14
+  &WorldMapMenu_15   ;15
+  &WorldMapMenu_16   ;16
+  &WorldMapMenu_17   ;17
+  &WorldMapMenu_18   ;18
+  &WorldMapMenu_19   ;19
+  &WorldMapMenu_1A   ;1A
+  &WorldMapMenu_1B   ;1B
   &euro_full_options   ;1C
-  &code_03B8EC   ;1D
-  &code_03B8F2   ;1E
-  &code_03B8F8   ;1F
-  &code_03B8FE   ;20
-  &code_03B904   ;21
-  &code_03B90A   ;22
-  &code_03B910   ;23
-  &code_03B916   ;24
-  &code_03B91C   ;25
-  &code_03B922   ;26
+  &WorldMapMenu_Empty1D   ;1D
+  &WorldMapMenu_Empty1E   ;1E
+  &WorldMapMenu_Empty1F   ;1F
+  &WorldMapMenu_Empty20   ;20
+  &WorldMapMenu_Empty21   ;21
+  &WorldMapMenu_Empty22   ;22
+  &WorldMapMenu_Empty23   ;23
+  &WorldMapMenu_Empty24   ;24
+  &WorldMapMenu_Empty25   ;25
+  &WorldMapMenu_Nothing26   ;26
 ]
 
 -----------------
 ;Dao to Euro
 -----------------
 
-code_03B7E2! {
+WorldMapMenu_17! {
     COP [BF] ( &dialogstring_03B7F6 )
     COP [BE] ( #42, #01, &code_list_03B7EE )
     COP [C5]
 }
 
 code_list_03B7EE! [
-  &code_03BAC5   ;00
-  &code_03BAC5   ;01
+  &WorldMapQuit_Dao   ;00
+  &WorldMapQuit_Dao   ;01
   &dao_euro_trip
-  &code_03BAB1   ;03
-  &code_03BAA1   ;02
+  &WorldMapGo_Dao_Pyramid   ;03
+  &WorldMapGo_Dao_NativesVillage   ;02
 ]
 
 dao_euro_trip {
@@ -87,12 +87,12 @@ euro_full_options {
 
 
 euro_full_option_list [
-  &code_03BA1F   ;00
-  &code_03BA1F   ;01
-  &code_03BA2B   ;02
-  &code_03BA41   ;03
+  &WorldMapQuit_Euro   ;00
+  &WorldMapQuit_Euro   ;01
+  &WorldMapGo_Euro_Watermia   ;02
+  &WorldMapGo_Euro_MtTemple   ;03
   &euro_dao_trip 
-  &code_03BA61   ;04
+  &WorldMapGo_Euro_NativesVillage   ;04
 ]
 
 euro_dao_trip {
@@ -110,7 +110,7 @@ euro_full_option_str `[DLG:2,14][SIZ:E,3][SFX:0] Quit        Dao[N] Watermia    
 ?INCLUDE 'overworld_exit'
 ------------------------------------------
 
-OverworldExitEuroDefault! {
+OverworldExitEuroStage! {
     COP [D0] ( #B6, #01, &euro_dao_option_switch )
     COP [D0] ( #AC, #01, &OverworldExitEuroFlagAC )
     COP [D0] ( #9F, #01, &OverworldExitEuroFlag9F )
@@ -131,7 +131,7 @@ euro_dao_option_switch {
 ;Itory to South Cape
 -----------------------
 
-code_03B51A! {
+WorldMapMenu_06! {
     COP [BF] ( &dialogstring_03B52C )
     COP [BE] ( #32, #01, &code_list_03B526 )
     COP [C5]
@@ -139,59 +139,59 @@ code_03B51A! {
 
 
 code_list_03B526! [
-  &code_03B999
-  &code_03B999
-  &code_03B9A5
-  &code_03B985
+  &WorldMapQuit_Itory_IncaMenu
+  &WorldMapQuit_Itory_IncaMenu
+  &WorldMapGo_Itory_IncaRuins
+  &WorldMapGo_Itory_SouthCape
 ]
 
 dialogstring_03B52C! `[TPL:11][SFX:0] Quit        South Cape[N] Inca Ruins`
 
 
 ------------------------------------------
-?INCLUDE 'world_map_routes'
+?INCLUDE 'world_map_route_table'
 ------------------------------------------
 ;New routes
 
-world_map_routes! [
-  &route_step_03ADC3   ;00
-  &route_step_03ADC3   ;01
-  &route_step_03ADD8   ;02
-  &route_step_03ADF1   ;03
-  &route_step_03AE06   ;04
-  &route_step_03AE23   ;05
-  &route_step_03AE38   ;06
-  &route_step_03AE5D   ;07
-  &route_step_03AE76   ;08
-  &route_step_03AE9B   ;09
-  &route_step_03AEA0   ;0A
-  &route_step_03AEBD   ;0B
-  &route_step_03AEDA   ;0C
-  &route_step_03AEEB   ;0D
-  &route_step_03AF10   ;0E
-  &route_step_03AF2D   ;0F
-  &route_step_03AF42   ;10
-  &route_step_03AF5F   ;11
-  &route_step_03AF9C   ;12
-  &route_step_03AFBD   ;13
-  &route_step_03AFCE   ;14
-  &route_step_03AFEB   ;15
-  &route_step_03B00C   ;16
-  &route_step_03B02D   ;17
-  &route_step_03B046   ;18
-  &route_step_03B063   ;19
-  &route_step_03B080   ;1A
-  &route_step_03B09D   ;1B
-  &route_step_03B0AE   ;1C
-  &route_step_03B0C7   ;1D
-  &route_step_03B0E0   ;1E
-  &route_step_03B0F5   ;1F
-  &route_step_03B10E   ;20
-  &route_step_03B12F   ;21
-  &route_step_03B154   ;22
-  &route_step_03B17D   ;23
-  &route_step_03B19E   ;24
-  &route_step_03B1BF   ;25
+world_map_route_table! [
+  &route_01_south_cape_to_edward_castle   ;00
+  &route_01_south_cape_to_edward_castle   ;01
+  &route_02_edward_castle_to_south_cape   ;02
+  &route_03_south_cape_to_itory   ;03
+  &route_04_itory_to_south_cape   ;04
+  &route_05_itory_to_moon_tribe_camp   ;05
+  &route_06_moon_tribe_camp_to_inca_ruins   ;06
+  &route_07_itory_to_inca_ruins   ;07
+  &route_08_inca_ruins_to_itory   ;08
+  &route_09_diamond_coast_to_freejia   ;09
+  &route_0A_freejia_to_diamond_mine   ;0A
+  &route_0B_diamond_mine_to_freejia   ;0B
+  &route_0C_freejia_hotel_to_neil_cottage   ;0C
+  &route_0D_neil_cottage_to_nazca_painting   ;0D
+  &route_unused_0E   ;0E
+  &route_unused_0F   ;0F
+  &route_unused_10   ;10
+  &route_11_angel_village_to_watermia   ;11
+  &route_12_watermia_to_angel_village   ;12
+  &route_13_watermia_to_great_wall   ;13
+  &route_14_great_wall_to_watermia   ;14
+  &route_15_watermia_to_euro   ;15
+  &route_16_euro_to_watermia   ;16
+  &route_17_euro_to_mt_temple   ;17
+  &route_18_mt_temple_to_euro   ;18
+  &route_19_euro_to_natives_village   ;19
+  &route_1A_natives_village_to_euro   ;1A
+  &route_1B_natives_village_to_angkor_wat   ;1B
+  &route_1C_angkor_wat_to_natives_village   ;1C
+  &route_1D_natives_village_to_dao   ;1D
+  &route_1E_dao_to_pyramid   ;1E
+  &route_1F_pyramid_to_dao   ;1F
+  &route_20_dao_to_natives_village   ;20
+  &route_21_dao_to_over_babel   ;21
+  &route_22_watermia_to_south_cape   ;22
+  &route_unused_23   ;23
+  &route_unused_24   ;24
+  &route_unused_25   ;25
   &dao_euro_sequence   ;26
   &euro_dao_sequence   ;27
   &watermia_freejia_sequence  ;28

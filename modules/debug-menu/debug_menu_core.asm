@@ -91,7 +91,7 @@
 
 ; --- Inventory constants (hex, 2-byte) ---
 ; Total slots  = 16  ($10)  — inventorySlots at $0AB4
-; Item IDs     = 64  ($40)  — item_menu_table entries $00-$3F
+; Item IDs     = 64  ($40)  — item_name_line_table entries $00-$3F
 ; Visible rows = 13  ($0D)  — shared with travel list
 ; Max scroll   = 3   ($03)  — 16 - 13
 
@@ -219,9 +219,24 @@ debug_menu_core {
     STA $joypadMaskStd
     LDA $dm_saved_inv
     STA $joypadMaskInv
-    ; Restore original console font from ROM (gfx_fonts).
-    ; Skip the 2-byte null-compression header; data is raw in rebuilt ROM.
+    ; Restore original console font from ROM (gfx_fonts). The DMA is
+    ; fired by the next NMI together with the caller's tilemap flush.
+    JSR $&dm_stage_font_restore
 
+    PLP 
+    RTL 
+
+    ; ===================
+    ; FONT RESTORE SUBROUTINES
+    ; ===================
+    ; Every exit from the menu (Start, Cancel, Fast Travel warp) must
+    ; restore the console font tiles that were overwritten on open.
+
+    ; Stage an adhoc DMA that restores VRAM $6000-$6FFF from gfx_fonts.
+    ; Skips the 2-byte null-compression header; data is raw in rebuilt ROM.
+    ; Size is written BEFORE the trigger ($7F0C07).
+    ; Entry: M=0.
+  dm_stage_font_restore:
     LDA #$&gfx_fonts+2
     STA $adhocVramDma
     LDA #$*gfx_fonts
@@ -230,9 +245,40 @@ debug_menu_core {
     STA $7F0C09
     LDA #$6000
     STA $7F0C07
+    RTS 
 
-    PLP 
-    RTL 
+    ; Restore the font and block until the NMI has executed the DMA.
+    ; Used by the warp exit: the scene change that follows may discard a
+    ; pending adhoc DMA, so it must complete before the menu returns.
+    ; The screen is forced blank so no frame shows the restored font under
+    ; the menu tilemap; the caller's cleanup restores brightness.
+    ; Entry: M=0.
+  dm_restore_font_sync:
+    PHX 
+    SEP #$20
+    LDA #$80
+    STA $INIDISP
+    REP #$20
+    JSR $&dm_stage_font_restore
+    LDX #$0010            ; Safety cap: frames to wait for the NMI
+
+  dm_font_wait:
+    LDA $7F0C07           ; NMI zeroes the trigger once the DMA has run
+    BEQ dm_font_done
+    SEP #$20
+    LDA #$08
+    TRB $displayModeFlags ; Ensure NMI takes the adhoc DMA path
+    REP #$20
+    JSL $@vblank_joypad.EnableNmiAndJoypad
+    JSL $@vblank_joypad.VBlankWaitAndJoypad
+    JSL $@vblank_joypad.DisableNmiKeepJoypad
+    REP #$20
+    DEX 
+    BNE dm_font_wait
+
+  dm_font_done:
+    PLX 
+    RTS 
 
     ; ===================
     ; MAIN MENU INPUT
@@ -512,6 +558,8 @@ debug_menu_core {
     STA $joypadMaskStd
     LDA $dm_saved_inv
     STA $joypadMaskInv
+    ; Restore the console font before leaving (warp bypasses dm_close)
+    JSR $&dm_restore_font_sync
     PLP 
     RTL 
 
@@ -957,7 +1005,7 @@ debug_menu_core {
     ; ===================
 
   dm_render_main:
-    JSL $@vram_buffer_clear.ClearVramBufferPartial
+    JSL $@vram_buffer_clear.ClearBg3TilemapBuffer_PreserveHud
     LDA $dm_cursor
     BNE dm_render_main_1
     LDY #$&debug_menu_strings.debug_main_str0
@@ -980,7 +1028,7 @@ debug_menu_core {
     ; ===================
 
   dm_render_travel:
-    JSL $@vram_buffer_clear.ClearVramBufferPartial
+    JSL $@vram_buffer_clear.ClearBg3TilemapBuffer_PreserveHud
     LDY #$&debug_menu_strings.debug_travel_str
     JSR $&dm_call_csr
     SEP #$20
@@ -994,7 +1042,7 @@ debug_menu_core {
     ; ===================
 
   dm_render_inventory:
-    JSL $@vram_buffer_clear.ClearVramBufferPartial
+    JSL $@vram_buffer_clear.ClearBg3TilemapBuffer_PreserveHud
     LDY #$&debug_menu_strings.debug_inventory_str
     JSR $&dm_call_csr
     SEP #$20

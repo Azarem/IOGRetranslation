@@ -51,7 +51,7 @@ InventoryOptionSetups+= [
 ; New game arrangement screen: names default to English (index 1 in the diary's
 ; Japanese/English table). The block is otherwise identical to the original.
 
-loc_0BE433! {
+DiaryStartPresentSoundButtonConfig! {
     LDA $0D92
     STA $0D94
     LDA #$FFFF

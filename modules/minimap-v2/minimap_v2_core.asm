@@ -160,7 +160,7 @@
 !RADAR_ICONS_SIZE               0200
 
 ; --- Layout: band at row 4, interior rows 5-25, bottom band at row 26 ---
-; ClearVramBufferPartial clears from $0140 (row 5). Row 4 cleared manually.
+; ClearBg3TilemapBuffer_PreserveHud clears from $0140 (row 5). Row 4 cleared manually.
 ; Fill covers rows 4-26. Columns 0 and 31 cleared to transparent after fill.
 !BORDER_START_OFF               0100
 !INTERIOR_COLS                  001C
@@ -381,7 +381,7 @@ MinimapScreenSetup {
     PLB
 
     ; --- Clear staging buffer (rows 5+) ---
-    JSL $@vram_buffer_clear.ClearVramBufferPartial
+    JSL $@vram_buffer_clear.ClearBg3TilemapBuffer_PreserveHud
 
     ; --- Clear row 4 for crown ornament ($0100-$013F) ---
     REP #$20
