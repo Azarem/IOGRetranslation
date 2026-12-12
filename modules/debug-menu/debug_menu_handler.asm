@@ -20,7 +20,7 @@
 
 DebugMenuHandler {
     JSL $@debug_menu_core.debug_menu_core
-    JSL $@vram_buffer_clear.ClearVramBufferPartial
+    JSL $@vram_buffer_clear.ClearBg3TilemapBuffer_PreserveHud
     SEP #$20
     LDA #$0F
     STA $INIDISP

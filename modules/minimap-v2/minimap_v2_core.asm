@@ -90,7 +90,7 @@
 
 ?INCLUDE 'flag_helpers'
 ?INCLUDE 'radar_icons_001C00'
-?INCLUDE 'scene_barrier_chest_table'
+?INCLUDE 'scene_chest_table'
 ?INCLUDE 'scene_warps'
 ?INCLUDE 'sprite_composition'
 ?INCLUDE 'vblank_joypad'
@@ -160,7 +160,7 @@
 !RADAR_ICONS_SIZE               0200
 
 ; --- Layout: band at row 4, interior rows 5-25, bottom band at row 26 ---
-; ClearVramBufferPartial clears from $0140 (row 5). Row 4 cleared manually.
+; ClearBg3TilemapBuffer_PreserveHud clears from $0140 (row 5). Row 4 cleared manually.
 ; Fill covers rows 4-26. Columns 0 and 31 cleared to transparent after fill.
 !BORDER_START_OFF               0100
 !INTERIOR_COLS                  001C
@@ -236,7 +236,7 @@ MinimapScreenSetup {
     SEP #$20
     JSL $@vblank_joypad.EnableNmiAndJoypad
     JSL $@vblank_joypad.VBlankWaitAndJoypad
-    JSL $@vblank_joypad.EnableNmiOnly
+    JSL $@vblank_joypad.DisableNmiKeepJoypad
     BRA mss_wait1
 
   mss_dma_clear:
@@ -261,7 +261,7 @@ MinimapScreenSetup {
     SEP #$20
     JSL $@vblank_joypad.EnableNmiAndJoypad
     JSL $@vblank_joypad.VBlankWaitAndJoypad
-    JSL $@vblank_joypad.EnableNmiOnly
+    JSL $@vblank_joypad.DisableNmiKeepJoypad
     BRA mss_wait2
 
   mss_bg3tiles_done:
@@ -285,7 +285,7 @@ MinimapScreenSetup {
     SEP #$20
     JSL $@vblank_joypad.EnableNmiAndJoypad
     JSL $@vblank_joypad.VBlankWaitAndJoypad
-    JSL $@vblank_joypad.EnableNmiOnly
+    JSL $@vblank_joypad.DisableNmiKeepJoypad
     BRA mss_wait3
 
   mss_pairA_done:
@@ -309,7 +309,7 @@ MinimapScreenSetup {
     SEP #$20
     JSL $@vblank_joypad.EnableNmiAndJoypad
     JSL $@vblank_joypad.VBlankWaitAndJoypad
-    JSL $@vblank_joypad.EnableNmiOnly
+    JSL $@vblank_joypad.DisableNmiKeepJoypad
     BRA mss_wait4
 
   mss_objtiles_done:
@@ -333,7 +333,7 @@ MinimapScreenSetup {
     SEP #$20
     JSL $@vblank_joypad.EnableNmiAndJoypad
     JSL $@vblank_joypad.VBlankWaitAndJoypad
-    JSL $@vblank_joypad.EnableNmiOnly
+    JSL $@vblank_joypad.DisableNmiKeepJoypad
     BRA mss_wait5
 
   mss_radar_done:
@@ -381,7 +381,7 @@ MinimapScreenSetup {
     PLB
 
     ; --- Clear staging buffer (rows 5+) ---
-    JSL $@vram_buffer_clear.ClearVramBufferPartial
+    JSL $@vram_buffer_clear.ClearBg3TilemapBuffer_PreserveHud
 
     ; --- Clear row 4 for crown ornament ($0100-$013F) ---
     REP #$20
@@ -1315,18 +1315,18 @@ StampWarpRect {
 StampChestMarkers {
     REP #$20
     LDX $sceneBarrierIdx
-    LDA $@scene_barrier_chest_table, X
+    LDA $@scene_chest_table, X
     SEC
-    SBC #$&scene_barrier_chest_table
+    SBC #$&scene_chest_table
     STA $40
 
   scm_loop:
     SEP #$20
     LDX $40
-    LDA $@scene_barrier_chest_table, X
+    LDA $@scene_chest_table, X
     BMI scm_done
 
-    LDA $@scene_barrier_chest_table+3, X
+    LDA $@scene_chest_table+3, X
     REP #$20
     AND #$007F
     JSL $@flag_helpers.TestEventFlag_0200
@@ -1334,14 +1334,14 @@ StampChestMarkers {
 
     SEP #$20
     LDX $40
-    LDA $@scene_barrier_chest_table, X
+    LDA $@scene_chest_table, X
     REP #$20
     AND #$00FF
     STA $00
 
     SEP #$20
     LDX $40
-    LDA $@scene_barrier_chest_table+1, X
+    LDA $@scene_chest_table+1, X
     REP #$20
     AND #$00FF
     STA $02

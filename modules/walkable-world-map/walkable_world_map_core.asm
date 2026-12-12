@@ -20,7 +20,7 @@
 ?BANK 03
 
 ?INCLUDE 'WorldMapController'
-?INCLUDE 'spriteset_enemies'
+?INCLUDE 'spriteset_pickups_effects'
 
 ; --- Tags (hex values, 4-digit for 16-bit operand contexts) ---------
 !joypadCurrent                  0656
@@ -37,7 +37,7 @@
 !bg1ScrollH                     068A
 !mapScrollV                     068E
 
-!LOCATION_COUNT                 0013
+!LOCATION_COUNT                 0014
 !LOCATION_ENTRY_SIZE            000E
 !PROXIMITY_RADIUS               0018
 !ROTATION_SPEED                 0004
@@ -153,7 +153,7 @@ WalkableMapLocationTable [
   ; 04 Freejia
   #$0254  #$02D4  #$0032  #$0130  #$0350  #$0000  #$4500
   ; 05 Diamond Mine
-  #$0334  #$0334  #$003E  #$00A8  #$03D0  #$0080  #$4200
+  #$0330  #$0338  #$003E  #$00A8  #$03D0  #$0080  #$4200
   ; 06 Angel Village
   #$0384  #$0164  #$0069  #$02A0  #$00C0  #$0000  #$1300
   ; 07 Watermia
@@ -163,23 +163,25 @@ WalkableMapLocationTable [
   ; 09 Euro
   #$01D4  #$0134  #$0091  #$03D0  #$0430  #$0006  #$5400
   ; 10 Mountain Temple
-  #$0214  #$00B4  #$00A0  #$02C8  #$01B0  #$0086  #$2300
+  #$0213  #$00B4  #$00A0  #$02C8  #$01B0  #$0086  #$2300
   ; 11 Native Village
-  #$0124  #$01A4  #$00AC  #$01C0  #$01D0  #$0006  #$2200
+  #$0125  #$01A5  #$00AC  #$01C0  #$01D0  #$0006  #$2200
   ; 12 Angkor Wat
-  #$0134  #$0154  #$00B0  #$01F8  #$04C0  #$0080  #$5400
+  #$0135  #$0154  #$00B0  #$01F8  #$04C0  #$0080  #$5400
   ; 13 Dao Village
-  #$0094  #$0114  #$00C3  #$0010  #$00E0  #$0007  #$2300
+  #$0095  #$0116  #$00C3  #$0010  #$00E0  #$0007  #$2300
   ; 14 Pyramid
-  #$0074  #$00B4  #$00CC  #$0010  #$00D0  #$0087  #$4400
+  #$0075  #$00B4  #$00CC  #$0010  #$00D0  #$0087  #$4400
   ; 15 Moon Tribe Camp
   #$0094  #$0274  #$001A  #$0150  #$01A0  #$0000  #$2200
   ; 16 Diamond Coast
-  #$0184  #$0304  #$0031  #$00A0  #$0060  #$0003  #$1100
+  #$0254  #$035D  #$0030  #$00A0  #$0060  #$0003  #$1100
   ; 17 Neil's Cottage
-  #$0274  #$0264  #$0049  #$0050  #$00D0  #$0000  #$1100
+  #$0276  #$0266  #$0049  #$0050  #$00D0  #$0000  #$1100
   ; 18 Nazca Plain
-  #$02A4  #$0294  #$004B  #$0120  #$0080  #$0000  #$4400
+  #$0306  #$0294  #$004B  #$0120  #$0080  #$0000  #$4400
+  ; 19 Over Babel
+  #$0205  #$0204  #$00DC  #$0120  #$0000  #$0000  #$1100
 ]
 
 ; =============================================================================
@@ -250,7 +252,7 @@ WalkableMapInit {
 WalkableNameActor {
     LDA #$2000
     TRB $10
-    COP [SetMetasprite] ( @spriteset_enemies )
+    COP [SetMetasprite] ( @spriteset_pickups_effects )
 
 +NameFrame:
     COP [SetEntryHere]
@@ -1011,6 +1013,8 @@ wmcEntryTable [
   &wmcEnter_DiamondCoast
   &wmcEnter_NeilsCottage
   &wmcEnter_NazcaPlain
+  &wmcEnter_OverBabel
+  &wmcEnter_BabelTower
 ]
 
 wmcEnter_SouthCape {
@@ -1094,7 +1098,7 @@ wmcEnter_MoonTribeCamp {
 }
 
 wmcEnter_DiamondCoast {
-    COP [QueueMapChange] ( #31, #$00A0, #$0060, #03, #$1100 )
+    COP [QueueMapChange] ( #30, #$0148, #$0040, #03, #$2300 )
     COP [Die]
 }
 
@@ -1105,5 +1109,15 @@ wmcEnter_NeilsCottage {
 
 wmcEnter_NazcaPlain {
     COP [QueueMapChange] ( #4B, #$0120, #$0080, #00, #$4400 )
+    COP [Die]
+}
+
+wmcEnter_OverBabel {
+    COP [QueueMapChange] ( #DC, #$0000, #$0000, #00, #$1100 )
+    COP [Die]
+}
+
+wmcEnter_BabelTower {
+    COP [QueueMapChange] ( #DE, #$0078, #$00C0, #00, #$1100 )
     COP [Die]
 }

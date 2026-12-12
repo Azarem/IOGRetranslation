@@ -4,28 +4,28 @@
 ---------------------------------------------
 
 dialog_template_table [
-  &dialogstring_01CAC1    ;00
-  &dialogstring_01CACE    ;01
-  &dialogstring_01CADB    ;02
-  &dialogstring_01CAE8    ;03
-  &dialogstring_01CAF5    ;04
-  &dialogstring_01CB02    ;05
-  &dialogstring_01CB0F    ;06
-  &dialogstring_01CB1C    ;07
-  &dialogstring_01CB27    ;08
-  &dialogstring_01CB2E    ;09
-  &dialogstring_01CB35    ;0A
-  &dialogstring_01CB3C    ;0B
-  &dialogstring_01CB43    ;0C
-  &dialogstring_01CB4A    ;0D
-  &dialogstring_01CB51    ;0E
-  &dialogstring_01CB58    ;0F
-  &dialogstring_01CB5F    ;10
-  &dialogstring_01CB66    ;11
-  &dialogstring_01CB7A    ;12
-  &dialogstring_01CB85    ;13
-  &dialogstring_01CB90    ;14
-  &dialogstring_01CB9B    ;15
+  &dialog_template_00_will    ;00
+  &dialog_template_01_kara    ;01
+  &dialog_template_02_lilly    ;02
+  &dialog_template_03_erik    ;03
+  &dialog_template_04_lance    ;04
+  &dialog_template_05_seth    ;05
+  &dialog_template_06_neil    ;06
+  &dialog_template_07_pink    ;07
+  &dialog_template_08_box_top_1    ;08
+  &dialog_template_09_box_top_2    ;09
+  &dialog_template_0A_box_top_3    ;0A
+  &dialog_template_0B_box_top_4    ;0B
+  &dialog_template_0C_box_low_1    ;0C
+  &dialog_template_0D_box_low_2    ;0D
+  &dialog_template_0E_box_low_3    ;0E
+  &dialog_template_0F_box_low_4    ;0F
+  &dialog_template_10_box_low_4_dup    ;10
+  &dialog_template_11_where_do_you_go    ;11
+  &dialog_template_12_will_silent    ;12
+  &dialog_template_13_kara_silent    ;13
+  &dialog_template_14_lilly_silent    ;14
+  &dialog_template_15_lance_silent    ;15
   &default_theme        ;16
   &spirit_theme         ;17
   &flower_theme         ;18
@@ -43,49 +43,49 @@ dialog_template_table [
   &glass_player_theme   ;24
 ]
 
-dialogstring_01CAC1 `[BOR:3][SEP:1,7FDE][SEP:2,3A94][SEP:3,0C03][SEP:13,0C03][SEP:11,6FDF][SEP:12,B1E][SFX:10][PAL:4]`
+dialog_template_00_will `[BOR:3][SEP:1,7FDE][SEP:2,3A94][SEP:3,0C03][SEP:13,0C03][SEP:11,6FDF][SEP:12,B1E][SFX:10][PAL:4]`
 
-dialogstring_01CACE `[BOR:7][SEP:1,7FFF][SEP:2,5D92][SEP:3,1004][SEP:13,1004][SEP:11,777F][SEP:12,561E][SFX:1B][PAL:4]`
+dialog_template_01_kara `[BOR:7][SEP:1,7FFF][SEP:2,5D92][SEP:3,1004][SEP:13,1004][SEP:11,777F][SEP:12,561E][SFX:1B][PAL:4]`
 
-dialogstring_01CADB `[BOR:6][SEP:1,7BF9][SEP:2,599F][SEP:3,0000][SEP:13,0000][SEP:11,7FDE][SEP:12,7E86][SFX:19][PAL:4]`
+dialog_template_02_lilly `[BOR:6][SEP:1,7BF9][SEP:2,599F][SEP:3,0000][SEP:13,0000][SEP:11,7FDE][SEP:12,7E86][SFX:19][PAL:4]`
 
-dialogstring_01CAE8 `[BOR:3][SEP:1,6FBF][SEP:2,4234][SEP:3,1880][SEP:13,1880][SEP:11,5F7F][SEP:12,9FF][SFX:19][PAL:4]`
+dialog_template_03_erik `[BOR:3][SEP:1,6FBF][SEP:2,4234][SEP:3,1880][SEP:13,1880][SEP:11,5F7F][SEP:12,9FF][SFX:19][PAL:4]`
 
-dialogstring_01CAF5 `[BOR:3][SEP:1,7FDE][SEP:2,46D3][SEP:3,1000][SEP:13,1000][SEP:11,73F7][SEP:12,2322][SFX:1C][PAL:4]`
+dialog_template_04_lance `[BOR:3][SEP:1,7FDE][SEP:2,46D3][SEP:3,1000][SEP:13,1000][SEP:11,73F7][SEP:12,2322][SFX:1C][PAL:4]`
 
-dialogstring_01CB02 `[BOR:3][SEP:1,7BBF][SEP:2,726D][SEP:3,0864][SEP:13,0864][SEP:11,7F3D][SEP:12,7137][SFX:1A][PAL:4]`
+dialog_template_05_seth `[BOR:3][SEP:1,7BBF][SEP:2,726D][SEP:3,0864][SEP:13,0864][SEP:11,7F3D][SEP:12,7137][SFX:1A][PAL:4]`
 
-dialogstring_01CB0F `[BOR:D][SEP:1,739C][SEP:2,3967][SEP:3,1080][SEP:13,1080][SEP:11,739C][SEP:12,4631][SFX:1A][PAL:4]`
+dialog_template_06_neil `[BOR:D][SEP:1,739C][SEP:2,3967][SEP:3,1080][SEP:13,1080][SEP:11,739C][SEP:12,4631][SFX:1A][PAL:4]`
 
-dialogstring_01CB1C `[BOR:2][SEP:11,673F][SEP:12,24FF][PAL:4]`
+dialog_template_07_pink `[BOR:2][SEP:11,673F][SEP:12,24FF][PAL:4]`
 
-dialogstring_01CB27 `[DLG:3,4][SIZ:D,1]`
+dialog_template_08_box_top_1 `[DLG:3,4][SIZ:D,1]`
 
-dialogstring_01CB2E `[DLG:3,4][SIZ:D,2]`
+dialog_template_09_box_top_2 `[DLG:3,4][SIZ:D,2]`
 
-dialogstring_01CB35 `[DLG:3,4][SIZ:D,3]`
+dialog_template_0A_box_top_3 `[DLG:3,4][SIZ:D,3]`
 
-dialogstring_01CB3C `[DLG:3,4][SIZ:D,4]`
+dialog_template_0B_box_top_4 `[DLG:3,4][SIZ:D,4]`
 
-dialogstring_01CB43 `[DLG:3,17][SIZ:D,1]`
+dialog_template_0C_box_low_1 `[DLG:3,17][SIZ:D,1]`
 
-dialogstring_01CB4A `[DLG:3,15][SIZ:D,2]`
+dialog_template_0D_box_low_2 `[DLG:3,15][SIZ:D,2]`
 
-dialogstring_01CB51 `[DLG:3,13][SIZ:D,3]`
+dialog_template_0E_box_low_3 `[DLG:3,13][SIZ:D,3]`
 
-dialogstring_01CB58 `[DLG:3,11][SIZ:D,4]`
+dialog_template_0F_box_low_4 `[DLG:3,11][SIZ:D,4]`
 
-dialogstring_01CB5F `[DLG:3,F][SIZ:D,5]`
+dialog_template_10_box_low_4_dup `[DLG:3,F][SIZ:D,5]`
 
-dialogstring_01CB66 `[DLG:2,14][SIZ:E,3]Where do you go?[N]`
+dialog_template_11_where_do_you_go `[DLG:2,14][SIZ:E,3]Where do you go?[N]`
 
-dialogstring_01CB7A `[DLG:3,4][SIZ:D,5]`
+dialog_template_12_will_silent `[DLG:3,4][SIZ:D,5]`
 
-dialogstring_01CB85 `[SEP:11,777F][SEP:12,561E][PAL:4]`
+dialog_template_13_kara_silent `[SEP:11,777F][SEP:12,561E][PAL:4]`
 
-dialogstring_01CB90 `[SEP:11,7FB7][SEP:12,79C2][PAL:4]`
+dialog_template_14_lilly_silent `[SEP:11,7FB7][SEP:12,79C2][PAL:4]`
 
-dialogstring_01CB9B `[SEP:11,73F7][SEP:12,2322][PAL:4]`
+dialog_template_15_lance_silent `[SEP:11,73F7][SEP:12,2322][PAL:4]`
 
 default_theme `[BOR:3][SEP:1,7FFF][SEP:2,7A94][SEP:3,0000][SEP:13,0000][SEP:11,7FFB][SEP:12,762F][SFX:10][PAL:4]`
 

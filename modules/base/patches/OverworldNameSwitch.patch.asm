@@ -1,10 +1,10 @@
 ?BANK 03
 
 ------------------------------------------------
-?INCLUDE 'world_map_names'
+?INCLUDE 'world_map_scene_names'
 ------------------------------------------------
 
-world_map_names! [
+world_map_scene_names! [
   map-label < #01, &spritestring_03B244, &spritestring_03B244 >   ;00
   map-label < #06, &spritestring_03B24F, &spritestring_03B24F >   ;01
   map-label < #0A, &spritestring_03B25A, &spritestring_03B25A >   ;02
@@ -127,31 +127,31 @@ LookupMapName! {
     LDX #$0000
     SEP #$20
     PHB 
-    LDA #$^world_map_names
+    LDA #$^world_map_scene_names
     PHA 
     PLB 
 
-  loc_03A69E!:
-    LDA $&world_map_names, X
-    BEQ loc_03A6B6
+  LookupMapNameLoop!:
+    LDA $&world_map_scene_names, X
+    BEQ LookupMapNameMiss
     CMP $0000
-    BEQ loc_03A6AD
+    BEQ LookupMapNameFound
     INX 
     INX 
     INX 
     INX 
     INX 
-    BRA loc_03A69E
+    BRA LookupMapNameLoop
 
-  loc_03A6AD!:
+  LookupMapNameFound!:
     REP #$20
     LDA $0B24
     BEQ do_name_en
-    LDY $&world_map_names+3, X
+    LDY $&world_map_scene_names+3, X
     BRA do_name_next
 
   do_name_en:
-    LDY $&world_map_names+1, X
+    LDY $&world_map_scene_names+1, X
     
   do_name_next:
     PLB 

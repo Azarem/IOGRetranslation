@@ -35,11 +35,11 @@ scene_meta_00FC! [
 ?INCLUDE 'scene_thinkers'
 ------------------------------------------------
 
-thinker_spawn_0CEB2F+ [
+thinker_spawn_0CEB2F+= [
   thinker-spawn < #74, @ambient_palette_cycler >
   thinker-spawn < #00, @ending_comet_dma_setup >
   thinker-spawn < #00, @ending_comet_sine_hdma >
-  thinker-spawn < #24, @parallax_thinker >
+  thinker-spawn < #24, @scanline_band_hdma_thinker >
 ]
 
 ------------------------------------------------
@@ -56,7 +56,7 @@ TitleIntroInit! {
     COP [A0] ( @code_0BC933, #$0060, #$00B6, #$1800 )
     COP [A0] ( @code_0BC945, #$0080, #$00B6, #$1800 )
     COP [A0] ( @code_0BC957, #$00A0, #$00B6, #$1800 )
-    COP [A0] ( @TitleCometSpriteActor, #$0080, #$0048, #$1800 )
+    COP [A0] ( @TitleEarthSpriteActor, #$0080, #$0048, #$1800 )
     COP [A0] ( @title_sprite, #$0080, #$0048, #$2000 )
     SEP #$20
     LDA #$17
@@ -117,7 +117,7 @@ code_0BC969 {
     RTL 
 }
 
-TitleCometSpriteActor! {
+TitleEarthSpriteActor! {
     COP [B6] ( #20 )
     COP [84] ( #04, #F0 )
     COP [8A]
@@ -183,7 +183,7 @@ TitleStartDelayedInit! {
 ?INCLUDE 'palette_bundles'
 ------------------------------------------------
 
-palette_bundles+ [
+palette_bundles+= [
   &panim01062747
 ]
 

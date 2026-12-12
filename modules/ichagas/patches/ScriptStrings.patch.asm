@@ -62,19 +62,19 @@ dialogstring_0BF4EA! `[DLG:2,10][::][SKP:2]PV[SKP:1][BCD:2,D9A][SKP:2]ATQ[SKP:1]
 dialogstring_0BF511! `[DLG:2,14][::][SKP:2]PV[SKP:1][BCD:2,D9A][SKP:2]ATQ[SKP:1][BCD:2,D9C][SKP:2]DEF[SKP:1][BCD:2,D9E]`
 dialogstring_0BF538! `[DLG:6,8][SIZ:A,8]Opções[N]Salvar Mudanças[N]Nomes[N]Esquema de Botões[N][SKP:5]   :Atacar/Falar[N][SKP:5]   :Item/Cancelar[N][SKP:5]   :Inventário[N][SKP:5]   :Correr`
 dialogstring_0BF5AD! `[DLG:6,8][SIZ:A,8]Configuração OK?[N]Iniciar Jornada[N]Nomes[N]Esquema de Botões[N][SKP:5]   :Atacar/Falar[N][SKP:5]   :Item/Cancelar[N][SKP:5]   :Inventário[N][SKP:5]   :Correr`
-dialogstring_0BF625! `[DLG:D,C][SFX:0][ADR:&table_0BF667,D90]`
-dialogstring_0BF630! `[DLG:11,E][SFX:0][ADR:&table_0BF63B,D8E]`
+dialogstring_0BF625! `[DLG:D,C][SFX:0][ADR:&diary_sound_value_table,D90]`
+dialogstring_0BF630! `[DLG:11,E][SFX:0][ADR:&diary_button_legend_table,D8E]`
 dialogstring_0BF63F! `1[DLG:8,10]A[DLG:8,12]B[DLG:8,14]SEL[DLG:8,16]Y`
 dialogstring_0BF653! `2[DLG:8,10]B[DLG:8,12]Y[DLG:8,14]SEL[DLG:8,16]A`
 dialogstring_0BF66B! `Japoneses`
 dialogstring_0BF672! `Americanos`
 dialogstring_0BF679! `[DLG:4,15][SIZ:C,2][DLY:FF]O Diário não está vazio[N]Apagar e Selecionar[FIN][CLD]`
-dialogstring_0BF6A4! `[DLG:4,A][ADR:&table_0BF6AD,D94]`
-dialogstring_0BF6B3! `[DLG:4,8][SIZ:D,5][ADR:&table_0BF6D9,D94][N][N]Apagar Diário? [N] Não [N] Sim `
+dialogstring_0BF6A4! `[DLG:4,A][ADR:&diary_erase_stat_line_table,D94]`
+dialogstring_0BF6B3! `[DLG:4,8][SIZ:D,5][ADR:&diary_erase_slot_name_table,D94][N][N]Apagar Diário? [N] Não [N] Sim `
 dialogstring_0BF6DF! `Diário 1: [ADR:&diary_entry_table,D74]`
 dialogstring_0BF6EC! `Diário 2: [ADR:&diary_entry_table,D76]`
 dialogstring_0BF6F9! `Diário 3: [ADR:&diary_entry_table,D78]`
-dialogstring_0BF630! `[DLG:18,E][SFX:0][ADR:&table_0BF63B,D8E]`
+dialogstring_0BF630! `[DLG:18,E][SFX:0][ADR:&diary_button_legend_table,D8E]`
 
 ?IF 'AngkorShortcut'
 

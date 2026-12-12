@@ -197,7 +197,7 @@ increment_map {
 ?INCLUDE 'sFE_actor_03A2F1'
 --------------------------------------
 
-  loc_03A3A4!:
+  TiltPhaseStart!:
     LDA $0D6F
     AND #$00FF
     STA $0000
@@ -219,7 +219,7 @@ increment_map {
     TRB $10
     LDY #$0000
     
-  loc_03A60B!:
+  RouteTrulyEnded!:
     STZ $0D5A
     STZ $0D58
     LDA $0D6E
@@ -233,7 +233,7 @@ increment_map {
     LDA $00B6
     SEC 
     SBC #$0010
-    BMI loc_03A644
+    BMI RouteEndLanding
     STA $00B6
     LDA $0660
     BIT #$1000
@@ -244,7 +244,7 @@ increment_map {
 code_03A246 {
     LDA #$2000
     TRB $10
-    COP [88] ( @spriteset_enemies )
+    COP [88] ( @spriteset_pickups_effects )
     LDA #$0020
     SEC 
     SBC $0D70
@@ -263,7 +263,7 @@ code_03A246 {
 }
 
 
-  loc_03A450!:
+  FormationDone!:
     LDA $24
     STA $7F0012, X
     COP [CA] ( #02 )
@@ -272,9 +272,9 @@ code_03A246 {
     COP [CB]
     COP [A8]
     COP [99] ( @RouteAnimationEngine )
-    BRA loc_03A497
+    BRA DotAnimationLoop
     
-  loc_03A644!:
+  RouteEndLanding!:
     LDA #$0000
     STA $00B6
     COP [C2]
@@ -298,9 +298,9 @@ code_03A246 {
     STA $00B8
     RTL 
 
-  loc_03A6AD!:
+  LookupMapNameFound!:
     REP #$20
-    LDY $&world_map_names+1, X
+    LDY $&world_map_scene_names+1, X
     JSL $@overworld_stamp_main
     PLB 
     PLX 

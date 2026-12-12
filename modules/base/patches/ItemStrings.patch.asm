@@ -234,46 +234,46 @@ consolestring_01E7DD! | [TBL:@item_name_table_freedan,B24]|
 ?INCLUDE 'itemget_table_01FD24'
 -----------------------------------------
 
-dialogstring_01FDA4! ``
-dialogstring_01FDA7! `You found a Red Jewel!`
-dialogstring_01FDBB! `Prison Key`
-dialogstring_01FDC2! `Incan Statue A`
-dialogstring_01FDCD! `Incan Statue B`
-dialogstring_01FDD8! `Incan Melody`
-dialogstring_01FDE1! `You found an herb!`
-dialogstring_01FDF1! `[TPL:D][DLY:4]You found the[N]diamond-shaped block!`
-dialogstring_01FE12! `Wind Melody`
-dialogstring_01FE17! `Lola's Melody`
-dialogstring_01FE1C! `Large Roast`
-dialogstring_01FE29! ` `
-dialogstring_01FE2B! ` `
-dialogstring_01FE2D! ` `
-dialogstring_01FE2F! `[TPL:D]You found[N]the Crystal Ball!`
-dialogstring_01FE45! ` `
-dialogstring_01FE47! `Palace Key`
-dialogstring_01FE52! ` `
-dialogstring_01FE54! ` `
-dialogstring_01FE56! `You found [NAM:14]'s Statue!`
-dialogstring_01FE6B! `You found Magic Dust!`
-dialogstring_01FE7D! `You found the Tearpot!`
-dialogstring_01FE90! `It's the Mushroom Drops!`
-dialogstring_01FEA6! ` `
-dialogstring_01FEA8! `Found a [NAM:D] [NAM:E]!`
-dialogstring_01FEBC! `Mystic Statue`
-dialogstring_01FEC6! `Mystic Statue`
-dialogstring_01FED0! `Mystic Statue`
-dialogstring_01FEDA! `Mystic Statue`
-dialogstring_01FEE4! `Mystic Statue`
-dialogstring_01FEEE! `Mystic Statue`
-dialogstring_01FEF8! `Mystic Statue`
+item_pickup_text_00! ``
+item_pickup_text_01! `You found a Red Jewel!`
+item_pickup_text_02! `Prison Key`
+item_pickup_text_03! `Incan Statue A`
+item_pickup_text_04! `Incan Statue B`
+item_pickup_text_05! `Incan Melody`
+item_pickup_text_06! `You found an herb!`
+item_pickup_text_07! `[TPL:D][DLY:4]You found the[N]diamond-shaped block!`
+item_pickup_text_08! `Wind Melody`
+item_pickup_text_09! `Lola's Melody`
+item_pickup_text_0A! `Large Roast`
+item_pickup_text_0B! ` `
+item_pickup_text_0C! ` `
+item_pickup_text_0D! ` `
+item_pickup_text_0E! `[TPL:D]You found[N]the Crystal Ball!`
+item_pickup_text_0F! ` `
+item_pickup_text_10! `Palace Key`
+item_pickup_text_11! ` `
+item_pickup_text_12! ` `
+item_pickup_text_13! `You found [NAM:14]'s Statue!`
+item_pickup_text_14! `You found Magic Dust!`
+item_pickup_text_15! `You found the Tearpot!`
+item_pickup_text_1A! `It's the Mushroom Drops!`
+item_pickup_text_1B! ` `
+item_pickup_text_38! `Found a [NAM:D] [NAM:E]!`
+item_pickup_text_39! `Mystic Statue`
+item_pickup_text_3A! `Mystic Statue`
+item_pickup_text_3B! `Mystic Statue`
+item_pickup_text_3C! `Mystic Statue`
+item_pickup_text_3D! `Mystic Statue`
+item_pickup_text_3E! `Mystic Statue`
+item_pickup_text_3F! `Mystic Statue`
 
 ---------------------------------------
 
-dialogstring_01FF02! `[TPL:E][DLY:1][ADR:&item_get_dialog_table,DB8][N]Your inventory's full![END]`
-dialogstring_01FF1F! `[TPL:C][DLY:5][SFX:0][ADR:&item_get_dialog_table,DB8][PAU:E0][CLD]`
-dialogstring_01FF2D! `[TPL:C][DLY:1][ADR:&item_get_dialog_table,DB8][END]`
-dialogstring_01FF36! `[TPL:C][DLY:1][SFX:0]It is empty![END]`
-dialogstring_01FF48! `[TPL:D][DLY:0]The jewel box is[N]tightly closed.[END]`
+dialog_item_full! `[TPL:E][DLY:1][ADR:&item_pickup_text_table,DB8][N]Your inventory's full![END]`
+dialog_item_found! `[TPL:C][DLY:5][SFX:0][ADR:&item_pickup_text_table,DB8][PAU:E0][CLD]`
+dialog_item_chest! `[TPL:C][DLY:1][ADR:&item_pickup_text_table,DB8][END]`
+dialog_chest_empty! `[TPL:C][DLY:1][SFX:0]It is empty![END]`
+dialog_chest_locked! `[TPL:D][DLY:0]The jewel box is[N]tightly closed.[END]`
 
 ---------------------------------------
 ?INCLUDE 'f_inventory_full'

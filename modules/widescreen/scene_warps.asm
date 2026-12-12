@@ -8,270 +8,270 @@
 ; Master warp definition table — one of the largest structures in bank 1 (10 KB). Indexed by scene ID, each entry points to a variable-length list of warp-def entries containing two sub-structures: scene-warp (door/entrance warps with trigger rectangle, destination scene, destination coords, facing) and stair-warp (staircase warps with climb-animation offsets). Both sub-types use $FF as list terminator. The warps_interaction system checks player position against these rectangles each frame to trigger scene transitions.
 
 scene_warps [
-  &warp_def_018432   ;00
-  &warp_def_018434   ;01
-  &warp_def_0184BA   ;02
-  &warp_def_0184BC   ;03
-  &warp_def_0184E4   ;04
-  &warp_def_018518   ;05
-  &warp_def_018526   ;06
-  &warp_def_01854E   ;07
-  &warp_def_01855C   ;08
-  &warp_def_018576   ;09
-  &warp_def_018578   ;0A
-  &warp_def_018608   ;0B
-  &warp_def_018622   ;0C
-  &warp_def_01863C   ;0D
-  &warp_def_018656   ;0E
-  &warp_def_018670   ;0F
-  &warp_def_018696   ;10
-  &warp_def_0186A4   ;11
-  &warp_def_0186BE   ;12
-  &warp_def_0186E4   ;13
-  &warp_def_0186FE   ;14
-  &warp_def_018700   ;15
-  &warp_def_01874A   ;16
-  &warp_def_018758   ;17
-  &warp_def_018772   ;18
-  &warp_def_018780   ;19
-  &warp_def_0187A6   ;1A
-  &warp_def_0187C0   ;1B
-  &warp_def_0187CE   ;1C
-  &warp_def_0187DC   ;1D
-  &warp_def_018862   ;1E
-  &warp_def_018888   ;1F
-  &warp_def_0188BA   ;20
-  &warp_def_0188D4   ;21
-  &warp_def_0188EE   ;22
-  &warp_def_018914   ;23
-  &warp_def_01893A   ;24
-  &warp_def_018954   ;25
-  &warp_def_01897A   ;26
-  &warp_def_0189A0   ;27
-  &warp_def_0189BA   ;28
-  &warp_def_0189E0   ;29
-  &warp_def_018A12   ;2A
-  &warp_def_018A2E   ;2B
-  &warp_def_018A3C   ;2C
-  &warp_def_018A4A   ;2D
-  &warp_def_018A72   ;2E
-  &warp_def_018A9A   ;2F
-  &warp_def_018A9C   ;30
-  &warp_def_018AAA   ;31
-  &warp_def_018AB8   ;32
-  &warp_def_018B56   ;33
-  &warp_def_018B64   ;34
-  &warp_def_018B7E   ;35
-  &warp_def_018B98   ;36
-  &warp_def_018BC0   ;37
-  &warp_def_018BF4   ;38
-  &warp_def_018C1C   ;39
-  &warp_def_018C74   ;3A
-  &warp_def_018C8E   ;3B
-  &warp_def_018C9C   ;3C
-  &warp_def_018CAA   ;3D
-  &warp_def_018CD0   ;3E
-  &warp_def_018CDE   ;3F
-  &warp_def_018D04   ;40
-  &warp_def_018D2A   ;41
-  &warp_def_018D50   ;42
-  &warp_def_018DA6   ;43
-  &warp_def_018DC0   ;44
-  &warp_def_018DF2   ;45
-  &warp_def_018E00   ;46
-  &warp_def_018E0E   ;47
-  &warp_def_018432   ;48
-  &warp_def_018432   ;49
-  &warp_def_018432   ;4A
-  &warp_def_018432   ;4B
-  &warp_def_018E1C   ;4C
-  &warp_def_018E66   ;4D
-  &warp_def_018E98   ;4E
-  &warp_def_018EBE   ;4F
-  &warp_def_018EFC   ;50
-  &warp_def_018F22   ;51
-  &warp_def_018F60   ;52
-  &warp_def_018F86   ;53
-  &warp_def_018FC4   ;54
-  &warp_def_019002   ;55
-  &warp_def_019010   ;56
-  &warp_def_018432   ;57
-  &warp_def_018432   ;58
-  &warp_def_018432   ;59
-  &warp_def_01902A   ;5A
-  &warp_def_019110   ;5B
-  &warp_def_019142   ;5C
-  &warp_def_0191D0   ;5D
-  &warp_def_0191DE   ;5E
-  &warp_def_0191F8   ;5F
-  &warp_def_019236   ;60
-  &warp_def_019274   ;61
-  &warp_def_0192CA   ;62
-  &warp_def_019338   ;63
-  &warp_def_019352   ;64
-  &warp_def_01939C   ;65
-  &warp_def_0193CE   ;66
-  &warp_def_0193F4   ;67
-  &warp_def_018432   ;68
-  &warp_def_01941A   ;69
-  &warp_def_019434   ;6A
-  &warp_def_019442   ;6B
-  &warp_def_0194DA   ;6C
-  &warp_def_019524   ;6D
-  &warp_def_019572   ;6E
-  &warp_def_01960E   ;6F
-  &warp_def_019628   ;70
-  &warp_def_019672   ;71
-  &warp_def_01968C   ;72
-  &warp_def_0196A6   ;73
-  &warp_def_0196F0   ;74
-  &warp_def_019722   ;75
-  &warp_def_018432   ;76
-  &warp_def_018432   ;77
-  &warp_def_0197F0   ;78
-  &warp_def_01983A   ;79
-  &warp_def_019848   ;7A
-  &warp_def_019856   ;7B
-  &warp_def_019864   ;7C
-  &warp_def_01987E   ;7D
-  &warp_def_01988C   ;7E
-  &warp_def_018432   ;7F
-  &warp_def_018432   ;80
-  &warp_def_018432   ;81
-  &warp_def_01989A   ;82
-  &warp_def_0198F6   ;83
-  &warp_def_018432   ;84
-  &warp_def_019A62   ;85
-  &warp_def_019B0A   ;86
-  &warp_def_019B98   ;87
-  &warp_def_019C1A   ;88
-  &warp_def_018432   ;89
-  &warp_def_019C74   ;8A
-  &warp_def_019C8E   ;8B
-  &warp_def_018432   ;8C
-  &warp_def_018432   ;8D
-  &warp_def_018432   ;8E
-  &warp_def_018432   ;8F
-  &warp_def_018432   ;90
-  &warp_def_019CB6   ;91
-  &warp_def_019D54   ;92
-  &warp_def_019D62   ;93
-  &warp_def_019D70   ;94
-  &warp_def_019D98   ;95
-  &warp_def_019DF2   ;96
-  &warp_def_019E00   ;97
-  &warp_def_019E0E   ;98
-  &warp_def_019E1C   ;99
-  &warp_def_019E50   ;9A
-  &warp_def_019E5E   ;9B
-  &warp_def_019E6C   ;9C
-  &warp_def_019E7A   ;9D
-  &warp_def_018432   ;9E
-  &warp_def_018432   ;9F
-  &warp_def_019EA2   ;A0
-  &warp_def_019EB0   ;A1
-  &warp_def_019EE2   ;A2
-  &warp_def_019F2C   ;A3
-  &warp_def_019F52   ;A4
-  &warp_def_019F60   ;A5
-  &warp_def_019F92   ;A6
-  &warp_def_019FA0   ;A7
-  &warp_def_019FBA   ;A8
-  &warp_def_019FD4   ;A9
-  &warp_def_018432   ;AA
-  &warp_def_018432   ;AB
-  &warp_def_019FE2   ;AC
-  &warp_def_01A008   ;AD
-  &warp_def_01A016   ;AE
-  &warp_def_018432   ;AF
-  &warp_def_01A024   ;B0
-  &warp_def_01A032   ;B1
-  &warp_def_01A064   ;B2
-  &warp_def_01A07E   ;B3
-  &warp_def_01A0B0   ;B4
-  &warp_def_01A0BE   ;B5
-  &warp_def_01A0D8   ;B6
-  &warp_def_01A0FE   ;B7
-  &warp_def_01A13C   ;B8
-  &warp_def_01A156   ;B9
-  &warp_def_01A170   ;BA
-  &warp_def_01A196   ;BB
-  &warp_def_01A1C8   ;BC
-  &warp_def_01A212   ;BD
-  &warp_def_01A238   ;BE
-  &warp_def_01A26A   ;BF
-  &warp_def_018432   ;C0
-  &warp_def_018432   ;C1
-  &warp_def_018432   ;C2
-  &warp_def_01A278   ;C3
-  &warp_def_01A2CE   ;C4
-  &warp_def_01A2DC   ;C5
-  &warp_def_01A2EA   ;C6
-  &warp_def_01A2F8   ;C7
-  &warp_def_01A306   ;C8
-  &warp_def_01A314   ;C9
-  &warp_def_018432   ;CA
-  &warp_def_018432   ;CB
-  &warp_def_01A322   ;CC
-  &warp_def_01A390   ;CD
-  &warp_def_01A39E   ;CE
-  &warp_def_01A406   ;CF
-  &warp_def_01A43A   ;D0
-  &warp_def_01A488   ;D1
-  &warp_def_01A4A2   ;D2
-  &warp_def_01A50A   ;D3
-  &warp_def_01A53E   ;D4
-  &warp_def_01A558   ;D5
-  &warp_def_01A58C   ;D6
-  &warp_def_01A5DA   ;D7
-  &warp_def_01A60E   ;D8
-  &warp_def_01A6F8   ;D9
-  &warp_def_01A72C   ;DA
-  &warp_def_01A776   ;DB
-  &warp_def_018432   ;DC
-  &warp_def_018432   ;DD
-  &warp_def_01A790   ;DE
-  &warp_def_01A7AA   ;DF
-  &warp_def_01A7DE   ;E0
-  &warp_def_01A880   ;E1
-  &warp_def_01A8B2   ;E2
-  &warp_def_01A8CC   ;E3
-  &warp_def_018432   ;E4
-  &warp_def_018432   ;E5
-  &warp_def_01A94A   ;E6
-  &warp_def_01A94A   ;E7
-  &warp_def_01A94A   ;E8
-  &warp_def_01A94A   ;E9
-  &warp_def_01A958   ;EA
-  &warp_def_01A95A   ;EB
-  &warp_def_01A95A   ;EC
-  &warp_def_01A95A   ;ED
-  &warp_def_018432   ;EE
-  &warp_def_018432   ;EF
-  &warp_def_018432   ;F0
-  &warp_def_018432   ;F1
-  &warp_def_018432   ;F2
-  &warp_def_018432   ;F3
-  &warp_def_018432   ;F4
-  &warp_def_018432   ;F5
-  &warp_def_018432   ;F6
-  &warp_def_018432   ;F7
-  &warp_def_018432   ;F8
-  &warp_def_018432   ;F9
-  &warp_def_018432   ;FA
-  &warp_def_018432   ;FB
-  &warp_def_018432   ;FC
-  &warp_def_018432   ;FD
-  &warp_def_01A95C   ;FE
+  &warp_def_empty   ;00
+  &warp_def_01   ;01
+  &warp_def_02   ;02
+  &warp_def_03   ;03
+  &warp_def_04   ;04
+  &warp_def_05   ;05
+  &warp_def_06   ;06
+  &warp_def_07   ;07
+  &warp_def_08   ;08
+  &warp_def_09   ;09
+  &warp_def_0A   ;0A
+  &warp_def_0B   ;0B
+  &warp_def_0C   ;0C
+  &warp_def_0D   ;0D
+  &warp_def_0E   ;0E
+  &warp_def_0F   ;0F
+  &warp_def_10   ;10
+  &warp_def_11   ;11
+  &warp_def_12   ;12
+  &warp_def_13   ;13
+  &warp_def_14   ;14
+  &warp_def_15   ;15
+  &warp_def_16   ;16
+  &warp_def_17   ;17
+  &warp_def_18   ;18
+  &warp_def_19   ;19
+  &warp_def_1A   ;1A
+  &warp_def_1B   ;1B
+  &warp_def_1C   ;1C
+  &warp_def_1D   ;1D
+  &warp_def_1E   ;1E
+  &warp_def_1F   ;1F
+  &warp_def_20   ;20
+  &warp_def_21   ;21
+  &warp_def_22   ;22
+  &warp_def_23   ;23
+  &warp_def_24   ;24
+  &warp_def_25   ;25
+  &warp_def_26   ;26
+  &warp_def_27   ;27
+  &warp_def_28   ;28
+  &warp_def_29   ;29
+  &warp_def_2A   ;2A
+  &warp_def_2B   ;2B
+  &warp_def_2C   ;2C
+  &warp_def_2D   ;2D
+  &warp_def_2E   ;2E
+  &warp_def_2F   ;2F
+  &warp_def_30   ;30
+  &warp_def_31   ;31
+  &warp_def_32   ;32
+  &warp_def_33   ;33
+  &warp_def_34   ;34
+  &warp_def_35   ;35
+  &warp_def_36   ;36
+  &warp_def_37   ;37
+  &warp_def_38   ;38
+  &warp_def_39   ;39
+  &warp_def_3A   ;3A
+  &warp_def_3B   ;3B
+  &warp_def_3C   ;3C
+  &warp_def_3D   ;3D
+  &warp_def_3E   ;3E
+  &warp_def_3F   ;3F
+  &warp_def_40   ;40
+  &warp_def_41   ;41
+  &warp_def_42   ;42
+  &warp_def_43   ;43
+  &warp_def_44   ;44
+  &warp_def_45   ;45
+  &warp_def_46   ;46
+  &warp_def_47   ;47
+  &warp_def_empty   ;48
+  &warp_def_empty   ;49
+  &warp_def_empty   ;4A
+  &warp_def_empty   ;4B
+  &warp_def_4C   ;4C
+  &warp_def_4D   ;4D
+  &warp_def_4E   ;4E
+  &warp_def_4F   ;4F
+  &warp_def_50   ;50
+  &warp_def_51   ;51
+  &warp_def_52   ;52
+  &warp_def_53   ;53
+  &warp_def_54   ;54
+  &warp_def_55   ;55
+  &warp_def_56   ;56
+  &warp_def_empty   ;57
+  &warp_def_empty   ;58
+  &warp_def_empty   ;59
+  &warp_def_5A   ;5A
+  &warp_def_5B   ;5B
+  &warp_def_5C   ;5C
+  &warp_def_5D   ;5D
+  &warp_def_5E   ;5E
+  &warp_def_5F   ;5F
+  &warp_def_60   ;60
+  &warp_def_61   ;61
+  &warp_def_62   ;62
+  &warp_def_63   ;63
+  &warp_def_64   ;64
+  &warp_def_65   ;65
+  &warp_def_66   ;66
+  &warp_def_67   ;67
+  &warp_def_empty   ;68
+  &warp_def_69   ;69
+  &warp_def_6A   ;6A
+  &warp_def_6B   ;6B
+  &warp_def_6C   ;6C
+  &warp_def_6D   ;6D
+  &warp_def_6E   ;6E
+  &warp_def_6F   ;6F
+  &warp_def_70   ;70
+  &warp_def_71   ;71
+  &warp_def_72   ;72
+  &warp_def_73   ;73
+  &warp_def_74   ;74
+  &warp_def_75   ;75
+  &warp_def_empty   ;76
+  &warp_def_empty   ;77
+  &warp_def_78   ;78
+  &warp_def_79   ;79
+  &warp_def_7A   ;7A
+  &warp_def_7B   ;7B
+  &warp_def_7C   ;7C
+  &warp_def_7D   ;7D
+  &warp_def_7E   ;7E
+  &warp_def_empty   ;7F
+  &warp_def_empty   ;80
+  &warp_def_empty   ;81
+  &warp_def_82   ;82
+  &warp_def_83   ;83
+  &warp_def_empty   ;84
+  &warp_def_85   ;85
+  &warp_def_86   ;86
+  &warp_def_87   ;87
+  &warp_def_88   ;88
+  &warp_def_empty   ;89
+  &warp_def_8A   ;8A
+  &warp_def_8B   ;8B
+  &warp_def_empty   ;8C
+  &warp_def_empty   ;8D
+  &warp_def_empty   ;8E
+  &warp_def_empty   ;8F
+  &warp_def_empty   ;90
+  &warp_def_91   ;91
+  &warp_def_92   ;92
+  &warp_def_93   ;93
+  &warp_def_94   ;94
+  &warp_def_95   ;95
+  &warp_def_96   ;96
+  &warp_def_97   ;97
+  &warp_def_98   ;98
+  &warp_def_99   ;99
+  &warp_def_9A   ;9A
+  &warp_def_9B   ;9B
+  &warp_def_9C   ;9C
+  &warp_def_9D   ;9D
+  &warp_def_empty   ;9E
+  &warp_def_empty   ;9F
+  &warp_def_A0   ;A0
+  &warp_def_A1   ;A1
+  &warp_def_A2   ;A2
+  &warp_def_A3   ;A3
+  &warp_def_A4   ;A4
+  &warp_def_A5   ;A5
+  &warp_def_A6   ;A6
+  &warp_def_A7   ;A7
+  &warp_def_A8   ;A8
+  &warp_def_A9   ;A9
+  &warp_def_empty   ;AA
+  &warp_def_empty   ;AB
+  &warp_def_AC   ;AC
+  &warp_def_AD   ;AD
+  &warp_def_AE   ;AE
+  &warp_def_empty   ;AF
+  &warp_def_B0   ;B0
+  &warp_def_B1   ;B1
+  &warp_def_B2   ;B2
+  &warp_def_B3   ;B3
+  &warp_def_B4   ;B4
+  &warp_def_B5   ;B5
+  &warp_def_B6   ;B6
+  &warp_def_B7   ;B7
+  &warp_def_B8   ;B8
+  &warp_def_B9   ;B9
+  &warp_def_BA   ;BA
+  &warp_def_BB   ;BB
+  &warp_def_BC   ;BC
+  &warp_def_BD   ;BD
+  &warp_def_BE   ;BE
+  &warp_def_BF   ;BF
+  &warp_def_empty   ;C0
+  &warp_def_empty   ;C1
+  &warp_def_empty   ;C2
+  &warp_def_C3   ;C3
+  &warp_def_C4   ;C4
+  &warp_def_C5   ;C5
+  &warp_def_C6   ;C6
+  &warp_def_C7   ;C7
+  &warp_def_C8   ;C8
+  &warp_def_C9   ;C9
+  &warp_def_empty   ;CA
+  &warp_def_empty   ;CB
+  &warp_def_CC   ;CC
+  &warp_def_CD   ;CD
+  &warp_def_CE   ;CE
+  &warp_def_CF   ;CF
+  &warp_def_D0   ;D0
+  &warp_def_D1   ;D1
+  &warp_def_D2   ;D2
+  &warp_def_D3   ;D3
+  &warp_def_D4   ;D4
+  &warp_def_D5   ;D5
+  &warp_def_D6   ;D6
+  &warp_def_D7   ;D7
+  &warp_def_D8   ;D8
+  &warp_def_D9   ;D9
+  &warp_def_DA   ;DA
+  &warp_def_DB   ;DB
+  &warp_def_empty   ;DC
+  &warp_def_empty   ;DD
+  &warp_def_DE   ;DE
+  &warp_def_DF   ;DF
+  &warp_def_E0   ;E0
+  &warp_def_E1   ;E1
+  &warp_def_E2   ;E2
+  &warp_def_E3   ;E3
+  &warp_def_empty   ;E4
+  &warp_def_empty   ;E5
+  &warp_def_E6   ;E6
+  &warp_def_E6   ;E7
+  &warp_def_E6   ;E8
+  &warp_def_E6   ;E9
+  &warp_def_EA   ;EA
+  &warp_def_EB   ;EB
+  &warp_def_EB   ;EC
+  &warp_def_EB   ;ED
+  &warp_def_empty   ;EE
+  &warp_def_empty   ;EF
+  &warp_def_empty   ;F0
+  &warp_def_empty   ;F1
+  &warp_def_empty   ;F2
+  &warp_def_empty   ;F3
+  &warp_def_empty   ;F4
+  &warp_def_empty   ;F5
+  &warp_def_empty   ;F6
+  &warp_def_empty   ;F7
+  &warp_def_empty   ;F8
+  &warp_def_empty   ;F9
+  &warp_def_empty   ;FA
+  &warp_def_empty   ;FB
+  &warp_def_empty   ;FC
+  &warp_def_empty   ;FD
+  &warp_def_FE   ;FE
 ]
 
-warp_def_018432 [
+warp_def_empty [
   warp-def < [
   ], [
   ] >
 ]
 
-warp_def_018434 [
+warp_def_01 [
   warp-def < [
     scene-warp < #21, #0D, #02, #02, #08, #$0238, #$0080, #00, #$1300 >   ;00
     scene-warp < #23, #0D, #02, #01, #08, #$0238, #$0080, #00, #$1300 >   ;01
@@ -288,13 +288,13 @@ warp_def_018434 [
   ] >
 ]
 
-warp_def_0184BA [
+warp_def_02 [
   warp-def < [
   ], [
   ] >
 ]
 
-warp_def_0184BC [
+warp_def_03 [
   warp-def < [
     scene-warp < #05, #0D, #02, #02, #01, #$0120, #$0250, #03, #$4300 >
   ], [
@@ -303,7 +303,7 @@ warp_def_0184BC [
   ] >
 ]
 
-warp_def_0184E4 [
+warp_def_04 [
   warp-def < [
     scene-warp < #0C, #1D, #02, #02, #01, #$0220, #$0210, #03, #$4300 >   ;00
     scene-warp < #03, #06, #01, #02, #01, #$0210, #$0150, #00, #$4300 >   ;01
@@ -313,14 +313,14 @@ warp_def_0184E4 [
   ] >
 ]
 
-warp_def_018518 [
+warp_def_05 [
   warp-def < [
     scene-warp < #09, #0D, #02, #02, #01, #$0070, #$0250, #03, #$4300 >
   ], [
   ] >
 ]
 
-warp_def_018526 [
+warp_def_06 [
   warp-def < [
     scene-warp < #05, #1D, #02, #02, #01, #$0200, #$00E0, #03, #$4300 >
   ], [
@@ -329,14 +329,14 @@ warp_def_018526 [
   ] >
 ]
 
-warp_def_01854E [
+warp_def_07 [
   warp-def < [
     scene-warp < #07, #0D, #02, #02, #01, #$0290, #$00E0, #03, #$4300 >
   ], [
   ] >
 ]
 
-warp_def_01855C [
+warp_def_08 [
   warp-def < [
     scene-warp < #0C, #04, #01, #02, #01, #$01C0, #$00B0, #07, #$4500 >   ;00
     scene-warp < #23, #09, #02, #01, #01, #$0238, #$00E0, #03, #$4500 >   ;01
@@ -344,13 +344,13 @@ warp_def_01855C [
   ] >
 ]
 
-warp_def_018576 [
+warp_def_09 [
   warp-def < [
   ], [
   ] >
 ]
 
-warp_def_018578 [
+warp_def_0A [
   warp-def < [
     scene-warp < #06, #35, #01, #02, #13, #$0078, #$0050, #03, #$2100 >
   ], [
@@ -367,7 +367,7 @@ warp_def_018578 [
   ] >
 ]
 
-warp_def_018608 [
+warp_def_0B [
   warp-def < [
     scene-warp < #0D, #2E, #04, #02, #0C, #$0058, #$0050, #03, #$1200 >   ;00
     scene-warp < #1A, #14, #01, #01, #E6, #$0078, #$00C0, #00, #$1100 >   ;01
@@ -375,7 +375,7 @@ warp_def_018608 [
   ] >
 ]
 
-warp_def_018622 [
+warp_def_0C [
   warp-def < [
     scene-warp < #05, #02, #02, #02, #0B, #$00F8, #$02D0, #00, #$3200 >   ;00
     scene-warp < #1A, #0C, #02, #02, #0D, #$0098, #$0050, #03, #$4300 >   ;01
@@ -383,7 +383,7 @@ warp_def_018622 [
   ] >
 ]
 
-warp_def_01863C [
+warp_def_0D [
   warp-def < [
     scene-warp < #05, #02, #02, #02, #0C, #$01A8, #$00B0, #00, #$1200 >   ;00
     scene-warp < #00, #3E, #20, #02, #0E, #$0308, #$0060, #03, #$2400 >   ;01
@@ -391,7 +391,7 @@ warp_def_01863C [
   ] >
 ]
 
-warp_def_018656 [
+warp_def_0E [
   warp-def < [
     scene-warp < #30, #03, #02, #02, #0D, #$0058, #$03D0, #00, #$4200 >   ;00
     scene-warp < #05, #01, #02, #02, #0F, #$00F8, #$05D0, #00, #$6200 >   ;01
@@ -399,7 +399,7 @@ warp_def_018656 [
   ] >
 ]
 
-warp_def_018670 [
+warp_def_0F [
   warp-def < [
     scene-warp < #07, #03, #02, #02, #11, #$00F8, #$00C0, #00, #$1200 >   ;00
     scene-warp < #07, #5F, #02, #02, #0E, #$0058, #$0040, #03, #$2400 >   ;01
@@ -408,14 +408,14 @@ warp_def_018670 [
   ] >
 ]
 
-warp_def_018696 [
+warp_def_10 [
   warp-def < [
     scene-warp < #07, #0D, #02, #02, #0F, #$00B8, #$02A0, #03, #$6100 >
   ], [
   ] >
 ]
 
-warp_def_0186A4 [
+warp_def_11 [
   warp-def < [
     scene-warp < #0F, #0D, #02, #02, #0F, #$0078, #$0050, #03, #$6100 >   ;00
     scene-warp < #0F, #08, #02, #02, #12, #$0278, #$05D0, #00, #$6300 >   ;01
@@ -423,7 +423,7 @@ warp_def_0186A4 [
   ] >
 ]
 
-warp_def_0186BE [
+warp_def_12 [
   warp-def < [
     scene-warp < #27, #5E, #02, #01, #11, #$00F8, #$00A0, #03, #$1200 >   ;00
     scene-warp < #18, #03, #02, #02, #13, #$0078, #$01E0, #00, #$2100 >   ;01
@@ -432,7 +432,7 @@ warp_def_0186BE [
   ] >
 ]
 
-warp_def_0186E4 [
+warp_def_13 [
   warp-def < [
     scene-warp < #07, #1F, #02, #01, #12, #$0188, #$0050, #03, #$6300 >   ;00
     scene-warp < #07, #03, #02, #02, #0A, #$0060, #$0370, #03, #$4430 >   ;01
@@ -440,13 +440,13 @@ warp_def_0186E4 [
   ] >
 ]
 
-warp_def_0186FE [
+warp_def_14 [
   warp-def < [
   ], [
   ] >
 ]
 
-warp_def_018700 [
+warp_def_15 [
   warp-def < [
     scene-warp < #29, #21, #01, #02, #16, #$0088, #$00C0, #00, #$1100 >   ;00
     scene-warp < #44, #1D, #02, #02, #17, #$0010, #$00A8, #07, #$1100 >   ;01
@@ -458,14 +458,14 @@ warp_def_018700 [
   ] >
 ]
 
-warp_def_01874A [
+warp_def_16 [
   warp-def < [
     scene-warp < #08, #0D, #02, #02, #15, #$0290, #$0240, #03, #$3500 >
   ], [
   ] >
 ]
 
-warp_def_018758 [
+warp_def_17 [
   warp-def < [
     scene-warp < #00, #0A, #01, #02, #15, #$0410, #$01E0, #06, #$3500 >   ;00
     scene-warp < #09, #0D, #02, #02, #15, #$04D0, #$0270, #03, #$3500 >   ;01
@@ -473,14 +473,14 @@ warp_def_018758 [
   ] >
 ]
 
-warp_def_018772 [
+warp_def_18 [
   warp-def < [
     scene-warp < #05, #0D, #02, #02, #15, #$0320, #$0170, #03, #$3500 >
   ], [
   ] >
 ]
 
-warp_def_018780 [
+warp_def_19 [
   warp-def < [
     scene-warp < #07, #1D, #02, #02, #15, #$00A0, #$02C0, #03, #$3500 >   ;00
     scene-warp < #09, #05, #01, #02, #19, #$0078, #$02C0, #00, #$3120 >   ;01
@@ -489,7 +489,7 @@ warp_def_018780 [
   ] >
 ]
 
-warp_def_0187A6 [
+warp_def_1A [
   warp-def < [
     scene-warp < #15, #1D, #02, #02, #15, #$02D8, #$02B0, #00, #$3500 >   ;00
     scene-warp < #0C, #17, #01, #02, #1B, #$00F8, #$01C0, #80, #$2200 >   ;01
@@ -497,21 +497,21 @@ warp_def_0187A6 [
   ] >
 ]
 
-warp_def_0187C0 [
+warp_def_1B [
   warp-def < [
     scene-warp < #0F, #1D, #02, #02, #1A, #$00C0, #$0190, #03, #$2200 >
   ], [
   ] >
 ]
 
-warp_def_0187CE [
+warp_def_1C [
   warp-def < [
     scene-warp < #1A, #0B, #01, #02, #1D, #$02A8, #$0060, #83, #$6300 >
   ], [
   ] >
 ]
 
-warp_def_0187DC [
+warp_def_1D [
   warp-def < [
     scene-warp < #2A, #04, #02, #02, #1C, #$01A0, #$00D0, #03, #$2200 >   ;00
     scene-warp < #04, #25, #02, #03, #1F, #$0038, #$01D0, #00, #$2200 >   ;01
@@ -528,7 +528,7 @@ warp_def_0187DC [
   ] >
 ]
 
-warp_def_018862 [
+warp_def_1E [
   warp-def < [
     scene-warp < #3A, #01, #02, #03, #24, #$00F8, #$01D0, #00, #$2200 >   ;00
     scene-warp < #06, #0D, #02, #03, #29, #$0078, #$00C0, #00, #$1100 >   ;01
@@ -537,7 +537,7 @@ warp_def_018862 [
   ] >
 ]
 
-warp_def_018888 [
+warp_def_1F [
   warp-def < [
     scene-warp < #12, #2A, #02, #02, #28, #$0198, #$0040, #03, #$3200 >   ;00
     scene-warp < #0F, #04, #02, #02, #1F, #$01B8, #$02B0, #00, #$3221 >   ;01
@@ -547,7 +547,7 @@ warp_def_018888 [
   ] >
 ]
 
-warp_def_0188BA [
+warp_def_20 [
   warp-def < [
     scene-warp < #0B, #1D, #02, #03, #1D, #$0198, #$0240, #03, #$5300 >   ;00
     scene-warp < #03, #06, #02, #03, #23, #$02D8, #$0040, #03, #$3400 >   ;01
@@ -555,7 +555,7 @@ warp_def_0188BA [
   ] >
 ]
 
-warp_def_0188D4 [
+warp_def_21 [
   warp-def < [
     scene-warp < #13, #3E, #02, #03, #1D, #$0048, #$0480, #03, #$5300 >   ;00
     scene-warp < #07, #01, #02, #03, #23, #$0108, #$02B0, #00, #$3400 >   ;01
@@ -563,7 +563,7 @@ warp_def_0188D4 [
   ] >
 ]
 
-warp_def_0188EE [
+warp_def_22 [
   warp-def < [
     scene-warp < #05, #3E, #02, #03, #1D, #$0248, #$0400, #03, #$5300 >   ;00
     scene-warp < #1E, #3C, #02, #02, #24, #$00F8, #$0040, #03, #$2200 >   ;01
@@ -572,7 +572,7 @@ warp_def_0188EE [
   ] >
 ]
 
-warp_def_018914 [
+warp_def_23 [
   warp-def < [
     scene-warp < #2D, #01, #02, #03, #20, #$0038, #$0090, #03, #$2200 >   ;00
     scene-warp < #10, #2C, #02, #02, #21, #$0078, #$0040, #03, #$4400 >   ;01
@@ -581,7 +581,7 @@ warp_def_018914 [
   ] >
 ]
 
-warp_def_01893A [
+warp_def_24 [
   warp-def < [
     scene-warp < #0F, #01, #02, #03, #22, #$01E8, #$03B0, #00, #$4400 >   ;00
     scene-warp < #0F, #1E, #02, #03, #1E, #$03A8, #$0040, #83, #$2400 >   ;01
@@ -589,7 +589,7 @@ warp_def_01893A [
   ] >
 ]
 
-warp_def_018954 [
+warp_def_25 [
   warp-def < [
     scene-warp < #19, #1D, #02, #03, #1D, #$01E8, #$0060, #03, #$5300 >   ;00
     scene-warp < #09, #1E, #02, #03, #1D, #$00E8, #$00A0, #03, #$5300 >   ;01
@@ -598,7 +598,7 @@ warp_def_018954 [
   ] >
 ]
 
-warp_def_01897A [
+warp_def_26 [
   warp-def < [
     scene-warp < #1B, #01, #02, #03, #22, #$0378, #$0040, #03, #$4400 >   ;00
     scene-warp < #09, #2D, #02, #03, #1D, #$0288, #$02E0, #03, #$5300 >   ;01
@@ -607,7 +607,7 @@ warp_def_01897A [
   ] >
 ]
 
-warp_def_0189A0 [
+warp_def_27 [
   warp-def < [
     scene-warp < #3E, #17, #02, #04, #25, #$0020, #$0190, #07, #$2300 >   ;00
     scene-warp < #17, #1D, #02, #03, #1D, #$0048, #$0040, #03, #$5300 >   ;01
@@ -615,7 +615,7 @@ warp_def_0189A0 [
   ] >
 ]
 
-warp_def_0189BA [
+warp_def_28 [
   warp-def < [
     scene-warp < #19, #01, #02, #03, #1F, #$0128, #$0290, #00, #$3221 >   ;00
     scene-warp < #17, #2D, #02, #03, #1D, #$0048, #$0160, #03, #$6300 >   ;01
@@ -624,7 +624,7 @@ warp_def_0189BA [
   ] >
 ]
 
-warp_def_0189E0 [
+warp_def_29 [
   warp-def < [
     scene-warp < #07, #0D, #02, #02, #1E, #$0068, #$0100, #03, #$2400 >   ;00
     scene-warp < #07, #00, #02, #02, #29, #$0078, #$02C0, #00, #$3110 >   ;01
@@ -634,7 +634,7 @@ warp_def_0189E0 [
   ] >
 ]
 
-warp_def_018A12 [
+warp_def_2A [
   warp-def < [
   ], [
     stair-warp < #03, #17, #01, #02, #$1100, #$0080, #$0000, #10, #$01FF >   ;00
@@ -642,21 +642,21 @@ warp_def_018A12 [
   ] >
 ]
 
-warp_def_018A2E [
+warp_def_2B [
   warp-def < [
     scene-warp < #20, #26, #01, #01, #2D, #$0020, #$00A0, #07, #$1300 >
   ], [
   ] >
 ]
 
-warp_def_018A3C [
+warp_def_2C [
   warp-def < [
     scene-warp < #20, #26, #01, #01, #2E, #$0020, #$00A0, #07, #$1300 >
   ], [
   ] >
 ]
 
-warp_def_018A4A [
+warp_def_2D [
   warp-def < [
     scene-warp < #00, #0A, #01, #02, #2B, #$01E0, #$0250, #06, #$3300 >
   ], [
@@ -665,7 +665,7 @@ warp_def_018A4A [
   ] >
 ]
 
-warp_def_018A72 [
+warp_def_2E [
   warp-def < [
     scene-warp < #00, #0A, #01, #02, #2C, #$01E0, #$0250, #06, #$3300 >
   ], [
@@ -674,27 +674,27 @@ warp_def_018A72 [
   ] >
 ]
 
-warp_def_018A9A [
+warp_def_2F [
   warp-def < [
   ], [
   ] >
 ]
 
-warp_def_018A9C [
+warp_def_30 [
   warp-def < [
     scene-warp < #0C, #07, #01, #02, #31, #$0028, #$00C0, #00, #$1100 >
   ], [
   ] >
 ]
 
-warp_def_018AAA [
+warp_def_31 [
   warp-def < [
     scene-warp < #02, #0D, #02, #01, #30, #$00C0, #$0090, #03, #$2100 >
   ], [
   ] >
 ]
 
-warp_def_018AB8 [
+warp_def_32 [
   warp-def < [
     scene-warp < #04, #0C, #01, #02, #33, #$0028, #$00C0, #00, #$1100 >   ;00
     scene-warp < #19, #0C, #01, #02, #34, #$0078, #$00C0, #00, #$1100 >   ;01
@@ -713,14 +713,14 @@ warp_def_018AB8 [
   ] >
 ]
 
-warp_def_018B56 [
+warp_def_33 [
   warp-def < [
     scene-warp < #02, #0D, #02, #02, #32, #$0040, #$00E0, #03, #$4500 >
   ], [
   ] >
 ]
 
-warp_def_018B64 [
+warp_def_34 [
   warp-def < [
     scene-warp < #07, #0D, #02, #02, #32, #$0190, #$00E0, #03, #$4500 >   ;00
     scene-warp < #04, #08, #01, #01, #E6, #$0078, #$00C0, #00, #$1100 >   ;01
@@ -728,7 +728,7 @@ warp_def_018B64 [
   ] >
 ]
 
-warp_def_018B7E [
+warp_def_35 [
   warp-def < [
     scene-warp < #11, #0D, #02, #02, #32, #$02F0, #$00F0, #03, #$4500 >   ;00
     scene-warp < #0E, #07, #01, #02, #32, #$02D0, #$0050, #00, #$4500 >   ;01
@@ -736,7 +736,7 @@ warp_def_018B7E [
   ] >
 ]
 
-warp_def_018B98 [
+warp_def_36 [
   warp-def < [
     scene-warp < #0A, #1D, #02, #01, #32, #$0070, #$02B0, #03, #$4500 >
   ], [
@@ -745,7 +745,7 @@ warp_def_018B98 [
   ] >
 ]
 
-warp_def_018BC0 [
+warp_def_37 [
   warp-def < [
     scene-warp < #07, #1D, #02, #02, #32, #$0160, #$02D0, #03, #$4500 >   ;00
     scene-warp < #03, #07, #01, #02, #32, #$0140, #$0200, #00, #$4500 >   ;01
@@ -755,7 +755,7 @@ warp_def_018BC0 [
   ] >
 ]
 
-warp_def_018BF4 [
+warp_def_38 [
   warp-def < [
     scene-warp < #0B, #1D, #02, #02, #32, #$0210, #$02B0, #03, #$4500 >
   ], [
@@ -764,7 +764,7 @@ warp_def_018BF4 [
   ] >
 ]
 
-warp_def_018C1C [
+warp_def_39 [
   warp-def < [
     scene-warp < #04, #1D, #02, #02, #32, #$0270, #$0230, #03, #$4500 >   ;00
     scene-warp < #0E, #09, #01, #02, #39, #$0228, #$01C0, #00, #$2312 >   ;01
@@ -777,7 +777,7 @@ warp_def_018C1C [
   ] >
 ]
 
-warp_def_018C74 [
+warp_def_3A [
   warp-def < [
     scene-warp < #03, #07, #01, #02, #32, #$02C0, #$0220, #00, #$4500 >   ;00
     scene-warp < #03, #0D, #02, #02, #32, #$02F0, #$02B0, #03, #$4500 >   ;01
@@ -785,21 +785,21 @@ warp_def_018C74 [
   ] >
 ]
 
-warp_def_018C8E [
+warp_def_3B [
   warp-def < [
     scene-warp < #09, #0D, #02, #02, #32, #$0410, #$02C0, #03, #$4500 >
   ], [
   ] >
 ]
 
-warp_def_018C9C [
+warp_def_3C [
   warp-def < [
     scene-warp < #07, #0D, #02, #02, #32, #$0480, #$0080, #03, #$4500 >
   ], [
   ] >
 ]
 
-warp_def_018CAA [
+warp_def_3D [
   warp-def < [
     scene-warp < #07, #5E, #02, #02, #41, #$03A0, #$00E0, #03, #$3400 >   ;00
     scene-warp < #05, #01, #02, #02, #42, #$0278, #$00C0, #00, #$1302 >   ;01
@@ -808,14 +808,14 @@ warp_def_018CAA [
   ] >
 ]
 
-warp_def_018CD0 [
+warp_def_3E [
   warp-def < [
     scene-warp < #05, #01, #01, #03, #3F, #$00A8, #$03B0, #00, #$4400 >
   ], [
   ] >
 ]
 
-warp_def_018CDE [
+warp_def_3F [
   warp-def < [
     scene-warp < #0A, #3C, #02, #02, #3E, #$0050, #$0040, #03, #$4200 >   ;00
     scene-warp < #20, #1E, #02, #01, #40, #$0070, #$0040, #03, #$3200 >   ;01
@@ -824,7 +824,7 @@ warp_def_018CDE [
   ] >
 ]
 
-warp_def_018D04 [
+warp_def_40 [
   warp-def < [
     scene-warp < #07, #01, #01, #03, #3F, #$0208, #$01C0, #00, #$4400 >   ;00
     scene-warp < #16, #29, #02, #01, #41, #$02A0, #$0250, #03, #$3400 >   ;01
@@ -833,7 +833,7 @@ warp_def_018D04 [
   ] >
 ]
 
-warp_def_018D2A [
+warp_def_41 [
   warp-def < [
     scene-warp < #2A, #22, #01, #03, #40, #$0168, #$0270, #00, #$3200 >   ;00
     scene-warp < #3A, #01, #01, #03, #42, #$0288, #$01C0, #00, #$2312 >   ;01
@@ -842,7 +842,7 @@ warp_def_018D2A [
   ] >
 ]
 
-warp_def_018D50 [
+warp_def_42 [
   warp-def < [
     scene-warp < #04, #00, #02, #02, #3F, #$0188, #$0340, #00, #$4400 >   ;00
     scene-warp < #00, #1A, #01, #02, #43, #$05E0, #$0340, #06, #$4600 >   ;01
@@ -855,7 +855,7 @@ warp_def_018D50 [
   ] >
 ]
 
-warp_def_018DA6 [
+warp_def_43 [
   warp-def < [
     scene-warp < #5F, #34, #01, #02, #42, #$0010, #$01A0, #07, #$2100 >   ;00
     scene-warp < #00, #08, #01, #02, #42, #$01E0, #$0060, #06, #$2201 >   ;01
@@ -863,7 +863,7 @@ warp_def_018DA6 [
   ] >
 ]
 
-warp_def_018DC0 [
+warp_def_44 [
   warp-def < [
     scene-warp < #0F, #03, #01, #03, #42, #$0168, #$01C0, #00, #$2201 >   ;00
     scene-warp < #05, #15, #02, #01, #45, #$0150, #$0060, #03, #$2200 >   ;01
@@ -873,28 +873,28 @@ warp_def_018DC0 [
   ] >
 ]
 
-warp_def_018DF2 [
+warp_def_45 [
   warp-def < [
     scene-warp < #15, #03, #01, #03, #44, #$0058, #$0130, #00, #$2200 >
   ], [
   ] >
 ]
 
-warp_def_018E00 [
+warp_def_46 [
   warp-def < [
     scene-warp < #09, #03, #01, #03, #44, #$0198, #$0130, #00, #$2200 >
   ], [
   ] >
 ]
 
-warp_def_018E0E [
+warp_def_47 [
   warp-def < [
     scene-warp < #07, #01, #01, #03, #44, #$00F8, #$0160, #00, #$2200 >
   ], [
   ] >
 ]
 
-warp_def_018E1C [
+warp_def_4C [
   warp-def < [
     scene-warp < #0F, #00, #02, #02, #55, #$0070, #$01E0, #00, #$2200 >   ;00
     scene-warp < #1F, #0D, #01, #02, #4D, #$0010, #$00E8, #87, #$4400 >   ;01
@@ -906,7 +906,7 @@ warp_def_018E1C [
   ] >
 ]
 
-warp_def_018E66 [
+warp_def_4D [
   warp-def < [
     scene-warp < #00, #0E, #01, #02, #4C, #$01E0, #$00D8, #06, #$2200 >   ;00
     scene-warp < #30, #2A, #02, #01, #4E, #$00E8, #$0280, #00, #$4400 >   ;01
@@ -916,7 +916,7 @@ warp_def_018E66 [
   ] >
 ]
 
-warp_def_018E98 [
+warp_def_4E [
   warp-def < [
     scene-warp < #0E, #2A, #02, #01, #4D, #$0308, #$0290, #00, #$4400 >   ;00
     scene-warp < #19, #3E, #02, #01, #4D, #$0258, #$03D0, #00, #$4400 >   ;01
@@ -925,7 +925,7 @@ warp_def_018E98 [
   ] >
 ]
 
-warp_def_018EBE [
+warp_def_4F [
   warp-def < [
     scene-warp < #07, #00, #02, #02, #4C, #$0168, #$01D0, #00, #$2200 >   ;00
     scene-warp < #33, #12, #02, #01, #50, #$00B8, #$0100, #00, #$4400 >   ;01
@@ -936,7 +936,7 @@ warp_def_018EBE [
   ] >
 ]
 
-warp_def_018EFC [
+warp_def_50 [
   warp-def < [
     scene-warp < #0B, #12, #02, #01, #4F, #$0338, #$0110, #00, #$4400 >   ;00
     scene-warp < #29, #10, #02, #01, #4F, #$0158, #$00F0, #00, #$4400 >   ;01
@@ -945,7 +945,7 @@ warp_def_018EFC [
   ] >
 ]
 
-warp_def_018F22 [
+warp_def_51 [
   warp-def < [
     scene-warp < #37, #00, #02, #02, #4C, #$0088, #$01D0, #00, #$2200 >   ;00
     scene-warp < #2A, #15, #02, #01, #52, #$0148, #$0130, #03, #$4400 >   ;01
@@ -956,7 +956,7 @@ warp_def_018F22 [
   ] >
 ]
 
-warp_def_018F60 [
+warp_def_52 [
   warp-def < [
     scene-warp < #14, #15, #02, #01, #51, #$02A8, #$0140, #03, #$4400 >   ;00
     scene-warp < #30, #11, #02, #01, #51, #$00E8, #$0100, #03, #$4400 >   ;01
@@ -965,7 +965,7 @@ warp_def_018F60 [
   ] >
 ]
 
-warp_def_018F86 [
+warp_def_53 [
   warp-def < [
     scene-warp < #3F, #06, #01, #02, #4C, #$0010, #$00D8, #07, #$2200 >   ;00
     scene-warp < #20, #2A, #02, #01, #54, #$01E8, #$0270, #03, #$4400 >   ;01
@@ -976,7 +976,7 @@ warp_def_018F86 [
   ] >
 ]
 
-warp_def_018FC4 [
+warp_def_54 [
   warp-def < [
     scene-warp < #1E, #29, #02, #01, #53, #$0208, #$0290, #03, #$4400 >   ;00
     scene-warp < #38, #3F, #02, #01, #53, #$0068, #$03E0, #03, #$4400 >   ;01
@@ -987,14 +987,14 @@ warp_def_018FC4 [
   ] >
 ]
 
-warp_def_019002 [
+warp_def_55 [
   warp-def < [
     scene-warp < #07, #1F, #02, #01, #4C, #$00F8, #$0030, #03, #$2200 >
   ], [
   ] >
 ]
 
-warp_def_019010 [
+warp_def_56 [
   warp-def < [
     scene-warp < #0A, #0C, #01, #01, #4F, #$02E0, #$01F0, #03, #$4400 >   ;00
     scene-warp < #07, #08, #01, #01, #E6, #$0078, #$00C0, #00, #$1100 >   ;01
@@ -1002,7 +1002,7 @@ warp_def_019010 [
   ] >
 ]
 
-warp_def_01902A [
+warp_def_5A [
   warp-def < [
     scene-warp < #2F, #07, #01, #01, #E6, #$0078, #$00C0, #00, #$1100 >   ;00
     scene-warp < #08, #57, #01, #02, #5C, #$0080, #$0070, #03, #$2400 >   ;01
@@ -1026,7 +1026,7 @@ warp_def_01902A [
   ] >
 ]
 
-warp_def_019110 [
+warp_def_5B [
   warp-def < [
     scene-warp < #00, #09, #02, #02, #5A, #$03C0, #$0090, #06, #$1400 >   ;00
     scene-warp < #0E, #19, #02, #02, #5A, #$0040, #$01A0, #07, #$2410 >   ;01
@@ -1036,7 +1036,7 @@ warp_def_019110 [
   ] >
 ]
 
-warp_def_019142 [
+warp_def_5C [
   warp-def < [
     scene-warp < #08, #05, #01, #02, #5A, #$0080, #$0590, #03, #$6450 >   ;00
     scene-warp < #35, #36, #01, #02, #5D, #$00D0, #$0100, #03, #$2300 >   ;01
@@ -1053,14 +1053,14 @@ warp_def_019142 [
   ] >
 ]
 
-warp_def_0191D0 [
+warp_def_5D [
   warp-def < [
     scene-warp < #0D, #0E, #01, #02, #5C, #$0350, #$0380, #03, #$4430 >
   ], [
   ] >
 ]
 
-warp_def_0191DE [
+warp_def_5E [
   warp-def < [
     scene-warp < #38, #0C, #01, #01, #5A, #$0090, #$0070, #03, #$1400 >   ;00
     scene-warp < #06, #0C, #01, #01, #5F, #$0080, #$0040, #83, #$4400 >   ;01
@@ -1068,7 +1068,7 @@ warp_def_0191DE [
   ] >
 ]
 
-warp_def_0191F8 [
+warp_def_5F [
   warp-def < [
     scene-warp < #08, #02, #01, #02, #5E, #$0060, #$00B0, #00, #$1400 >   ;00
     scene-warp < #3F, #08, #01, #04, #60, #$0010, #$0090, #07, #$4400 >   ;01
@@ -1079,7 +1079,7 @@ warp_def_0191F8 [
   ] >
 ]
 
-warp_def_019236 [
+warp_def_60 [
   warp-def < [
     scene-warp < #00, #08, #01, #04, #5F, #$03E0, #$0090, #06, #$4400 >   ;00
     scene-warp < #13, #3F, #03, #01, #61, #$0140, #$0030, #03, #$4400 >   ;01
@@ -1090,7 +1090,7 @@ warp_def_019236 [
   ] >
 ]
 
-warp_def_019274 [
+warp_def_61 [
   warp-def < [
     scene-warp < #13, #00, #03, #02, #60, #$0140, #$03E0, #00, #$4400 >   ;00
     scene-warp < #0C, #00, #03, #02, #60, #$00D0, #$03E0, #00, #$4400 >   ;01
@@ -1103,7 +1103,7 @@ warp_def_019274 [
   ] >
 ]
 
-warp_def_0192CA [
+warp_def_62 [
   warp-def < [
     scene-warp < #14, #00, #03, #02, #5F, #$0150, #$03E0, #00, #$4400 >   ;00
     scene-warp < #3F, #39, #01, #04, #61, #$0010, #$03A0, #07, #$4400 >   ;01
@@ -1118,7 +1118,7 @@ warp_def_0192CA [
   ] >
 ]
 
-warp_def_019338 [
+warp_def_63 [
   warp-def < [
     scene-warp < #08, #0C, #01, #01, #61, #$0280, #$0040, #03, #$4400 >   ;00
     scene-warp < #18, #0C, #01, #01, #5F, #$0310, #$0040, #03, #$4400 >   ;01
@@ -1126,7 +1126,7 @@ warp_def_019338 [
   ] >
 ]
 
-warp_def_019352 [
+warp_def_64 [
   warp-def < [
     scene-warp < #18, #00, #03, #02, #62, #$0190, #$03E0, #00, #$4400 >   ;00
     scene-warp < #0D, #00, #07, #02, #62, #$0100, #$03E0, #00, #$4400 >   ;01
@@ -1138,7 +1138,7 @@ warp_def_019352 [
   ] >
 ]
 
-warp_def_01939C [
+warp_def_65 [
   warp-def < [
     scene-warp < #00, #29, #01, #04, #64, #$01E0, #$02A0, #06, #$4200 >   ;00
     scene-warp < #00, #33, #01, #04, #64, #$01E0, #$0340, #06, #$4200 >   ;01
@@ -1148,7 +1148,7 @@ warp_def_01939C [
   ] >
 ]
 
-warp_def_0193CE [
+warp_def_66 [
   warp-def < [
     scene-warp < #0F, #1F, #02, #01, #65, #$00B8, #$0280, #03, #$4400 >   ;00
     scene-warp < #27, #0D, #02, #03, #65, #$00B8, #$0280, #03, #$4400 >   ;01
@@ -1157,7 +1157,7 @@ warp_def_0193CE [
   ] >
 ]
 
-warp_def_0193F4 [
+warp_def_67 [
   warp-def < [
     scene-warp < #17, #1E, #02, #01, #66, #$00F8, #$0020, #03, #$2200 >   ;00
     scene-warp < #17, #03, #02, #02, #67, #$0078, #$01D0, #00, #$2100 >   ;01
@@ -1166,7 +1166,7 @@ warp_def_0193F4 [
   ] >
 ]
 
-warp_def_01941A [
+warp_def_69 [
   warp-def < [
     scene-warp < #2A, #05, #01, #01, #6A, #$01A0, #$0030, #00, #$1200 >   ;00
     scene-warp < #07, #09, #01, #01, #6B, #$0050, #$0030, #00, #$1300 >   ;01
@@ -1174,14 +1174,14 @@ warp_def_01941A [
   ] >
 ]
 
-warp_def_019434 [
+warp_def_6A [
   warp-def < [
     scene-warp < #1A, #01, #01, #01, #69, #$02A0, #$0038, #00, #$1300 >
   ], [
   ] >
 ]
 
-warp_def_019442 [
+warp_def_6B [
   warp-def < [
     scene-warp < #05, #01, #01, #01, #69, #$0070, #$0078, #00, #$1300 >   ;00
     scene-warp < #11, #07, #01, #02, #6C, #$00A8, #$00B0, #00, #$1100 >   ;01
@@ -1199,7 +1199,7 @@ warp_def_019442 [
   ] >
 ]
 
-warp_def_0194DA [
+warp_def_6C [
   warp-def < [
     scene-warp < #0A, #0C, #02, #01, #6B, #$0110, #$0090, #03, #$1300 >   ;00
     scene-warp < #0A, #1C, #02, #01, #6B, #$0190, #$0170, #03, #$2410 >   ;01
@@ -1211,7 +1211,7 @@ warp_def_0194DA [
   ] >
 ]
 
-warp_def_019524 [
+warp_def_6D [
   warp-def < [
     scene-warp < #39, #25, #01, #02, #6E, #$0060, #$0070, #03, #$1400 >   ;00
     scene-warp < #07, #05, #02, #02, #6B, #$03A8, #$0270, #03, #$3420 >   ;01
@@ -1223,7 +1223,7 @@ warp_def_019524 [
   ] >
 ]
 
-warp_def_019572 [
+warp_def_6E [
   warp-def < [
     scene-warp < #06, #05, #01, #02, #6D, #$0390, #$0270, #03, #$3420 >   ;00
     scene-warp < #39, #26, #01, #02, #6F, #$0040, #$00A0, #03, #$1300 >   ;01
@@ -1241,7 +1241,7 @@ warp_def_019572 [
   ] >
 ]
 
-warp_def_01960E [
+warp_def_6F [
   warp-def < [
     scene-warp < #04, #08, #01, #02, #6E, #$0390, #$0280, #03, #$3422 >   ;00
     scene-warp < #2B, #08, #01, #02, #70, #$0090, #$0070, #03, #$1300 >   ;01
@@ -1249,7 +1249,7 @@ warp_def_01960E [
   ] >
 ]
 
-warp_def_019628 [
+warp_def_70 [
   warp-def < [
     scene-warp < #09, #05, #01, #02, #6F, #$02B0, #$00A0, #03, #$1300 >   ;00
     scene-warp < #25, #14, #04, #01, #70, #$00A8, #$02B0, #00, #$3120 >   ;01
@@ -1261,7 +1261,7 @@ warp_def_019628 [
   ] >
 ]
 
-warp_def_019672 [
+warp_def_71 [
   warp-def < [
     scene-warp < #06, #06, #01, #02, #70, #$02A0, #$0170, #03, #$2310 >   ;00
     scene-warp < #29, #05, #01, #02, #72, #$0070, #$00C0, #00, #$1600 >   ;01
@@ -1269,7 +1269,7 @@ warp_def_019672 [
   ] >
 ]
 
-warp_def_01968C [
+warp_def_72 [
   warp-def < [
     scene-warp < #07, #0D, #01, #01, #71, #$0290, #$0070, #03, #$1300 >   ;00
     scene-warp < #55, #04, #05, #01, #73, #$0080, #$01C0, #00, #$2410 >   ;01
@@ -1277,7 +1277,7 @@ warp_def_01968C [
   ] >
 ]
 
-warp_def_0196A6 [
+warp_def_73 [
   warp-def < [
     scene-warp < #07, #1F, #04, #01, #72, #$0570, #$0070, #03, #$1600 >   ;00
     scene-warp < #2C, #15, #01, #02, #73, #$00D0, #$00C0, #00, #$1400 >   ;01
@@ -1289,7 +1289,7 @@ warp_def_0196A6 [
   ] >
 ]
 
-warp_def_0196F0 [
+warp_def_74 [
   warp-def < [
     scene-warp < #0B, #0C, #01, #01, #73, #$0270, #$0060, #03, #$1400 >   ;00
     scene-warp < #1B, #0C, #01, #01, #73, #$02E0, #$0060, #03, #$1400 >   ;01
@@ -1299,7 +1299,7 @@ warp_def_0196F0 [
   ] >
 ]
 
-warp_def_019722 [
+warp_def_75 [
   warp-def < [
     scene-warp < #08, #17, #02, #03, #75, #$00A8, #$00C0, #00, #$1100 >   ;00
     scene-warp < #12, #17, #02, #03, #75, #$01A8, #$00C0, #00, #$1201 >   ;01
@@ -1322,7 +1322,7 @@ warp_def_019722 [
   ] >
 ]
 
-warp_def_0197F0 [
+warp_def_78 [
   warp-def < [
     scene-warp < #35, #0C, #01, #01, #79, #$0080, #$00B0, #00, #$1100 >   ;00
     scene-warp < #19, #0C, #01, #01, #7A, #$0070, #$0080, #00, #$1100 >   ;01
@@ -1334,28 +1334,28 @@ warp_def_0197F0 [
   ] >
 ]
 
-warp_def_01983A [
+warp_def_79 [
   warp-def < [
     scene-warp < #08, #0D, #02, #02, #78, #$0350, #$00E0, #03, #$4500 >
   ], [
   ] >
 ]
 
-warp_def_019848 [
+warp_def_7A [
   warp-def < [
     scene-warp < #07, #09, #01, #01, #78, #$0190, #$00E0, #03, #$4500 >
   ], [
   ] >
 ]
 
-warp_def_019856 [
+warp_def_7B [
   warp-def < [
     scene-warp < #0F, #0D, #02, #02, #78, #$03E0, #$0330, #03, #$4500 >
   ], [
   ] >
 ]
 
-warp_def_019864 [
+warp_def_7C [
   warp-def < [
     scene-warp < #07, #09, #01, #01, #78, #$0190, #$0370, #03, #$4500 >   ;00
     scene-warp < #04, #08, #01, #01, #E6, #$0078, #$00C0, #00, #$1100 >   ;01
@@ -1363,21 +1363,21 @@ warp_def_019864 [
   ] >
 ]
 
-warp_def_01987E [
+warp_def_7D [
   warp-def < [
     scene-warp < #07, #09, #01, #01, #78, #$0250, #$0270, #03, #$4500 >
   ], [
   ] >
 ]
 
-warp_def_01988C [
+warp_def_7E [
   warp-def < [
     scene-warp < #07, #09, #01, #01, #78, #$03C0, #$0200, #03, #$4500 >
   ], [
   ] >
 ]
 
-warp_def_01989A [
+warp_def_82 [
   warp-def < [
     scene-warp < #7F, #08, #01, #03, #83, #$0020, #$0090, #07, #$8400 >
   ], [
@@ -1390,7 +1390,7 @@ warp_def_01989A [
   ] >
 ]
 
-warp_def_0198F6 [
+warp_def_83 [
   warp-def < [
     scene-warp < #00, #08, #01, #03, #82, #$07D0, #$0090, #06, #$1800 >   ;00
     scene-warp < #3F, #08, #01, #03, #85, #$0010, #$0070, #07, #$1800 >   ;01
@@ -1424,7 +1424,7 @@ warp_def_0198F6 [
   ] >
 ]
 
-warp_def_019A62 [
+warp_def_85 [
   warp-def < [
     scene-warp < #00, #06, #01, #03, #83, #$03E0, #$0090, #06, #$8400 >   ;00
     scene-warp < #7F, #0A, #01, #03, #86, #$0010, #$0090, #07, #$6300 >   ;01
@@ -1443,7 +1443,7 @@ warp_def_019A62 [
   ] >
 ]
 
-warp_def_019B0A [
+warp_def_86 [
   warp-def < [
     scene-warp < #00, #08, #01, #03, #85, #$07E0, #$00B0, #06, #$1800 >   ;00
     scene-warp < #2F, #08, #01, #03, #87, #$0010, #$0090, #07, #$1400 >   ;01
@@ -1460,7 +1460,7 @@ warp_def_019B0A [
   ] >
 ]
 
-warp_def_019B98 [
+warp_def_87 [
   warp-def < [
     scene-warp < #00, #08, #01, #03, #86, #$02E0, #$0090, #06, #$6300 >   ;00
     scene-warp < #3F, #08, #01, #03, #88, #$0010, #$0090, #07, #$1400 >   ;01
@@ -1476,7 +1476,7 @@ warp_def_019B98 [
   ] >
 ]
 
-warp_def_019C1A [
+warp_def_88 [
   warp-def < [
     scene-warp < #00, #08, #01, #03, #87, #$03E0, #$0090, #06, #$1400 >   ;00
     scene-warp < #3F, #08, #01, #03, #8A, #$0050, #$0090, #87, #$3300 >   ;01
@@ -1489,7 +1489,7 @@ warp_def_019C1A [
   ] >
 ]
 
-warp_def_019C74 [
+warp_def_8A [
   warp-def < [
     scene-warp < #03, #08, #01, #03, #88, #$03E0, #$0090, #06, #$1400 >   ;00
     scene-warp < #2C, #08, #01, #03, #8B, #$0010, #$0090, #07, #$1200 >   ;01
@@ -1497,7 +1497,7 @@ warp_def_019C74 [
   ] >
 ]
 
-warp_def_019C8E [
+warp_def_8B [
   warp-def < [
     scene-warp < #00, #08, #01, #03, #8A, #$02B0, #$0090, #06, #$3300 >
   ], [
@@ -1506,7 +1506,7 @@ warp_def_019C8E [
   ] >
 ]
 
-warp_def_019CB6 [
+warp_def_91 [
   warp-def < [
     scene-warp < #34, #2F, #01, #02, #92, #$0098, #$00C0, #00, #$1100 >   ;00
     scene-warp < #33, #17, #01, #01, #93, #$0078, #$00C0, #00, #$1100 >   ;01
@@ -1525,21 +1525,21 @@ warp_def_019CB6 [
   ] >
 ]
 
-warp_def_019D54 [
+warp_def_92 [
   warp-def < [
     scene-warp < #09, #0D, #02, #01, #91, #$0340, #$0310, #03, #$5400 >
   ], [
   ] >
 ]
 
-warp_def_019D62 [
+warp_def_93 [
   warp-def < [
     scene-warp < #07, #0D, #02, #01, #91, #$0330, #$0180, #03, #$5400 >
   ], [
   ] >
 ]
 
-warp_def_019D70 [
+warp_def_94 [
   warp-def < [
     scene-warp < #07, #1D, #02, #01, #91, #$0060, #$0400, #03, #$5400 >
   ], [
@@ -1548,7 +1548,7 @@ warp_def_019D70 [
   ] >
 ]
 
-warp_def_019D98 [
+warp_def_95 [
   warp-def < [
     scene-warp < #19, #1D, #02, #01, #91, #$0150, #$0080, #03, #$5400 >   ;00
     scene-warp < #22, #1D, #02, #01, #91, #$01A0, #$0080, #03, #$5400 >   ;01
@@ -1561,28 +1561,28 @@ warp_def_019D98 [
   ] >
 ]
 
-warp_def_019DF2 [
+warp_def_96 [
   warp-def < [
     scene-warp < #0A, #0D, #02, #01, #95, #$0370, #$0170, #03, #$2410 >
   ], [
   ] >
 ]
 
-warp_def_019E00 [
+warp_def_97 [
   warp-def < [
     scene-warp < #16, #0D, #02, #01, #91, #$02C0, #$0400, #03, #$5400 >
   ], [
   ] >
 ]
 
-warp_def_019E0E [
+warp_def_98 [
   warp-def < [
     scene-warp < #09, #0D, #02, #01, #91, #$00D0, #$0400, #03, #$5400 >
   ], [
   ] >
 ]
 
-warp_def_019E1C [
+warp_def_99 [
   warp-def < [
     scene-warp < #07, #1D, #02, #01, #91, #$0330, #$0400, #03, #$5400 >   ;00
     scene-warp < #0B, #09, #01, #01, #E6, #$0078, #$00C0, #00, #$1100 >   ;01
@@ -1592,28 +1592,28 @@ warp_def_019E1C [
   ] >
 ]
 
-warp_def_019E50 [
+warp_def_9A [
   warp-def < [
     scene-warp < #07, #0D, #02, #01, #91, #$0230, #$0230, #03, #$5400 >
   ], [
   ] >
 ]
 
-warp_def_019E5E [
+warp_def_9B [
   warp-def < [
     scene-warp < #07, #0D, #02, #01, #91, #$0290, #$0230, #03, #$5400 >
   ], [
   ] >
 ]
 
-warp_def_019E6C [
+warp_def_9C [
   warp-def < [
     scene-warp < #07, #0D, #02, #01, #91, #$0310, #$0230, #03, #$5400 >
   ], [
   ] >
 ]
 
-warp_def_019E7A [
+warp_def_9D [
   warp-def < [
     scene-warp < #0F, #0D, #02, #01, #91, #$0290, #$0070, #03, #$5400 >
   ], [
@@ -1622,14 +1622,14 @@ warp_def_019E7A [
   ] >
 ]
 
-warp_def_019EA2 [
+warp_def_A0 [
   warp-def < [
     scene-warp < #00, #04, #01, #01, #A1, #$03E0, #$0330, #06, #$4400 >
   ], [
   ] >
 ]
 
-warp_def_019EB0 [
+warp_def_A1 [
   warp-def < [
     scene-warp < #3F, #33, #01, #01, #A0, #$0010, #$0040, #07, #$2300 >   ;00
     scene-warp < #06, #00, #02, #02, #A2, #$0068, #$03E0, #00, #$4200 >   ;01
@@ -1639,7 +1639,7 @@ warp_def_019EB0 [
   ] >
 ]
 
-warp_def_019EE2 [
+warp_def_A2 [
   warp-def < [
     scene-warp < #06, #3F, #02, #01, #A1, #$0068, #$0020, #03, #$4400 >   ;00
     scene-warp < #0C, #3F, #02, #01, #A1, #$00C8, #$0020, #03, #$4400 >   ;01
@@ -1651,7 +1651,7 @@ warp_def_019EE2 [
   ] >
 ]
 
-warp_def_019F2C [
+warp_def_A3 [
   warp-def < [
     scene-warp < #00, #1A, #01, #01, #A2, #$01E0, #$03A0, #06, #$4200 >   ;00
     scene-warp < #00, #08, #01, #01, #A2, #$01E0, #$0280, #06, #$4200 >   ;01
@@ -1660,14 +1660,14 @@ warp_def_019F2C [
   ] >
 ]
 
-warp_def_019F52 [
+warp_def_A4 [
   warp-def < [
     scene-warp < #3F, #19, #01, #01, #A2, #$0010, #$0190, #07, #$4200 >
   ], [
   ] >
 ]
 
-warp_def_019F60 [
+warp_def_A5 [
   warp-def < [
     scene-warp < #04, #3F, #02, #01, #A2, #$0048, #$0020, #03, #$4200 >   ;00
     scene-warp < #3F, #36, #01, #01, #A6, #$0010, #$0360, #07, #$4400 >   ;01
@@ -1677,14 +1677,14 @@ warp_def_019F60 [
   ] >
 ]
 
-warp_def_019F92 [
+warp_def_A6 [
   warp-def < [
     scene-warp < #00, #36, #01, #01, #A5, #$03E0, #$0360, #06, #$4400 >
   ], [
   ] >
 ]
 
-warp_def_019FA0 [
+warp_def_A7 [
   warp-def < [
     scene-warp < #34, #3F, #02, #01, #A5, #$0348, #$0020, #03, #$4400 >   ;00
     scene-warp < #79, #30, #01, #01, #E6, #$0078, #$00C0, #00, #$1100 >   ;01
@@ -1692,7 +1692,7 @@ warp_def_019FA0 [
   ] >
 ]
 
-warp_def_019FBA [
+warp_def_A8 [
   warp-def < [
     scene-warp < #3F, #06, #01, #01, #A5, #$0010, #$0060, #07, #$4400 >   ;00
     scene-warp < #04, #00, #02, #02, #A9, #$0048, #$03E0, #00, #$4200 >   ;01
@@ -1700,14 +1700,14 @@ warp_def_019FBA [
   ] >
 ]
 
-warp_def_019FD4 [
+warp_def_A9 [
   warp-def < [
     scene-warp < #04, #3F, #02, #01, #A8, #$0048, #$0020, #03, #$2400 >
   ], [
   ] >
 ]
 
-warp_def_019FE2 [
+warp_def_AC [
   warp-def < [
     scene-warp < #0B, #08, #01, #02, #AD, #$0078, #$00C0, #00, #$1100 >   ;00
     scene-warp < #17, #0A, #01, #02, #AE, #$0078, #$00C0, #00, #$1100 >   ;01
@@ -1716,28 +1716,28 @@ warp_def_019FE2 [
   ] >
 ]
 
-warp_def_01A008 [
+warp_def_AD [
   warp-def < [
     scene-warp < #07, #0D, #02, #02, #AC, #$00B0, #$00A0, #03, #$2200 >
   ], [
   ] >
 ]
 
-warp_def_01A016 [
+warp_def_AE [
   warp-def < [
     scene-warp < #07, #0D, #02, #02, #AC, #$0170, #$00C0, #03, #$2200 >
   ], [
   ] >
 ]
 
-warp_def_01A024 [
+warp_def_B0 [
   warp-def < [
     scene-warp < #1F, #05, #02, #03, #B1, #$03F8, #$01C0, #00, #$2800 >
   ], [
   ] >
 ]
 
-warp_def_01A032 [
+warp_def_B1 [
   warp-def < [
     scene-warp < #3F, #1F, #02, #01, #B0, #$01F8, #$0090, #03, #$5400 >   ;00
     scene-warp < #77, #00, #02, #01, #B2, #$0078, #$07C0, #00, #$8100 >   ;01
@@ -1747,7 +1747,7 @@ warp_def_01A032 [
   ] >
 ]
 
-warp_def_01A064 [
+warp_def_B2 [
   warp-def < [
     scene-warp < #07, #7F, #02, #01, #B1, #$0778, #$0030, #03, #$2800 >   ;00
     scene-warp < #07, #00, #02, #01, #B3, #$0778, #$01C0, #00, #$2800 >   ;01
@@ -1755,7 +1755,7 @@ warp_def_01A064 [
   ] >
 ]
 
-warp_def_01A07E [
+warp_def_B3 [
   warp-def < [
     scene-warp < #77, #1F, #02, #01, #B2, #$0078, #$0030, #03, #$8100 >   ;00
     scene-warp < #6A, #0D, #06, #02, #B4, #$0570, #$0000, #03, #$2600 >   ;01
@@ -1765,14 +1765,14 @@ warp_def_01A07E [
   ] >
 ]
 
-warp_def_01A0B0 [
+warp_def_B4 [
   warp-def < [
     scene-warp < #08, #06, #02, #02, #B3, #$0088, #$00A0, #00, #$2800 >
   ], [
   ] >
 ]
 
-warp_def_01A0BE [
+warp_def_B5 [
   warp-def < [
     scene-warp < #07, #00, #02, #01, #B3, #$0078, #$01C0, #00, #$2800 >   ;00
     scene-warp < #07, #7F, #02, #01, #B1, #$0078, #$0030, #03, #$2800 >   ;01
@@ -1780,7 +1780,7 @@ warp_def_01A0BE [
   ] >
 ]
 
-warp_def_01A0D8 [
+warp_def_B6 [
   warp-def < [
     scene-warp < #2D, #3F, #06, #01, #B1, #$03F8, #$0030, #03, #$2800 >   ;00
     scene-warp < #2E, #04, #04, #02, #B7, #$02F8, #$01C0, #00, #$2600 >   ;01
@@ -1789,7 +1789,7 @@ warp_def_01A0D8 [
   ] >
 ]
 
-warp_def_01A0FE [
+warp_def_B7 [
   warp-def < [
     scene-warp < #2F, #1F, #02, #01, #B6, #$02F8, #$00A8, #03, #$4600 >   ;00
     scene-warp < #04, #00, #02, #01, #B9, #$0048, #$05D0, #00, #$6100 >   ;01
@@ -1800,7 +1800,7 @@ warp_def_01A0FE [
   ] >
 ]
 
-warp_def_01A13C [
+warp_def_B8 [
   warp-def < [
     scene-warp < #07, #5F, #02, #01, #B7, #$0568, #$0030, #03, #$2600 >   ;00
     scene-warp < #08, #05, #01, #01, #E6, #$0078, #$00C0, #00, #$1100 >   ;01
@@ -1808,7 +1808,7 @@ warp_def_01A13C [
   ] >
 ]
 
-warp_def_01A156 [
+warp_def_B9 [
   warp-def < [
     scene-warp < #04, #5F, #02, #01, #B7, #$0048, #$0030, #03, #$2600 >   ;00
     scene-warp < #0A, #5F, #02, #01, #B7, #$00A8, #$0030, #03, #$2600 >   ;01
@@ -1816,7 +1816,7 @@ warp_def_01A156 [
   ] >
 ]
 
-warp_def_01A170 [
+warp_def_BA [
   warp-def < [
     scene-warp < #1E, #5F, #04, #01, #B7, #$02F8, #$0030, #03, #$2600 >   ;00
     scene-warp < #1F, #00, #02, #01, #BB, #$0178, #$02C0, #00, #$3300 >   ;01
@@ -1825,7 +1825,7 @@ warp_def_01A170 [
   ] >
 ]
 
-warp_def_01A196 [
+warp_def_BB [
   warp-def < [
     scene-warp < #2B, #1A, #01, #01, #E6, #$0078, #$00C0, #00, #$1100 >   ;00
     scene-warp < #17, #2F, #02, #01, #BA, #$01F8, #$0030, #03, #$6400 >   ;01
@@ -1835,7 +1835,7 @@ warp_def_01A196 [
   ] >
 ]
 
-warp_def_01A1C8 [
+warp_def_BC [
   warp-def < [
     scene-warp < #17, #0C, #02, #01, #BB, #$0178, #$0100, #03, #$3300 >   ;00
     scene-warp < #0B, #12, #02, #01, #BB, #$00A0, #$0120, #03, #$3300 >   ;01
@@ -1847,7 +1847,7 @@ warp_def_01A1C8 [
   ] >
 ]
 
-warp_def_01A212 [
+warp_def_BD [
   warp-def < [
     scene-warp < #17, #23, #02, #01, #BC, #$0178, #$0280, #03, #$3300 >   ;00
     scene-warp < #07, #09, #02, #01, #BE, #$0078, #$0080, #00, #$3300 >   ;01
@@ -1856,7 +1856,7 @@ warp_def_01A212 [
   ] >
 ]
 
-warp_def_01A238 [
+warp_def_BE [
   warp-def < [
     scene-warp < #07, #0B, #02, #01, #BD, #$0078, #$00C0, #03, #$3300 >   ;00
     scene-warp < #27, #0B, #02, #01, #BD, #$0278, #$00C0, #03, #$3300 >   ;01
@@ -1866,14 +1866,14 @@ warp_def_01A238 [
   ] >
 ]
 
-warp_def_01A26A [
+warp_def_BF [
   warp-def < [
     scene-warp < #0F, #1A, #02, #01, #BE, #$0178, #$0200, #03, #$3300 >
   ], [
   ] >
 ]
 
-warp_def_01A278 [
+warp_def_C3 [
   warp-def < [
     scene-warp < #09, #09, #01, #02, #C4, #$0078, #$00C0, #00, #$1100 >   ;00
     scene-warp < #0F, #0A, #01, #02, #C8, #$0078, #$00C0, #00, #$1100 >   ;01
@@ -1886,49 +1886,49 @@ warp_def_01A278 [
   ] >
 ]
 
-warp_def_01A2CE [
+warp_def_C4 [
   warp-def < [
     scene-warp < #07, #0D, #02, #02, #C3, #$0090, #$00B0, #03, #$2300 >
   ], [
   ] >
 ]
 
-warp_def_01A2DC [
+warp_def_C5 [
   warp-def < [
     scene-warp < #07, #0D, #02, #02, #C3, #$00B0, #$01B0, #03, #$2300 >
   ], [
   ] >
 ]
 
-warp_def_01A2EA [
+warp_def_C6 [
   warp-def < [
     scene-warp < #07, #0D, #02, #02, #C3, #$0180, #$00C0, #03, #$2300 >
   ], [
   ] >
 ]
 
-warp_def_01A2F8 [
+warp_def_C7 [
   warp-def < [
     scene-warp < #07, #0D, #02, #02, #C3, #$0040, #$01A0, #03, #$2300 >
   ], [
   ] >
 ]
 
-warp_def_01A306 [
+warp_def_C8 [
   warp-def < [
     scene-warp < #07, #0D, #02, #02, #C3, #$00F0, #$00C0, #03, #$2300 >
   ], [
   ] >
 ]
 
-warp_def_01A314 [
+warp_def_C9 [
   warp-def < [
     scene-warp < #07, #0D, #02, #02, #C3, #$01A0, #$01A0, #03, #$2300 >
   ], [
   ] >
 ]
 
-warp_def_01A322 [
+warp_def_CC [
   warp-def < [
     scene-warp < #27, #1A, #01, #01, #E6, #$0078, #$00C0, #00, #$1100 >   ;00
     scene-warp < #1C, #37, #01, #01, #E6, #$0078, #$00C0, #00, #$1100 >   ;01
@@ -1943,14 +1943,14 @@ warp_def_01A322 [
   ] >
 ]
 
-warp_def_01A390 [
+warp_def_CD [
   warp-def < [
     scene-warp < #07, #0D, #02, #01, #CC, #$01F8, #$0120, #03, #$4400 >
   ], [
   ] >
 ]
 
-warp_def_01A39E [
+warp_def_CE [
   warp-def < [
     scene-warp < #57, #0D, #01, #01, #CC, #$0070, #$0390, #03, #$4400 >   ;00
     scene-warp < #0C, #37, #01, #02, #CF, #$0570, #$00C0, #00, #$4600 >   ;01
@@ -1964,7 +1964,7 @@ warp_def_01A39E [
   ] >
 ]
 
-warp_def_01A406 [
+warp_def_CF [
   warp-def < [
     scene-warp < #56, #0D, #03, #02, #CE, #$00C0, #$0390, #03, #$4600 >   ;00
     scene-warp < #09, #37, #01, #02, #DA, #$0078, #$00C0, #00, #$1100 >   ;01
@@ -1974,7 +1974,7 @@ warp_def_01A406 [
   ] >
 ]
 
-warp_def_01A43A [
+warp_def_D0 [
   warp-def < [
     scene-warp < #46, #0D, #03, #02, #CC, #$00D0, #$0390, #03, #$4400 >   ;00
     scene-warp < #19, #47, #01, #02, #D1, #$0080, #$00C0, #00, #$6400 >   ;01
@@ -1986,7 +1986,7 @@ warp_def_01A43A [
   ] >
 ]
 
-warp_def_01A488 [
+warp_def_D1 [
   warp-def < [
     scene-warp < #07, #0D, #03, #02, #D0, #$0190, #$0490, #00, #$5500 >   ;00
     scene-warp < #39, #45, #01, #02, #DA, #$0178, #$00C0, #00, #$1201 >   ;01
@@ -1994,7 +1994,7 @@ warp_def_01A488 [
   ] >
 ]
 
-warp_def_01A4A2 [
+warp_def_D2 [
   warp-def < [
     scene-warp < #06, #0D, #03, #02, #CC, #$0380, #$0390, #03, #$4400 >   ;00
     scene-warp < #0C, #37, #01, #02, #D3, #$0070, #$00C0, #00, #$3800 >   ;01
@@ -2008,7 +2008,7 @@ warp_def_01A4A2 [
   ] >
 ]
 
-warp_def_01A50A [
+warp_def_D3 [
   warp-def < [
     scene-warp < #06, #0D, #03, #02, #D2, #$00C0, #$0390, #03, #$4600 >   ;00
     scene-warp < #76, #20, #01, #02, #DA, #$0578, #$00C0, #00, #$1605 >   ;01
@@ -2018,7 +2018,7 @@ warp_def_01A50A [
   ] >
 ]
 
-warp_def_01A53E [
+warp_def_D4 [
   warp-def < [
     scene-warp < #06, #0D, #03, #02, #CC, #$0320, #$0390, #03, #$4400 >   ;00
     scene-warp < #06, #47, #01, #02, #D5, #$0070, #$00C0, #00, #$5500 >   ;01
@@ -2026,7 +2026,7 @@ warp_def_01A53E [
   ] >
 ]
 
-warp_def_01A558 [
+warp_def_D5 [
   warp-def < [
     scene-warp < #06, #0D, #03, #02, #D4, #$0060, #$0490, #03, #$5500 >   ;00
     scene-warp < #07, #47, #01, #02, #DA, #$0478, #$00C0, #00, #$1504 >   ;01
@@ -2036,7 +2036,7 @@ warp_def_01A558 [
   ] >
 ]
 
-warp_def_01A58C [
+warp_def_D6 [
   warp-def < [
     scene-warp < #06, #0D, #03, #02, #CC, #$0130, #$0390, #03, #$4400 >   ;00
     scene-warp < #08, #47, #01, #02, #D7, #$0070, #$01C0, #00, #$6400 >   ;01
@@ -2048,7 +2048,7 @@ warp_def_01A58C [
   ] >
 ]
 
-warp_def_01A5DA [
+warp_def_D7 [
   warp-def < [
     scene-warp < #06, #1D, #03, #02, #D6, #$0080, #$0490, #03, #$5500 >   ;00
     scene-warp < #37, #47, #01, #02, #DA, #$0278, #$00C0, #00, #$1302 >   ;01
@@ -2058,7 +2058,7 @@ warp_def_01A5DA [
   ] >
 ]
 
-warp_def_01A60E [
+warp_def_D8 [
   warp-def < [
     scene-warp < #47, #0D, #03, #02, #CC, #$02C0, #$0390, #03, #$4400 >   ;00
     scene-warp < #06, #47, #01, #02, #D9, #$0080, #$00C0, #00, #$3800 >   ;01
@@ -2082,7 +2082,7 @@ warp_def_01A60E [
   ] >
 ]
 
-warp_def_01A6F8 [
+warp_def_D9 [
   warp-def < [
     scene-warp < #07, #0D, #03, #02, #D8, #$0060, #$0490, #03, #$5500 >   ;00
     scene-warp < #7E, #0B, #02, #02, #DB, #$0028, #$00B8, #07, #$2800 >   ;01
@@ -2092,7 +2092,7 @@ warp_def_01A6F8 [
   ] >
 ]
 
-warp_def_01A72C [
+warp_def_DA [
   warp-def < [
     scene-warp < #07, #0D, #02, #02, #CF, #$0090, #$0390, #03, #$4600 >   ;00
     scene-warp < #17, #0D, #02, #02, #D1, #$0390, #$0470, #03, #$6400 >   ;01
@@ -2104,7 +2104,7 @@ warp_def_01A72C [
   ] >
 ]
 
-warp_def_01A776 [
+warp_def_DB [
   warp-def < [
     scene-warp < #00, #0B, #02, #02, #D9, #$07C8, #$00B8, #06, #$3800 >   ;00
     scene-warp < #78, #07, #01, #02, #DA, #$0378, #$00C0, #00, #$1403 >   ;01
@@ -2112,7 +2112,7 @@ warp_def_01A776 [
   ] >
 ]
 
-warp_def_01A790 [
+warp_def_DE [
   warp-def < [
     scene-warp < #07, #06, #02, #02, #DF, #$0078, #$01C0, #00, #$2800 >   ;00
     scene-warp < #17, #0D, #02, #01, #E3, #$0098, #$0090, #03, #$1300 >   ;01
@@ -2120,7 +2120,7 @@ warp_def_01A790 [
   ] >
 ]
 
-warp_def_01A7AA [
+warp_def_DF [
   warp-def < [
     scene-warp < #06, #1D, #04, #02, #DE, #$0078, #$0080, #03, #$1100 >   ;00
     scene-warp < #09, #07, #02, #02, #E0, #$0098, #$0390, #83, #$4830 >   ;01
@@ -2130,7 +2130,7 @@ warp_def_01A7AA [
   ] >
 ]
 
-warp_def_01A7DE [
+warp_def_E0 [
   warp-def < [
     scene-warp < #46, #39, #01, #01, #E6, #$0078, #$00C0, #00, #$1100 >   ;00
     scene-warp < #09, #37, #02, #02, #DF, #$0098, #$0090, #03, #$1800 >   ;01
@@ -2149,7 +2149,7 @@ warp_def_01A7DE [
   ] >
 ]
 
-warp_def_01A880 [
+warp_def_E1 [
   warp-def < [
     scene-warp < #07, #77, #02, #02, #E0, #$00D8, #$0290, #03, #$3820 >   ;00
     scene-warp < #07, #07, #02, #02, #E0, #$00D8, #$0190, #83, #$2610 >   ;01
@@ -2159,7 +2159,7 @@ warp_def_01A880 [
   ] >
 ]
 
-warp_def_01A8B2 [
+warp_def_E2 [
   warp-def < [
     scene-warp < #0D, #6C, #01, #02, #E0, #$0158, #$0090, #03, #$1600 >   ;00
     scene-warp < #0D, #0C, #01, #02, #E3, #$00D8, #$0390, #83, #$4430 >   ;01
@@ -2167,7 +2167,7 @@ warp_def_01A8B2 [
   ] >
 ]
 
-warp_def_01A8CC [
+warp_def_E3 [
   warp-def < [
     scene-warp < #0D, #37, #02, #02, #E2, #$00D0, #$00E0, #03, #$8400 >   ;00
     scene-warp < #15, #27, #02, #02, #E1, #$0178, #$0790, #03, #$8201 >   ;01
@@ -2183,26 +2183,26 @@ warp_def_01A8CC [
   ] >
 ]
 
-warp_def_01A94A [
+warp_def_E6 [
   warp-def < [
     scene-warp < #37, #05, #02, #04, #EA, #$0078, #$00C0, #00, #$1100 >
   ], [
   ] >
 ]
 
-warp_def_01A958 [
+warp_def_EA [
   warp-def < [
   ], [
   ] >
 ]
 
-warp_def_01A95A [
+warp_def_EB [
   warp-def < [
   ], [
   ] >
 ]
 
-warp_def_01A95C [
+warp_def_FE [
   warp-def < [
   ], [
   ] >

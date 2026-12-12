@@ -76,7 +76,7 @@ GlobalInputHandler! {
     TSB $joypadHeld
     JSL $@vblank_joypad.VBlankWaitAndJoypad
     JSL $@inventory_overlay.OpenInventoryScreen
-    JSL $@vblank_joypad.EnableNmiOnly
+    JSL $@vblank_joypad.DisableNmiKeepJoypad
     LDA #$6000
     JSL $@MergeInputFlags
     TSB $joypadHeld
@@ -98,7 +98,7 @@ GlobalInputHandler! {
     SEP #$20
     BRA gih_hold_loop
 
-    ; === Input-locked mode: PAUSE text (identical to original) ===
+    ; === Combat-lock mode (non-combat scene): PAUSE text (identical to original) ===
   gih_pause_mode:
 ?IF 'DebugMenu'
     JSL $@debug_menu_handler.DebugMenuHandler
@@ -111,7 +111,7 @@ GlobalInputHandler! {
     SEP #$20
     JSL $@vblank_joypad.EnableNmiAndJoypad
     JSL $@vblank_joypad.VBlankWaitAndJoypad
-    JSL $@vblank_joypad.EnableNmiOnly
+    JSL $@vblank_joypad.DisableNmiKeepJoypad
     LDA #$09
     STA $INIDISP
 ?ENDIF
@@ -132,7 +132,7 @@ GlobalInputHandler! {
     SEP #$20
     JSL $@vblank_joypad.EnableNmiAndJoypad
     JSL $@vblank_joypad.VBlankWaitAndJoypad
-    JSL $@vblank_joypad.EnableNmiOnly
+    JSL $@vblank_joypad.DisableNmiKeepJoypad
 
     ; --- Check Start release → exit ---
     LDA $0657
@@ -150,7 +150,7 @@ GlobalInputHandler! {
     JMP gih_to_debug_menu
 ?ENDIF
 
-    ; --- Check if we are in dungeon map mode (playerFlags bit 3 clear) ---
+    ; --- Check if we are in dungeon map mode (playerFlags $0008 combat lock clear = combat-allowed scene; non-combat scenes get the PAUSE overlay) ---
     REP #$20
     LDA $playerFlags
     BIT #$0008
@@ -301,7 +301,7 @@ GlobalInputHandler! {
     SEP #$20
     LDA #$10
     TSB $0659
-    JSL $@vram_buffer_clear.ClearVramBufferPartial
+    JSL $@vram_buffer_clear.ClearBg3TilemapBuffer_PreserveHud
     LDA #$0F
     STA $INIDISP
     LDA #$01

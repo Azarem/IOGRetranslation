@@ -46,10 +46,10 @@ dialogstring_09A5A3! `[TPL:D][DLY:5]Você adquiriu o Poder das[N]Sombras, Desliz
 
 
 ----------------------------------------------
-?INCLUDE 'dialogstring_01FE56'
+?INCLUDE 'item_pickup_text_13'
 ----------------------------------------------
 
-dialogstring_01FE56! `[TPL:D][DLY:6][SFX:0]Você obteve a[N]Estátua de Ra Mu!`
+item_pickup_text_13! `[TPL:D][DLY:6][SFX:0]Você obteve a[N]Estátua de Ra Mu!`
 
 ----------------------------------------------
 ?INCLUDE 'mu66_actor_069C85'

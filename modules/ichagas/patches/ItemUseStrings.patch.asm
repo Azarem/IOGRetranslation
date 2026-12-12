@@ -88,7 +88,7 @@ dialogstring_0392FB! `But [LU1:B9]happened![END]`
 dialogstring_03930B! `A [LU1:C7]whisper is[N][LU1:99][LU1:8E]somewhere...[END]`
 
 --Rama Statue
-dialogstring_01FE56! `[CLD][TPL:D][DLY:6][SFX:0]Você obteve a[N]Estátua de Ra Mu!`
+item_pickup_text_13! `[CLD][TPL:D][DLY:6][SFX:0]Você obteve a[N]Estátua de Ra Mu!`
 dialogstring_039370! `[CLD][TPL:D]Tim Ergue a[N]Estátua de Ra Mu.[END]`
 dialogstring_03938F! `[CLD][TPL:C]Mas nada acontece![END]`
 dialogstring_03939F! `[CLD][TPL:D]A estátua repousa no altar[N]com um brilho sereno.[END]`

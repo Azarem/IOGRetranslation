@@ -209,4 +209,4 @@ dialogstring_0491ED! `[TPL:16][TPL:8]Hmmm, que cheiro bom![FIN][TPL:9]Minha casa
 ------------------------
 ?INCLUDE 'hidden_red_jewel'
 ------------------------
-dialogstring_00C6A6! `[TPL:C][SFX:10]Achou uma Joia Vermelha![END]`
+HiddenRedJewelFoundString! `[TPL:C][SFX:10]Achou uma Joia Vermelha![END]`

@@ -6,7 +6,7 @@
 ;
 ; Flow:
 ;   1. WorldMapController spawns ArrivalAndTravelSetup child ($3800 flags)
-;   2. Clears $0D58 so the child skips Phase 2 (no HdmaWindowEffect / menu)
+;   2. Clears $0D58 so the child skips Phase 2 (no WorldMapSplitEffect / menu)
 ;   3. Child runs Phase 1 (zoom out, 44 iter) + Phase 3 (zoom down, 93 iter)
 ;   4. Child enters idle position-tracking loop (keeps sprite visible)
 ;   5. Parent waits ~184 frames for zoom to finish, then enters walkable mode
@@ -30,8 +30,7 @@
 
 ---------------------------------------------
 
-WorldMapController! [
-  actor-def < #00, #00, #20, {
+WorldMapControllerEntry! {
 
     ; --- Standard init (same as original) ---
     LDA #$0000
@@ -47,15 +46,11 @@ WorldMapController! [
     TSB $joypadMaskStd
 
     ; --- Branch: walkable mode vs idle ---
-    LDA $0D58
+    LDA $worldMapChoiceId
     BNE +HasTarget
-    JMP $&wmcDie
-+HasTarget:
+    COP [Die]
 
-    ; Clear $0D58 so the child skips Phase 2 entirely
-    ; (no HdmaWindowEffect, no destination menu)
-    ; The child checks $0D58 after Phase 1 (~88 frames from now)
-    STZ $0D58
+  +HasTarget:
 
     ; Wait for zoom sequences to complete
     ; Phase 1 ≈ 88 frames + Phase 3 ≈ 93 frames = ~181 frames
@@ -158,10 +153,9 @@ WorldMapController! [
   wmcNoEntry:
     RTL
 
-  wmcDie:
+  wmcPlayRoute:
     COP [Die]
-} >
-]
+}
 
 ---------------------------------------------
 ; Patched ArrivalAndTravelSetup — zoom sequences only, no menu/route.
@@ -174,7 +168,7 @@ WorldMapController! [
 ;   incrementing $B8.
 ;
 ; After zoom: idle position-tracking loop. No companion formation,
-; no RouteAnimationEngine, no HdmaWindowEffect.
+; no RouteAnimationEngine, no WorldMapSplitEffect.
 
 ArrivalAndTravelSetup! {
 
@@ -200,6 +194,9 @@ ArrivalAndTravelSetup! {
     STA $00B8
     COP [SetEntryHereAndYield]
     COP [LoopEnd]
+    
+    LDA $worldMapChoiceId
+    BEQ TiltPhaseStart
 
     ; === PHASE 3: Zoom down (perspective build, 93 iterations) ===
     COP [InitGravity] ( #00, #07, #00 )

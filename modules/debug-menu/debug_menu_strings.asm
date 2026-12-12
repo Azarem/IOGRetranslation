@@ -8,7 +8,7 @@
 ;   Row  = offset / 64
 ;   Col  = (offset % 64) / 2
 ;
-; ClearVramBufferPartial clears offsets $0140+ (row 5+), so all menu
+; ClearBg3TilemapBuffer_PreserveHud clears offsets $0140+ (row 5+), so all menu
 ; text must be placed at row 5 or later to avoid HUD data corruption.
 ;
 ; [TBL:@table+offset,addr] reads a 16-bit index from WRAM at $00:addr,
@@ -136,9 +136,9 @@ debug_travel_str |[BOX:1A,10,184][POS:4E,1][PAL:4]FAST TRAVEL\
 ;
 ; Each row uses two [PTR] tokens:
 ;   [TBL:@travel_hl_table+N,BD6] — highlight cursor (reads dm_phase)
-;   [TBL:@system_strings.item_menu_table,BEx] — item name (reads per-row inv_items)
+;   [TBL:@system_strings.item_name_line_table,BEx] — item name (reads per-row inv_items)
 ;
-; Item names come from the game's item_menu_table (64 entries).
+; Item names come from the game's item_name_line_table (64 entries).
 ; Per-row WRAM stores ($0BE4-$0BFC) hold the item ID for each visible row,
 ; loaded by dm_inv_refill from inventorySlots ($0AB4, 16 byte-sized slots).
 ;
@@ -146,19 +146,19 @@ debug_travel_str |[BOX:1A,10,184][POS:4E,1][PAL:4]FAST TRAVEL\
 ; based on dm_inv_state ($0BE2): 0=scroll mode, 1=edit mode.
 
 debug_inventory_str |[BOX:1A,10,184][POS:4E,1][PAL:4]INVENTORY\
-[POS:C6,1][TBL:@travel_hl_table+18,BD6][TBL:@system_strings.item_menu_table,BE4]\
-[POS:06,2][TBL:@travel_hl_table+16,BD6][TBL:@system_strings.item_menu_table,BE6]\
-[POS:46,2][TBL:@travel_hl_table+14,BD6][TBL:@system_strings.item_menu_table,BE8]\
-[POS:86,2][TBL:@travel_hl_table+12,BD6][TBL:@system_strings.item_menu_table,BEA]\
-[POS:C6,2][TBL:@travel_hl_table+10,BD6][TBL:@system_strings.item_menu_table,BEC]\
-[POS:06,3][TBL:@travel_hl_table+E,BD6][TBL:@system_strings.item_menu_table,BEE]\
-[POS:46,3][TBL:@travel_hl_table+C,BD6][TBL:@system_strings.item_menu_table,BF0]\
-[POS:86,3][TBL:@travel_hl_table+A,BD6][TBL:@system_strings.item_menu_table,BF2]\
-[POS:C6,3][TBL:@travel_hl_table+8,BD6][TBL:@system_strings.item_menu_table,BF4]\
-[POS:06,4][TBL:@travel_hl_table+6,BD6][TBL:@system_strings.item_menu_table,BF6]\
-[POS:46,4][TBL:@travel_hl_table+4,BD6][TBL:@system_strings.item_menu_table,BF8]\
-[POS:86,4][TBL:@travel_hl_table+2,BD6][TBL:@system_strings.item_menu_table,BFA]\
-[POS:C6,4][TBL:@travel_hl_table,BD6][TBL:@system_strings.item_menu_table,BFC]\
+[POS:C6,1][TBL:@travel_hl_table+18,BD6][TBL:@system_strings.item_name_line_table,BE4]\
+[POS:06,2][TBL:@travel_hl_table+16,BD6][TBL:@system_strings.item_name_line_table,BE6]\
+[POS:46,2][TBL:@travel_hl_table+14,BD6][TBL:@system_strings.item_name_line_table,BE8]\
+[POS:86,2][TBL:@travel_hl_table+12,BD6][TBL:@system_strings.item_name_line_table,BEA]\
+[POS:C6,2][TBL:@travel_hl_table+10,BD6][TBL:@system_strings.item_name_line_table,BEC]\
+[POS:06,3][TBL:@travel_hl_table+E,BD6][TBL:@system_strings.item_name_line_table,BEE]\
+[POS:46,3][TBL:@travel_hl_table+C,BD6][TBL:@system_strings.item_name_line_table,BF0]\
+[POS:86,3][TBL:@travel_hl_table+A,BD6][TBL:@system_strings.item_name_line_table,BF2]\
+[POS:C6,3][TBL:@travel_hl_table+8,BD6][TBL:@system_strings.item_name_line_table,BF4]\
+[POS:06,4][TBL:@travel_hl_table+6,BD6][TBL:@system_strings.item_name_line_table,BF6]\
+[POS:46,4][TBL:@travel_hl_table+4,BD6][TBL:@system_strings.item_name_line_table,BF8]\
+[POS:86,4][TBL:@travel_hl_table+2,BD6][TBL:@system_strings.item_name_line_table,BFA]\
+[POS:C6,4][TBL:@travel_hl_table,BD6][TBL:@system_strings.item_name_line_table,BFC]\
 [POS:46,5][TBL:@inv_footer_table,BE2]|
 
 ---------------------------------------------

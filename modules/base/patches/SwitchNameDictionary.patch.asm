@@ -136,6 +136,7 @@ name_dictionary_command {
     TAY 
 
     LDA $0B24
+    AND #$0001
     BNE do_en_name
 
   do_jp_name:
@@ -177,7 +178,7 @@ dialogstring_0BF538! `[DLG:6,8][SIZ:A,8][SKP:2]Change Options[N]End Changes[N]Na
 
 dialogstring_0BF5AD! `[DLG:6,8][SIZ:A,8]Arrangement  OK?[N]Start Journey[N]Names[N]Button Type[N][SKP:5]   :Attack/Talk[N][SKP:5]   :Item/Cancel[N][SKP:5]   :Item Menu[N][SKP:5]   :Sprint`
 
-dialogstring_0BF625! `[DLG:D,C][SFX:0][ADR:&table_0BF667,D90]`
+dialogstring_0BF625! `[DLG:D,C][SFX:0][ADR:&diary_sound_value_table,D90]`
 
 dialogstring_0BF66B! `Japanese`
 
@@ -197,7 +198,7 @@ ApplySoundAndRemap! {
     LDA #$91
     STA $APUIO0
     REP #$20
-    BRA loc_0BE695
+    BRA ApplySoundAndRemap_ButtonTypeSelect
 }
 
 ----------------------------------------------
@@ -224,6 +225,7 @@ loc_02A1A7! {
     PHY
 
     LDA $0B24
+    AND #$01
     BNE do_en_size
 
     LDA #$^name_dictionary_jp

@@ -67,8 +67,8 @@ dialogstring_04DF22! `[TPL:18][DLG:3,D][SIZ:D,6]Back then, things like the[N]spr
 ---------------------------------
 dialogstring_08DF80! `[PRT:@dialogstring_08DE96]Thy power, Psycho Dash,[N]can destroy such things as[N]walls and obstacles.[FIN]Try it on suspicious[N]places thou have noticed[N]which thou cannot destroy.[FIN]`
 
-dialogstring_08EB68! `[TPL:E][DLY:5]Became able to use the[N]Power of Darkness,[N][ADR:&table_08EB8F,AAC]![PAU:50][FIN]`
-dialogstring_08EB85! `[TPL:17][TPL:F][DLY:2][ADR:&table_08EBD3,AAC][END]`
+dialogstring_08EB68! `[TPL:E][DLY:5]Became able to use the[N]Power of Darkness,[N][ADR:&AbilityNameTable,AAC]![PAU:50][FIN]`
+dialogstring_08EB85! `[TPL:17][TPL:F][DLY:2][ADR:&AbilityDescriptionTable,AAC][END]`
 
 dialogstring_08EBDF! `The Psycho Dash is a power[N]that only [NAM:0], the young[N]boy, can use.[FIN]With a body check attack[N]thou canst easily crush[N]things like obstacles and[N]destructible walls.[FIN]Thou shouldst charge up[N]using the attack button…`
 

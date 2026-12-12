@@ -1,7 +1,7 @@
 ; Debug Menu — GlobalInputHandler patch.
 ;
 ; Replaces GlobalInputHandler to hook the debug menu into:
-; 1. Input-locked pause path (bit 3 set): debug menu replaces 'PAUSE'
+; 1. Combat-lock pause path (bit 3 set, non-combat scene): debug menu replaces 'PAUSE'
 ; 2. Normal radar path: L/R buttons switch from radar to debug menu
 ;
 ; The replacement preserves all original guard conditions, Select/Y
@@ -79,7 +79,7 @@ GlobalInputHandler! {
     TSB $joypadHeld
     JSL $@vblank_joypad.VBlankWaitAndJoypad
     JSL $@inventory_overlay.OpenInventoryScreen
-    JSL $@vblank_joypad.EnableNmiOnly
+    JSL $@vblank_joypad.DisableNmiKeepJoypad
     LDA #$6000
     JSL $@MergeInputFlags
     TSB $joypadHeld
@@ -102,7 +102,7 @@ GlobalInputHandler! {
     SEP #$20
     BRA gi_hold_setup
 
-    ; Input-locked mode: debug menu replaces PAUSE screen
+    ; Combat-lock mode (non-combat scene): debug menu replaces PAUSE screen
   gi_debug_menu:
     JSL $@debug_menu_core.debug_menu_core
     JMP $&gi_cleanup_16
@@ -123,7 +123,7 @@ GlobalInputHandler! {
   gi_hold_loop:
     JSL $@vblank_joypad.EnableNmiAndJoypad
     JSL $@vblank_joypad.VBlankWaitAndJoypad
-    JSL $@vblank_joypad.EnableNmiOnly
+    JSL $@vblank_joypad.DisableNmiKeepJoypad
     JSR $&radar_map_screen.RadarBorderAnimate
 
     ; Check L/R for debug menu switch
@@ -154,7 +154,7 @@ GlobalInputHandler! {
     ; === CLEANUP (shared by all exit paths) ===
 
   gi_cleanup_16:
-    JSL $@vram_buffer_clear.ClearVramBufferPartial
+    JSL $@vram_buffer_clear.ClearBg3TilemapBuffer_PreserveHud
     SEP #$20
 
   gi_cleanup_8:

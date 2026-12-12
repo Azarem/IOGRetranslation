@@ -363,7 +363,7 @@ STA $7F000E, Y        ; Y = spawned thinker slot
 
 ### HDMA Channel Budget
 
-The Mode 7 thinker uses 4 HDMA channels (M7A/B/C/D via COP `QueueDma`). The SNES has 8 HDMA channels total.
+The Mode 7 thinker uses 4 HDMA channels (M7A/B/C/D via COP `QueueHdmaDirect`). The SNES has 8 HDMA channels total.
 
 Current scene `$EB` uses:
 - 1 channel: `sine_hdma_ending_wave` → BG2VOFS (register `$0F`)
