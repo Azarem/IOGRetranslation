@@ -1,6 +1,8 @@
 {
     "name": "1.50",
     "notes": [
+        "Added: Oakton v2",
+        "Added: Seth's Jewel?",
         "Added: Enhanced Dungeon Map (Beta)",
         "Added: Walkable World Map (Beta)"
     ],
@@ -133,6 +135,12 @@
             { "name": "Walkable World Map (Beta)", "options": [
                 { "name": "Disable", "module": null, "default": true },
                 { "name": "Enable", "module": "walkable-world-map", "description": "Makes the world map walkable." }
+            ] },
+            { "name": "Oakton v2 (Beta)", "options": [
+                { "name": "Enable", "module": null, "default": true, "description": "Oakton looks different!" }
+            ] },
+            { "name": "Seth's Jewel (Beta)", "options": [
+                { "name": "Enable", "module": null, "default": true, "description": "Seth gives you somthing special" }
             ] }
         ] }
     ]

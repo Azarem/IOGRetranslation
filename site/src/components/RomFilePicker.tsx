@@ -103,7 +103,7 @@ export function RomFilePicker({ expectedCrc, onFileValidated, onValidationError 
     <div className="rom-file-picker">
       <h3>Select ROM File</h3>
       <p className="picker-description">
-        Choose your original Illusion of Gaia ROM file (.smc, .sfc, or .bin format).
+        Choose your original (unheadered) Illusion of Gaia ROM file (.smc, .sfc, or .bin format).
         {expectedCrc && ` The file will be validated against CRC32: ${expectedCrc}`}
       </p>
 
