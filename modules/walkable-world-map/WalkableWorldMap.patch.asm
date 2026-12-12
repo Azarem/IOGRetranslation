@@ -79,16 +79,10 @@ WorldMapControllerEntry! {
 
     ; New location nearby — display name via the retranslation's rendering pipeline.
     ; Scene ID was pre-computed by WalkableMapUpdate.
-    ; Save entry point ($00/$01) — SetEntryHere stored the re-entry address there,
-    ; and STA $0000 would corrupt it. The original game never yields after STA $0000
-    ; (it runs a one-shot sequence), but we RTL back to the engine's actor loop.
-    LDA $00
-    PHA
     LDA $nearbySceneId
     STA $0000
     JSR $&LookupMapName
-    PLA
-    STA $00
+
 ?IF 'ichagas'
     ; Stamp rendering: LookupMapName rendered text tiles to $7EA000+.
     ; Upload to VRAM and spawn self-terminating name actor.
@@ -98,6 +92,9 @@ WorldMapControllerEntry! {
     LDA $nearbyLocIdx
     LDY $06
     STA $0026, Y
+    ; Restore entry ptr since AdhocVramDma clobbers it
+    LDA #&wmcLoop+2
+    STA $00
 ?ELSE
     ; Sprite rendering: LookupMapName returned name pointer in Y.
     ; Clear any old OAM text entries before rendering new name
