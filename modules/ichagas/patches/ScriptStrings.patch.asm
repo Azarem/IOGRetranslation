@@ -91,8 +91,8 @@ dialogstring_0BF630! `[DLG:18,E][SFX:0][ADR:&diary_button_legend_table,D8E]`
 
   ?INCLUDE 'AngkorShortcut'
 
-angkor_shortcut_str! `[TPL:17][TPL:C]Uma voz ecoa…[FIN][TPL:D]É um longo caminho de[N]volta…[FIN][TPL:E]Deixa-me conduzi-lo…[N][PAL:0] Não[N] Sim[PAL:4]`
-angkor_shortcut_accept_str! `[CLD][TPL:17][TPL:C]Fecha teus olhos…[END]`
+  angkor_shortcut_str! `[TPL:17][TPL:C]Uma voz ecoa…[FIN][TPL:D]É um longo caminho de[N]volta…[FIN][TPL:E]Deixa-me conduzi-lo…[N][PAL:0] Não[N] Sim[PAL:4]`
+  angkor_shortcut_accept_str! `[CLD][TPL:17][TPL:C]Fecha teus olhos…[END]`
 
 ?ENDIF
 

@@ -203,7 +203,7 @@ increment_map {
     STA $0000
     JSR $&LookupMapName
     COP [4F] ( $7EA000, #$5000, #$0800 )
-    COP [9A] ( @code_03A246, #$3001 )
+    COP [9A] ( @SpriteStampActor, #$3001 )
     COP [63] ( #00, #07, #00 )
     COP [CA] ( #5D )
     COP [64]
@@ -227,7 +227,7 @@ increment_map {
     STA $0000
     JSR $&LookupMapName
     COP [4F] ( $7EA000, #$5000, #$0800 )
-    COP [9C] ( @code_03A246, #$1001 )
+    COP [9C] ( @SpriteStampActor, #$1001 )
     COP [DA] ( #3B )
     COP [C1]
     LDA $00B6
@@ -241,7 +241,7 @@ increment_map {
     RTL 
 
     
-code_03A246 {
+SpriteStampActor {
     LDA #$2000
     TRB $10
     COP [88] ( @spriteset_pickups_effects )

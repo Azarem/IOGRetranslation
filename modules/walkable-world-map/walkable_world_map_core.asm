@@ -274,7 +274,8 @@ WalkableNameActor {
     ADC #$0048
     STA $16
     COP [StageSpriteFrame] ( #34 )
-    RTL
+    COP [AnimOnce]
+    BRA +NameFrame
 
 +NameDie:
     COP [Die]
