@@ -1,6 +1,8 @@
 {
-    "name": "1.50",
+    "name": "1.51",
     "notes": [
+        "Fixed: Empty chest being visible on other maps",
+        "Fixed: Red Jewel chest text bug",
         "Added: Oakton v2",
         "Added: Seth's Jewel?",
         "Added: Enhanced Dungeon Map (Beta)",
