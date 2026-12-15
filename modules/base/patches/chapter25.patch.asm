@@ -31,7 +31,7 @@ dialogstring_07B731! `[TPL:2][TPL:F][NAM:2]: Eheheh. It's been[N]a long time sin
 -------------------------------------
 ?INCLUDE 'sE6_gaia'
 -------------------------------------
-dialogstring_08E428! `[PRT:@dialogstring_08DE96][NAM:0]'s power Spin Dash can[N]jump to ascend slopes that[N]are too sleep to climb.[FIN]There are many hills here[N]in the Great Wall of[N]China. Try attempting it[N]in various places.[FIN][RET]`
+dialogstring_08E428! `[PRT:@dialogstring_08DE96][NAM:0]'s power Spin Dash can[N]jump to ascend slopes that[N]are too sleep to climb.[FIN]There are many hills here[N]in the Great Wall of[N]China. Try attempting it[N]in various places.[FIN]`
 
 ;It seems that the Power of Darkness Spin Dash become usable!
 

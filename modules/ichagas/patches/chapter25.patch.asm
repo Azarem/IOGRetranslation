@@ -32,9 +32,9 @@ dialogstring_07B731! `[TPL:2][TPL:A][NAM:2]:[N]Já faz tempo que não pego[N]car
 -------------------------------------
 ?INCLUDE 'sE6_gaia'
 -------------------------------------
-dialogstring_08E428! `[PRT:@dialogstring_08DE96][TPL:D]O Giro Furacão é um poder[N]dado somente ao jovem Tim.[FIN][TPL:F]Ao girar rapidamente com[N]os braços abertos, você[N]ganhará impulso para subir[N]rampas íngremes, saltar[FIN]sobre obstáculos e atacar[N]inimigos. Há muitas rampas[N]na Muralha da China. Fique[N]atento e seja criativo.[FIN][RET]`
+dialogstring_08E428! `[PRT:@dialogstring_08DE96][TPL:D]O Giro Furacão é um poder[N]dado somente ao jovem Tim.[FIN][TPL:F]Ao girar rapidamente com[N]os braços abertos, você[N]ganhará impulso para subir[N]rampas íngremes, saltar[FIN]sobre obstáculos e atacar[N]inimigos. Há muitas rampas[N]na Muralha da China. Fique[N]atento e seja criativo.[FIN]`
 
-dialogstring_08ECEA! `Para liberar sua força,[N]mantenha o botão de ataque[N]pressionado para acumular[N]seu poder sombrio.[FIN][CLD][TPL:D][DLY:2]Em seguida, pressione[N]L e R, alternadamente.[FIN][TPL:E]Use o Giro Furacão e veja[N]até onde esse poder pode[N]levá-lo.[END]`
+dialogstring_08ECEA! `[TPL:F]Para liberar sua força,[N]mantenha o botão de ataque[N]pressionado para acumular[N]seu poder sombrio.[FIN][CLD][TPL:17][TPL:D][DLY:2]Em seguida, pressione[N]L e R, alternadamente.[FIN][TPL:E]Use o Giro Furacão e veja[N]até onde esse poder pode[N]levá-lo.`
 
 -------------------------------------
 ?INCLUDE 'dark_rewards'

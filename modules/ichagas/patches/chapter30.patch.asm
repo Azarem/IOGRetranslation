@@ -31,7 +31,7 @@ dialogstring_08E540! `[PRT:@dialogstring_08DE96][TPL:F]O Abalo Sísmico é um po
 
 ;Became able to use the Power of Darkness, Earthquaker!
 
-dialogstring_08EE8B! `[CLD][TPL:E]O Abalo Sísmico é um poder[N]dado somente a Freedan[N]para causar Terremotos.[FIN][TPL:F]Mantenha o botão de ataque[N]pressionado durante uma[N]queda para ferir o chão[N]com sua espada.[END]`
+dialogstring_08EE8B! `O Abalo Sísmico é um poder[N]dado somente a Freedan[N]para causar Terremotos.[FIN][TPL:F]Mantenha o botão de ataque[N]pressionado durante uma[N]queda para ferir o chão[N]com sua espada.`
 
 ;Path to the main shrine
 

@@ -40,7 +40,7 @@ dialogstring_0685D3! `[TPL:2][TPL:E][NAM:2]: Ah…! The water[N]level's been red
 ----------------------------------------------
 dialogstring_08E2F8! `[PRT:@dialogstring_08DE96]When thou began thy[N]journey, the Mu continent[N]surfaced to the sea level.[FIN]However, seawater has[N]still accumulated on many[N]sections of the continent.[FIN]When all of this water has[N]been removed,[FIN]thou wilt probably arrive[N]at the place where the Mu[N]continent's king, [NAM:14],[N]sleeps.[FIN]`
 
-dialogstring_08E3A7! `[PRT:@dialogstring_08DE96]With [NAM:0]'s power, Psycho[N]Slider, thou canst lower[N]thyself and pass through[N]narrow passages.[FIN]Thou shouldst pay[N]attention so not to[N]overlook crevices that[N]thou wouldst pass by.[FIN][RET]`
+dialogstring_08E3A7! `[PRT:@dialogstring_08DE96]With [NAM:0]'s power, Psycho[N]Slider, thou canst lower[N]thyself and pass through[N]narrow passages.[FIN]Thou shouldst pay[N]attention so not to[N]overlook crevices that[N]thou wouldst pass by.[FIN]`
 
 dialogstring_08EC66! `[TPL:17][TPL:F]Psycho Slider is a power[N]that only the young man,[N][NAM:0], can use.[FIN]Thou art now able to do a[N]sliding attack. Again,[N]thou wilt also pass[N]through narrow passages.[FIN]Thou shouldst push the[N]attack button whilst[N]running.`
 

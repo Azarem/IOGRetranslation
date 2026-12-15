@@ -36,11 +36,11 @@ dialogstring_0685D3! `[TPL:2][TPL:D][NAM:2]: Olha! O nível[N]da água abaixou![
 ----------------------------------------------
 ?INCLUDE 'sE6_gaia'
 ----------------------------------------------
-dialogstring_08E2F8! `[PRT:@dialogstring_08DE96][CLD][TPL:E]O Continente de Mu emergiu[N]do oceano quando iniciaste[N]a tua jornada.[FIN][CLD][TPL:D]Contudo, muitas áreas[N]permanecem submersas.[FIN][TPL:E]Quando escoares toda água,[N]Alcançará o túmulo sagrado[N]do grande rei, Ra Mu.[FIN]`
+dialogstring_08E2F8! `[PRT:@dialogstring_08DE96][TPL:E]O Continente de Mu emergiu[N]do oceano quando iniciaste[N]a tua jornada.[FIN][CLD][TPL:17][TPL:D]Contudo, muitas áreas[N]permanecem submersas.[FIN][TPL:E]Quando escoares toda água,[N]Alcançará o túmulo sagrado[N]do grande rei, Ra Mu.[FIN]`
 
-dialogstring_08E3A7! `[PRT:@dialogstring_08DE96][CLD][TPL:E]O poder de Tim, Deslize[N]Psíquico, permite deslizar[N]por passagens estreitas.[FIN][CLD][TPL:D]Dirige tua atenção às[N]fendas entre as rochas.[FIN][RET]`
+dialogstring_08E3A7! `[PRT:@dialogstring_08DE96][TPL:E]O poder de Tim, Deslize[N]Psíquico, permite deslizar[N]por passagens estreitas.[FIN][CLD][TPL:17][TPL:D]Dirige tua atenção às[N]fendas entre as rochas.[FIN]`
 
-dialogstring_08EC66! `[TPL:17][TPL:E]O Deslize Psíquico é um[N]poder que somente o jovem[N]Tim pode usar.[FIN][TPL:F]Tu podes agora performar[N]um ataque deslizante, que[N]também permite atravessar[N]passagens estreitas.[FIN][CLD][TPL:D]Aperte o botão de[N]ataque enquanto corre.`
+dialogstring_08EC66! `O Deslize Psíquico é um[N]poder que somente o jovem[N]Tim pode usar.[FIN][TPL:F]Tu podes agora performar[N]um ataque deslizante, que[N]também permite atravessar[N]passagens estreitas.[FIN][CLD][TPL:17][TPL:D][DLY:2]Aperte o botão de[N]ataque enquanto corre.`
 
 dialogstring_09A5A3! `[TPL:D][DLY:5]Você adquiriu o Poder das[N]Sombras, Deslize Psíquico![PAU:50][FIN][END]`
 

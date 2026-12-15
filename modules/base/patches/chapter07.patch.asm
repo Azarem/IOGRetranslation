@@ -86,6 +86,7 @@ dialogstring_04E1F6! `[TPL:1][TPL:B][NAM:1]: It's a charming[N]village, right? T
 ?INCLUDE 'it17_lily'
 ---------------------------------
 dialogstring_04E62C! `[TPL:2][TPL:9][NAM:2]: The Elder is in[N]the flower field.[FIN][TPL:A]I don't know how old he[N]is, but he's a very[N]knowledgeable person.[FIN]Do you want to try and[N]meet him?[END]`
+dialogstring_04E679! `[TPL:2][TPL:A]Lilly: What? Inca[N]Statue?[FIN]It's said that[N]it's in a cave on the[N]outskirts of town....[FIN]Seems there's a wall[N]there that sounds[N]different when struck...[END]`
 
 dialogstring_04F249! `[TPL:3][TPL:D][NAM:6]: Somehow I had an[N]unpleasant hunch.[END]`
 

@@ -53,10 +53,10 @@ dialogstring_048D3A! `[TPL:4][TPL:9][NAM:4]: Mais um dia na[N]caverna à beira m
 ----------------------
 ?INCLUDE 'sE6_gaia'
 ----------------------
-dialogstring_08DD0B! `[TPL:C][TPL:D]Eu sou Gaia, a fonte da[N]vida.[FIN][CLD][TPL:E]De agora em diante, eu o[N]ajudarei ao longo da tua[N]jornada.[FIN][CLD][TPL:E]Este lugar só é visível[N]àqueles nos quais reside[N]o Poder Sombrio.[FIN][CLD][TPL:C]Tu és o escolhido.[FIN][TPL:E]Neste Espaço Escuro, posso[N]registrar teu diário de[N]viagem.[FIN][CLD][TPL:D]Aconselho-te a visitar-me[N]durante a tua jornada.[FIN]`
-dialogstring_08DDCB! `[TPL:F]Queres registrar tua[N]aventura até aqui?[N][PAL:0] Registrar[N] Não Registrar`
+dialogstring_08DD0B! `[TPL:17][TPL:D]Eu sou Gaia, a fonte da[N]vida.[FIN][TPL:E]De agora em diante, eu o[N]ajudarei ao longo da tua[N]jornada.[FIN]Este lugar só é visível[N]àqueles nos quais reside[N]o Poder Sombrio.[FIN][CLD][TPL:17][TPL:C]Tu és o escolhido.[FIN][TPL:E]Neste Espaço Escuro, posso[N]registrar teu diário de[N]viagem.[FIN][CLD][TPL:17][TPL:D]Aconselho-te a visitar-me[N]durante a tua jornada.[FIN]`
+dialogstring_08DDCB! `[TPL:17][TPL:F]Queres registrar tua[N]aventura até aqui?[N][PAL:0] Registrar[N] Não Registrar`
 dialogstring_08DDFE! `[CLR][PAL:4][TPL:F]Registro concluído…[FIN]Queres continuar tua[N]jornada? [N][PAL:0] Sim[N] Não`
-dialogstring_08DE43! `[CLD][TPL:C]Então segue o teu caminho.[END]`
+dialogstring_08DE43! `[CLD][TPL:17][TPL:C]Então segue o teu caminho.[END]`
 
 ------------------------
 ?INCLUDE 'sc01_roof_man'

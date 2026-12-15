@@ -59,7 +59,7 @@ dialogstring_038A46! `[TPL:E]O som da flauta ecoou por[N]toda parte, e um bloco[
 ---------------------------------------
 ?INCLUDE 'sE6_gaia'
 ---------------------------------------
-dialogstring_08DFEE! `[TPL:D]Eu sou Gaia, a fonte da[N]vida.[FIN][CLD][TPL:C]Dar-te-ei um conselho.[FIN][TPL:E]Logo adiante, enfrentarás[N]um inimigo de proporções[N]colossais.[FIN]Quando ferido, ele lançará[N]vários raios de luz de sua[N]cabeça.[FIN]Assim que o golpeares,[N]recua imediatamente e[N]refugia-te atrás dele.[FIN]`
+dialogstring_08DFEE! `[PRT:@dialogstring_08DE96][TPL:E]Logo adiante, enfrentarás[N]um inimigo de proporções[N]colossais.[FIN]Quando ferido, ele lançará[N]vários raios de luz de sua[N]cabeça.[FIN]Assim que o golpeares,[N]recua imediatamente e[N]refugia-te atrás dele.[FIN]`
 
 dialogstring_038772! `[TPL:0][TPL:D]O formato da Estátua e do[N]Altar não combinam…[END]`
 
