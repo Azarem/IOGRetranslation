@@ -197,6 +197,7 @@ function App() {
             <RomBuilder
               romData={romData}
               projectName={projectData.projectName}
+              romName={projectData.romName}
               folderFiles={folderFiles}
               unshiftManualFiles={insertBeforeModules}
               fileTypes={projectData.fileTypes}

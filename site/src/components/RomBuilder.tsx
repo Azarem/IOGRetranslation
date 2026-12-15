@@ -7,6 +7,7 @@ import './RomBuilder.css';
 interface RomBuilderProps {
   romData: Uint8Array;
   projectName: string;
+  romName: string;
   folderFiles: ChunkFile[];
   unshiftManualFiles?: boolean;
   fileTypes: Record<string, Partial<DbFileType>>;
@@ -19,6 +20,7 @@ interface RomBuilderProps {
 export function RomBuilder({
   romData,
   projectName,
+  romName,
   folderFiles,
   unshiftManualFiles = false,
   fileTypes,
@@ -92,14 +94,8 @@ export function RomBuilder({
 
       // Create ChunkFile for notepad content if it exists
       if (notepadContent) {
-        const notepadChunk: ChunkFile = {
-          name: '<notepad>',
-          type: Object.entries(fileTypes).find((t) => t[1].isPatch)![1] as DbFileType,
-          textData: notepadContent,
-          size: 0, // Will be calculated during processing
-          location: 0, // Will be determined during processing
-          mnemonics: [] // Will be populated during assembly
-        };
+        const notepadChunk: ChunkFile = new ChunkFile(Object.entries(fileTypes).find((t) => t[1].isPatch)![1] as DbFileType, '<notepad>', 0, 0);
+        notepadChunk.textData = notepadContent;
         if(unshiftManualFiles) additionalFiles.unshift(notepadChunk);
         else additionalFiles.push(notepadChunk);
       }
@@ -129,12 +125,12 @@ export function RomBuilder({
     const url = URL.createObjectURL(blob);
     const link = document.createElement('a');
     link.href = url;
-    link.download = `${projectName}.smc`;
+    link.download = `${romName}.smc`;
     document.body.appendChild(link);
     link.click();
     document.body.removeChild(link);
     URL.revokeObjectURL(url);
-  }, [romOutput, projectName]);
+  }, [romOutput, romName]);
 
   const moduleSelections = getModuleSelections();
   const notepadContent = getNotepadContent();

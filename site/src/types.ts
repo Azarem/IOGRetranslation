@@ -1,10 +1,14 @@
 export interface ModuleGroup {
-  name?: string;
+  name: string;
+  groups: ModuleGroup[];
+}
+
+export interface ModuleEntry {
+  name: string;
   options: ModuleOption[];
 }
 
 export interface ModuleOption {
-  id: string;
   name: string;
   description?: string;
   default?: boolean;

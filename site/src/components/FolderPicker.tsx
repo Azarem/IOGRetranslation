@@ -1,12 +1,12 @@
 import { useState, useRef } from 'react';
-import { ChunkFile, BinType, DbFileType } from '@gaialabs/core';
+import { ChunkFile, DbFileType } from '@gaialabs/core';
 import './FolderPicker.css';
 
 interface FolderPickerProps {
   onFilesLoaded: (files: ChunkFile[]) => void;
   onUnshiftChanged: (before: boolean) => void;
   onError: (error: string) => void;
-  fileTypes: DbFileType[];
+  fileTypes: Record<string, Partial<DbFileType>>;
 }
 
 export function FolderPicker({ onFilesLoaded, onError, onUnshiftChanged, fileTypes }: FolderPickerProps) {
@@ -30,20 +30,6 @@ export function FolderPicker({ onFilesLoaded, onError, onUnshiftChanged, fileTyp
     });
   };
 
-  // const getRelativePath = (file: File, basePath: string): string => {
-  //   // Extract relative path from the file's webkitRelativePath
-  //   const fullPath = file.webkitRelativePath || file.name;
-    
-  //   // Remove the base folder name from the path
-  //   const pathParts = fullPath.split('/');
-  //   if (pathParts.length > 1) {
-  //     // Remove the first part (base folder name) and rejoin
-  //     return pathParts.slice(1).join('/');
-  //   }
-    
-  //   return file.name;
-  // };
-
   const handleFolderSelect = async (event: React.ChangeEvent<HTMLInputElement>) => {
     const files = event.target.files;
     if (!files || files.length === 0) {
@@ -63,8 +49,8 @@ export function FolderPicker({ onFilesLoaded, onError, onUnshiftChanged, fileTyp
       const baseFolderName = firstFile.webkitRelativePath?.split('/')[0] || 'selected-folder';
       setSelectedFolder(baseFolderName);
 
-      const fileExtLookup = Object.entries(fileTypes).reduce((acc, [key, value]) => {
-        acc[value.extension] = value;
+      const fileExtLookup = Object.entries(fileTypes).reduce((acc, [_, value]) => {
+        if(value.extension) acc[value.extension] = value;
         return acc;
       }, {} as Record<string, Partial<DbFileType>>);
 
@@ -79,14 +65,8 @@ export function FolderPicker({ onFilesLoaded, onError, onUnshiftChanged, fileTyp
         const type = fileExtLookup[extension];
         if(!type) return null;
 
-        const chunkFile: ChunkFile = {
-          name,
-          type: type as DbFileType,
-          compressed: type.compressed,
-          size: file.size,
-          location: 0,
-          mnemonics: []
-        };
+        const chunkFile: ChunkFile = new ChunkFile(type as DbFileType, name, file.size, 0);
+        chunkFile.compressed = type.compressed;
 
         if(type.isBlock || type.isPatch || type.struct) {
           chunkFile.textData = await readFileContent(file, true);
@@ -105,34 +85,6 @@ export function FolderPicker({ onFilesLoaded, onError, onUnshiftChanged, fileTyp
         onFilesLoaded([]);
         return;
       }
-
-      // Process each .asm file
-      // const chunkFiles: ChunkFile[] = [];
-      
-      // for (const file of asmFileList) {
-      //   try {
-      //     const content = await readFileContent(file);
-      //     const relativePath = getRelativePath(file, baseFolderName);
-
-      //     const slashIx = Math.max(0, relativePath.indexOf('/'));
-      //     const folderName = relativePath.slice(0, slashIx).toLowerCase();
-      //     const type = folderName === 'asm' ? BinType.Assembly : BinType.Patch;
-          
-      //     const chunkFile: ChunkFile = {
-      //       name: file.name.slice(0, -4),
-      //       type: type,
-      //       textData: content,
-      //       size: 0,
-      //       location: 0,
-      //       mnemonics: []
-      //     };
-          
-      //     chunkFiles.push(chunkFile);
-      //   } catch (error) {
-      //     console.error(`Error reading file ${file.name}:`, error);
-      //     // Continue processing other files even if one fails
-      //   }
-      // }
 
       setAsmFiles(resolvedChunkFiles);
       onFilesLoaded(resolvedChunkFiles);

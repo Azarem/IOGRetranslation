@@ -19,6 +19,7 @@ import type { PackageSummary, PackageFileEntry } from '@gaialabs/core';
 
 const RELEASE_ROM_CRC = 0x1C3848C0;
 const PROJECT_NAME = 'Illusion of Gaia: Retranslated';
+const ROM_NAME = 'Illusion of Gaia - Retranslated';
 
 const BASEROM_PATH = join(process.cwd(), 'node_modules/@gaialabs/iog-baserom/baserom');
 const MODULES_PATH = join(process.cwd(), 'modules');
@@ -197,6 +198,7 @@ async function main() {
   // Build summary.json (packageHash is set after rom-package.json is written)
   const summary: PackageSummary = {
     projectName: PROJECT_NAME,
+    romName: ROM_NAME,
     version: manifest.name,
     notes: manifest.notes,
     modules: manifest.modules,

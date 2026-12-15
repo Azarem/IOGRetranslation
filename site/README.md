@@ -98,17 +98,7 @@ site/
 
 ## Deployment
 
-The application is configured for automatic deployment to GitHub Pages via GitHub Actions.
-
-### Manual Deployment
-
-1. **Build the application**
-   ```bash
-   npm run build
-   ```
-
-2. **Deploy to GitHub Pages**
-   The GitHub Action in `.github/workflows/deploy.yml` handles automatic deployment on push to main branch.
+`.github/workflows/deploy.yml` builds the site and deploys it to GitHub Pages (Pages source: **GitHub Actions**) on every push to `main`. Pull requests only run the build. The custom domain is configured in the repository's Pages settings; no `CNAME` file is used.
 
 ### Environment Variables
 

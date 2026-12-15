@@ -2,68 +2,55 @@ name: Deploy to GitHub Pages
 
 on:
   push:
-    branches: [ main ]
+    branches: [main]
   pull_request:
-    branches: [ main ]
+    branches: [main]
+  workflow_dispatch:
+
+concurrency:
+  group: pages
+  cancel-in-progress: true
 
 jobs:
-  build-and-deploy:
+  build:
     runs-on: ubuntu-latest
-
     steps:
-    - name: Checkout
-      uses: actions/checkout@v4
+      - uses: actions/checkout@v4
 
-    - name: Setup Node.js
-      uses: actions/setup-node@v4
-      with:
-        node-version: '22'
-        cache: 'npm'
-        cache-dependency-path: |
-          package-lock.json
-          site/package-lock.json
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+          cache: npm
+          cache-dependency-path: |
+            package-lock.json
+            site/package-lock.json
 
-    - name: Install root dependencies
-      run: npm ci
+      - name: Generate static ROM package
+        run: |
+          npm ci
+          node scripts/generate-package.ts
 
-    - name: Generate static ROM package
-      run: node scripts/generate-package.ts
+      - name: Build site
+        working-directory: site
+        run: |
+          npm ci
+          npm run build
 
-    - name: Install site dependencies
-      run: cd site && npm ci
+      - uses: actions/upload-pages-artifact@v3
+        if: github.event_name != 'pull_request'
+        with:
+          path: site/dist
 
-    - name: Verify package versions
-      run: |
-        cd site
-        echo "Installed @gaialabs/core version:"
-        npm ls @gaialabs/core
-
-    - name: Build site
-      run: cd site && npm run build
-
-    - name: Verify generated data
-      run: |
-        echo "Checking generated data files..."
-        ls -la site/public/data/
-        echo "Checking built output..."
-        ls -la site/dist/
-        ls -la site/dist/data/ 2>/dev/null || echo "Data not in dist (will be copied from public)"
-
-    - name: Preserve CNAME file
-      if: github.ref == 'refs/heads/main'
-      run: |
-        if [ -f CNAME ]; then
-          echo "Copying CNAME file to dist directory..."
-          cp CNAME site/dist/
-        else
-          echo "No CNAME file found in repository root"
-        fi
-
-    - name: Deploy to GitHub Pages
-      if: github.ref == 'refs/heads/main'
-      uses: peaceiris/actions-gh-pages@v4
-      with:
-        github_token: ${{ secrets.GITHUB_TOKEN }}
-        publish_dir: ./site/dist
-        keep_files: false
-        force_orphan: true
+  deploy:
+    if: github.event_name != 'pull_request'
+    needs: build
+    runs-on: ubuntu-latest
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v4
