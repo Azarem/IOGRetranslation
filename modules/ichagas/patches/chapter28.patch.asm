@@ -29,11 +29,11 @@ dialogstring_039935! `[CLD][TPL:D]As Gotas de Cogumelo tocam[N]os caules partido
 -------------------------------------
 ?INCLUDE 'sE6_gaia'
 -------------------------------------
-dialogstring_08E4A4! `[PRT:@dialogstring_08DE96][CLD][TPL:E]A Barreira de Aura permite[N]a Freedan conjurar placas[N]de aura ao seu redor.[FIN][CLD][TPL:D]Os inimigos no Santuário[N]do Monte Ceres são fortes.[FIN][TPL:E]Com esse poder sombrio,[N]tuas batalhas serão mais[N]fáceis.[FIN][RET]`
+dialogstring_08E4A4! `[PRT:@dialogstring_08DE96][TPL:E]A Barreira de Aura permite[N]a Freedan conjurar placas[N]de aura ao seu redor.[FIN][CLD][TPL:17][TPL:D]Os inimigos no Santuário[N]do Monte Ceres são fortes.[FIN][TPL:E]Com esse poder sombrio,[N]tuas batalhas serão mais[N]fáceis.[FIN]`
 
 dialogstring_09A79E! `[CLD][TPL:D][DLY:5]Você adquiriu o Poder das[N]Sombras, Barreira de Aura![PAU:50][FIN]`
 
-dialogstring_08EDF2! `[CLD][TPL:E]A Barreira de Aura é um[N]poder que somente Freedan[N]é capaz de usar.[FIN]Mantenha o botão de ataque[N]pressionado para acumular[N]seu poder sombrio.[FIN][CLD][TPL:D]Depois, aperte os botões[N]L e R, alternadamente.[END]`
+dialogstring_08EDF2! `A Barreira de Aura é um[N]poder que somente Freedan[N]é capaz de usar.[FIN]Mantenha o botão de ataque[N]pressionado para acumular[N]seu poder sombrio.[FIN][CLD][TPL:17][TPL:D][DLY:2]Depois, aperte os botões[N]L e R, alternadamente.`
 
 item_pickup_text_15! `[CLD][TPL:D][DLY:5]Você encontrou a[N]Jarra das Lágrimas![END]`
 

@@ -68,9 +68,9 @@ dialogstring_04DF22! `[TPL:18][TPL:F]O número de pessoas com[N]doenças desconh
 dialogstring_08DF80! `[PRT:@dialogstring_08DE96][TPL:E]O Impulso Psíquico é um[N]poder que pode destruir[N]paredes e obstáculos.[FIN][TPL:F]Fique sempre atento aos[N]teus arredores e examine[N]com a tua flauta qualquer[N]lugar suspeito.[FIN]`
 
 dialogstring_08EB68! `[TPL:D][DLY:5]Você adquiriu o Poder das[N]Sombras, Impulso Psíquico![PAU:50][FIN]`
-dialogstring_08EB85! `[TPL:17][TPL:F][DLY:2][ADR:&AbilityDescriptionTable,AAC][END]`
+dialogstring_08EB85! `[TPL:17][TPL:E][DLY:2][ADR:&AbilityDescriptionTable,AAC][END]`
 
-dialogstring_08EBDF! `[CLD][TPL:E]Mantenha o botão de ataque[N]pressionado para acumular[N]seu poder sombrio.[FIN][TPL:F]Solte-o para performar o[N]Impulso Psíquico contra[N]paredes, obstáculos e[N]inimigos.[END]`
+dialogstring_08EBDF! `Mantenha o botão de ataque[N]pressionado para acumular[N]seu poder sombrio.[FIN][TPL:F]Solte-o para performar o[N]Impulso Psíquico contra[N]paredes, obstáculos e[N]inimigos.`
 
 ---------------------------------
 ?INCLUDE 'it15_running_man'

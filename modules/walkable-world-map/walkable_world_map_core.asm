@@ -37,8 +37,10 @@
 !bg1ScrollH                     068A
 !mapScrollV                     068E
 
-!LOCATION_COUNT                 0014
+!LOCATION_COUNT                 0015
 !LOCATION_ENTRY_SIZE            000E
+!LOCATION_FLAG_OFFSET           0004
+!LOCATION_WARP_OFFSET           0006
 !PROXIMITY_RADIUS               0018
 !ROTATION_SPEED                 0004
 !MAP_PIXEL_MIN                  0020
@@ -50,6 +52,18 @@
 !BUTTON_CONFIRM                 8000
 !airplaneMode                   0D82
 !FLAG_AIRPLANE                  00F6
+
+; Scene transition registers written by WalkableEnterLocation (same
+; registers COP [QueueMapChange] writes).
+!sceneNext                      0642
+!warpDestX                      064C
+!warpDestY                      064E
+!warpFacing                     0650
+!warpScrollParams               0652
+!sceneSaveData                  0AF0
+!sceneSaveDataBank              0AF2
+!reviveWarpPtr                  0AF4
+!reviveWarpBank                 0AF6
 
 ; =============================================================================
 ; Sin Lookup Table — 512 entries, signed 16-bit (8.8 fixed-point)
@@ -128,60 +142,76 @@ WalkableSinTable [
 ]
 
 ; =============================================================================
-; Location Entry Table — 15 entries, 14 bytes each (7 words)
+; Location Entry Table — 21 entries, 14 bytes each (!LOCATION_ENTRY_SIZE)
 ; =============================================================================
 ; Offset  Field        Size   Description
 ;   +$00  mapX         word   Mode 7 pixel X (proximity detection)
 ;   +$02  mapY         word   Mode 7 pixel Y (proximity detection)
-;   +$04  sceneID      word   Target scene (byte in low; for QueueMapChange/LookupMapName)
-;   +$06  spawnX       word   Spawn X in target scene
-;   +$08  spawnY       word   Spawn Y in target scene
-;   +$0A  camera       word   Camera/scroll mode byte
-;   +$0C  flags        word   Scene transition flags
+;   +$04  flagGate     word   Region enable condition (see below)
+;   +$06  warp record  8 bytes, byte-exact COP [QueueMapChange] operand layout:
+;           +$06  scene      byte   Target scene (also the LookupMapName key)
+;           +$07  spawnX     word   Spawn X in target scene
+;           +$09  spawnY     word   Spawn Y in target scene
+;           +$0B  dirAndSave byte   Facing; bit 7 = new revive / save point
+;           +$0C  camBounds  word   Packed camera-bounds override
 ;
-; Data from overworld_exit.asm (map coords) + world_map_options.asm (scene params).
+; flagGate: same word format as the FlagBlockTable flags, a single flag only.
+;   $0000          No condition — region always enabled.
+;   $0nnn          Region enabled only while event flag nnn is CLEAR (reset).
+;   $8nnn (bit 15) Region enabled only while event flag nnn is SET.
+; A disabled region is skipped by ScanNearby: no proximity, no name, no entry.
+; Entries may overlap on the map; ScanNearby keeps the first of equal distances,
+; so mutually exclusive gates (e.g. Over Babel / Tower of Babel) share a spot.
+;
+; Map coordinates from overworld_exit.asm; warp record from world_map_options.asm.
+; WalkableEnterLocation copies the warp record into the scene transition
+; registers, and for dirAndSave bit 7 points the revive / save pointers at the
+; record in this table (the record layout is what GameOverSequence reloads).
 
 WalkableMapLocationTable [
+  ;  mapX     mapY     flag      scene  spawnX   spawnY   dir  camBounds
   ; 00 South Cape
-  #$00D4  #$03A8  #$0001  #$0178  #$0040  #$0003  #$4300
+  #$00D4  #$03A8  #$0000  #01  #$0178  #$0040  #03  #$4300
   ; 01 Edward Castle
-  #$0105  #$0338  #$000A  #$01F8  #$02C0  #$0000  #$3420
+  #$0105  #$0338  #$0000  #0A  #$01F8  #$02C0  #00  #$3420
   ; 02 Itory Village
-  #$00C6  #$02BA  #$0015  #$02D8  #$02B0  #$0000  #$3500
+  #$00C6  #$02BA  #$0000  #15  #$02D8  #$02B0  #00  #$3500
   ; 03 Inca Ruins
-  #$0134  #$0284  #$001C  #$0068  #$01A0  #$0080  #$2200
+  #$0134  #$0284  #$0000  #1C  #$0068  #$01A0  #80  #$2200
   ; 04 Freejia
-  #$0254  #$02D4  #$0032  #$0130  #$0350  #$0000  #$4500
+  #$0254  #$02D4  #$0000  #32  #$0130  #$0350  #00  #$4500
   ; 05 Diamond Mine
-  #$0330  #$0338  #$003E  #$00A8  #$03D0  #$0080  #$4200
+  #$0330  #$0338  #$0000  #3E  #$00A8  #$03D0  #80  #$4200
   ; 06 Angel Village
-  #$0384  #$0164  #$0069  #$02A0  #$00C0  #$0000  #$1300
+  #$0384  #$0164  #$0000  #69  #$02A0  #$00C0  #00  #$1300
   ; 07 Watermia
-  #$02D4  #$01A4  #$0078  #$0278  #$0390  #$0000  #$4500
+  #$02D4  #$01A4  #$0000  #78  #$0278  #$0390  #00  #$4500
   ; 08 Great Wall
-  #$02A4  #$0124  #$0082  #$0020  #$0090  #$0087  #$1800
+  #$02A4  #$0124  #$0000  #82  #$0020  #$0090  #87  #$1800
   ; 09 Euro
-  #$01D4  #$0134  #$0091  #$03D0  #$0430  #$0006  #$5400
+  #$01D4  #$0134  #$0000  #91  #$03D0  #$0430  #06  #$5400
   ; 10 Mountain Temple
-  #$0213  #$00B4  #$00A0  #$02C8  #$01B0  #$0086  #$2300
+  #$0213  #$00B4  #$0000  #A0  #$02C8  #$01B0  #86  #$2300
   ; 11 Native Village
-  #$0125  #$01A5  #$00AC  #$01C0  #$01D0  #$0006  #$2200
+  #$0125  #$01A5  #$0000  #AC  #$01C0  #$01D0  #06  #$2200
   ; 12 Angkor Wat
-  #$0135  #$0154  #$00B0  #$01F8  #$04C0  #$0080  #$5400
+  #$0135  #$0154  #$0000  #B0  #$01F8  #$04C0  #80  #$5400
   ; 13 Dao Village
-  #$0095  #$0116  #$00C3  #$0010  #$00E0  #$0007  #$2300
+  #$0095  #$0116  #$0000  #C3  #$0010  #$00E0  #07  #$2300
   ; 14 Pyramid
-  #$0075  #$00B4  #$00CC  #$0010  #$00D0  #$0087  #$4400
+  #$0075  #$00B4  #$0000  #CC  #$0010  #$00D0  #87  #$4400
   ; 15 Moon Tribe Camp
-  #$0094  #$0274  #$001A  #$0150  #$01A0  #$0000  #$2200
+  #$0094  #$0274  #$0000  #1A  #$0150  #$01A0  #00  #$2200
   ; 16 Diamond Coast
-  #$0254  #$035D  #$0030  #$00A0  #$0060  #$0003  #$1100
+  #$0254  #$035D  #$0000  #30  #$0148  #$0040  #03  #$2300
   ; 17 Neil's Cottage
-  #$0276  #$0266  #$0049  #$0050  #$00D0  #$0000  #$1100
+  #$0276  #$0266  #$0000  #49  #$0050  #$00D0  #00  #$1100
   ; 18 Nazca Plain
-  #$0306  #$0294  #$004B  #$0120  #$0080  #$0000  #$4400
-  ; 19 Over Babel
-  #$0205  #$0204  #$00DC  #$0120  #$0000  #$0000  #$1100
+  #$0306  #$0294  #$0000  #4B  #$0120  #$0080  #00  #$4400
+  ; 19 Over Babel — first visit: enabled while flag $02F0 (Babel visited) is CLEAR
+  #$0205  #$0204  #$02F0  #DC  #$0000  #$0000  #00  #$1100
+  ; 20 Tower of Babel — later visits: enabled once flag $02F0 is SET
+  #$0205  #$0204  #$82F0  #DE  #$0078  #$00C0  #00  #$1100
 ]
 
 ; =============================================================================
@@ -351,16 +381,11 @@ WalkableMapUpdate {
     LDA $nearbyLocIdx
     CMP #$FFFF
     BEQ +SkipSceneId
-    ; Compute byte offset: index * 14 + 4 (sceneID field offset)
-    STA $00
-    ASL
-    ASL
-    ASL
-    SEC
-    SBC $00
-    ASL
+    ; Byte offset of the warp record (index * 14 + 6); its first byte is the scene ID
+    JSR $&LocationIndexToOffset
+    TXA
     CLC
-    ADC #$0004
+    ADC #$LOCATION_WARP_OFFSET
     TAX
     LDA $@WalkableMapLocationTable, X
     AND #$00FF
@@ -726,44 +751,18 @@ ProcessFlagBlocks {
     BEQ +Done
 
     ; --- Check flag1 ---
-    STA $02
-    CMP #$0000
-    BEQ +Flag1Pass
-    AND #$7FFF
-    JSR $&TestEventFlagInline
-    ; carry set = flag IS set, carry clear = flag is CLEAR
-    ; LDA does not affect carry; BIT #imm only affects Z
-    LDA $02
-    BIT #$8000
-    BNE +Flag1Inv
-    ; Normal: require flag CLEAR → pass when carry clear
-    BCS +SkipEntry
-    BRA +Flag1Pass
-+Flag1Inv:
-    ; Inverted: require flag SET → pass when carry set
+    JSR $&CheckFlagCondition
     BCC +SkipEntry
 
-+Flag1Pass:
     ; --- Check flag2 ---
     PHX
     INX
     INX
     LDA $@FlagBlockTable, X
     PLX
-    STA $02
-    CMP #$0000
-    BEQ +Flag2Pass
-    AND #$7FFF
-    JSR $&TestEventFlagInline
-    LDA $02
-    BIT #$8000
-    BNE +Flag2Inv
-    BCS +SkipEntry
-    BRA +Flag2Pass
-+Flag2Inv:
+    JSR $&CheckFlagCondition
     BCC +SkipEntry
 
-+Flag2Pass:
     ; --- Both conditions met: block the region ---
     PHX
     TXA
@@ -788,6 +787,42 @@ ProcessFlagBlocks {
 
 +Done:
     PLD
+    RTS
+}
+
+; -----------------------------------------------------------------------------
+; CheckFlagCondition — evaluate one encoded flag condition word
+; -----------------------------------------------------------------------------
+; Shared by FlagBlockTable (flag1/flag2) and WalkableMapLocationTable (flagGate).
+; Input:  A = condition word: $0000 = no condition (always passes),
+;             bits 0-14 = event flag index,
+;             bit 15 clear = pass while the flag is CLEAR,
+;             bit 15 set   = pass while the flag is SET.
+; Output: carry set = condition passes, carry clear = condition fails.
+; Preserves X, Y. Uses no direct page scratch (TestEventFlagInline uses $0000).
+
+CheckFlagCondition {
+    CMP #$0000
+    BEQ +CondPass
+    PHA
+    AND #$7FFF
+    JSR $&TestEventFlagInline
+    ; carry set = flag IS set, carry clear = flag is CLEAR
+    ; PLA and BIT #imm do not affect carry
+    PLA
+    BIT #$8000
+    BNE +CondRequireSet
+    ; Require flag CLEAR: fail when the flag is set
+    BCS +CondFail
+    BRA +CondPass
++CondRequireSet:
+    ; Require flag SET: fail when the flag is clear
+    BCC +CondFail
++CondPass:
+    SEC
+    RTS
++CondFail:
+    CLC
     RTS
 }
 
@@ -917,7 +952,8 @@ FillRegionBlocked {
 ; ScanNearby — find closest location within PROXIMITY_RADIUS
 ; =============================================================================
 ; Updates $nearbyLocIdx (or $FFFF if none found).
-; If a location is nearby, passes its scene ID to LookupMapName.
+; Entries whose flagGate (+$04) condition fails are skipped entirely, so a
+; gated-off region is never "nearby". On equal distances the first entry wins.
 ; Uses $@WalkableMapLocationTable for long addressing (DBR may not match
 ; the code bank during actor execution).
 
@@ -970,6 +1006,21 @@ ScanNearby {
     CMP $0C
     BCS +ScanFar
 
+    ; Flag gate (+$04): only tested for a candidate that would win, after
+    ; the cheap distance rejections. TestEventFlagInline scratches $0000,
+    ; so |dx| ($00) is no longer needed here; the distance goes via $02.
+    STA $02
+    PHX
+    TXA
+    CLC
+    ADC #$LOCATION_FLAG_OFFSET
+    TAX
+    LDA $@WalkableMapLocationTable, X
+    PLX
+    JSR $&CheckFlagCondition
+    BCC +ScanFar
+
+    LDA $02
     STA $0C
     LDA $0E
     STA $nearbyLocIdx
@@ -987,138 +1038,102 @@ ScanNearby {
 }
 
 ; =============================================================================
-; Scene Entry Dispatch Table — indexed by COP [SwitchCase] (location 0-14)
+; LocationIndexToOffset — location index -> WalkableMapLocationTable byte offset
 ; =============================================================================
-; Each handler calls COP [QueueMapChange] with the exact same inline operands
-; as the original world_map_options.asm, then COP [Die] to terminate.
-; This uses the engine's native COP handler to write all transition registers,
-; eliminating any potential mismatch from manual register writes.
+; Input:  A = location index (0 .. LOCATION_COUNT-1), 16-bit
+; Output: X = index * LOCATION_ENTRY_SIZE (14); A preserved.
+; Uses the stack only (no direct page scratch).
 
-wmcEntryTable [
-  &wmcEnter_SouthCape
-  &wmcEnter_EdwardCastle
-  &wmcEnter_Itory
-  &wmcEnter_IncaRuins
-  &wmcEnter_Freejia
-  &wmcEnter_DiamondMine
-  &wmcEnter_AngelVillage
-  &wmcEnter_Watermia
-  &wmcEnter_GreatWall
-  &wmcEnter_Euro
-  &wmcEnter_MountainTemple
-  &wmcEnter_NativeVillage
-  &wmcEnter_AngkorWat
-  &wmcEnter_DaoVillage
-  &wmcEnter_Pyramid
-  &wmcEnter_MoonTribeCamp
-  &wmcEnter_DiamondCoast
-  &wmcEnter_NeilsCottage
-  &wmcEnter_NazcaPlain
-  &wmcEnter_OverBabel
-  &wmcEnter_BabelTower
-]
-
-wmcEnter_SouthCape {
-    COP [QueueMapChange] ( #01, #$0178, #$0040, #03, #$4300 )
-    COP [Die]
+LocationIndexToOffset {
+    PHA
+    ASL
+    ASL
+    ASL                          ; index * 8
+    SEC
+    SBC $01, S                   ; index * 7
+    ASL                          ; index * 14
+    TAX
+    PLA
+    RTS
 }
 
-wmcEnter_EdwardCastle {
-    COP [QueueMapChange] ( #0A, #$01F8, #$02C0, #00, #$3420 )
-    COP [Die]
-}
+; =============================================================================
+; WalkableEnterLocation — manual scene change into a table location
+; =============================================================================
+; Replaces the former COP [SwitchCase] + COP [QueueMapChange] handlers.
+; Called with JSL from the parent actor when the confirm button was pressed
+; next to a location; the caller then terminates itself with COP [Die].
+;
+; Input:  A = location index (16-bit)
+;
+; Writes exactly the registers COP [QueueMapChange] writes, from the 8-byte
+; warp record of the table entry:
+;   sceneNext ($0642)         = record scene byte
+;   warpDestX/Y ($064C/$064E) = spawn X / Y
+;   warpFacing ($0650)        = dirAndSave byte
+;   warpScrollParams ($0652)  = camBounds
+; If dirAndSave bit 7 is set the bit is cleared in warpFacing and the entry
+; becomes the new save / revive point: sceneSaveData ($0AF0/$0AF2) and
+; reviveWarpPtr ($0AF4/$0AF6) point at the warp record inside the table
+; (record layout = what GameOverSequence reloads from).
+;
+; Preserves X and Y (the caller needs X = actor slot for the next COP).
 
-wmcEnter_Itory {
-    COP [QueueMapChange] ( #15, #$02D8, #$02B0, #00, #$3500 )
-    COP [Die]
-}
+WalkableEnterLocation {
+    PHX
+    PHY
+    REP #$20
 
-wmcEnter_IncaRuins {
-    COP [QueueMapChange] ( #1C, #$0068, #$01A0, #80, #$2200 )
-    COP [Die]
-}
+    JSR $&LocationIndexToOffset
+    TXA
+    CLC
+    ADC #$LOCATION_WARP_OFFSET
+    TAX                           ; X = offset of the warp record
+    TAY                           ; Y = same, kept for the save pointer
 
-wmcEnter_Freejia {
-    COP [QueueMapChange] ( #32, #$0130, #$0350, #00, #$4500 )
-    COP [Die]
-}
+    LDA $@WalkableMapLocationTable, X
+    AND #$00FF
+    STA $sceneNext                ; +0 scene byte
 
-wmcEnter_DiamondMine {
-    COP [QueueMapChange] ( #3E, #$00A8, #$03D0, #80, #$4200 )
-    COP [Die]
-}
+    INX
+    LDA $@WalkableMapLocationTable, X
+    STA $warpDestX                ; +1 spawn X
 
-wmcEnter_AngelVillage {
-    COP [QueueMapChange] ( #69, #$02A0, #$00C0, #00, #$1300 )
-    COP [Die]
-}
+    INX
+    INX
+    LDA $@WalkableMapLocationTable, X
+    STA $warpDestY                ; +3 spawn Y
 
-wmcEnter_Watermia {
-    COP [QueueMapChange] ( #78, #$0278, #$0390, #00, #$4500 )
-    COP [Die]
-}
+    INX
+    INX
+    LDA $@WalkableMapLocationTable, X
+    AND #$00FF
+    STA $warpFacing               ; +5 dirAndSave
 
-wmcEnter_GreatWall {
-    COP [QueueMapChange] ( #82, #$0020, #$0090, #87, #$1800 )
-    COP [Die]
-}
+    INX
+    LDA $@WalkableMapLocationTable, X
+    STA $warpScrollParams         ; +6 camBounds
 
-wmcEnter_Euro {
-    COP [QueueMapChange] ( #91, #$03D0, #$0430, #06, #$5400 )
-    COP [Die]
-}
+    LDA $warpFacing
+    BIT #$0080
+    BEQ +EnterDone
 
-wmcEnter_MountainTemple {
-    COP [QueueMapChange] ( #A0, #$02C8, #$01B0, #86, #$2300 )
-    COP [Die]
-}
+    ; Bit 7: this entry is the new revive / save point
+    AND #$FF7F
+    STA $warpFacing
+    TYA
+    CLC
+    ADC #$&WalkableMapLocationTable
+    STA $sceneSaveData
+    STA $reviveWarpPtr
+    SEP #$20
+    LDA #$^WalkableMapLocationTable
+    STA $sceneSaveDataBank
+    STA $reviveWarpBank
+    REP #$20
 
-wmcEnter_NativeVillage {
-    COP [QueueMapChange] ( #AC, #$01C0, #$01D0, #06, #$2200 )
-    COP [Die]
-}
-
-wmcEnter_AngkorWat {
-    COP [QueueMapChange] ( #B0, #$01F8, #$04C0, #80, #$5400 )
-    COP [Die]
-}
-
-wmcEnter_DaoVillage {
-    COP [QueueMapChange] ( #C3, #$0010, #$00E0, #07, #$2300 )
-    COP [Die]
-}
-
-wmcEnter_Pyramid {
-    COP [QueueMapChange] ( #CC, #$0010, #$00D0, #87, #$4400 )
-    COP [Die]
-}
-
-wmcEnter_MoonTribeCamp {
-    COP [QueueMapChange] ( #1A, #$0150, #$01A0, #00, #$2200 )
-    COP [Die]
-}
-
-wmcEnter_DiamondCoast {
-    COP [QueueMapChange] ( #30, #$0148, #$0040, #03, #$2300 )
-    COP [Die]
-}
-
-wmcEnter_NeilsCottage {
-    COP [QueueMapChange] ( #49, #$0050, #$00D0, #00, #$1100 )
-    COP [Die]
-}
-
-wmcEnter_NazcaPlain {
-    COP [QueueMapChange] ( #4B, #$0120, #$0080, #00, #$4400 )
-    COP [Die]
-}
-
-wmcEnter_OverBabel {
-    COP [QueueMapChange] ( #DC, #$0000, #$0000, #00, #$1100 )
-    COP [Die]
-}
-
-wmcEnter_BabelTower {
-    COP [QueueMapChange] ( #DE, #$0078, #$00C0, #00, #$1100 )
-    COP [Die]
++EnterDone:
+    PLY
+    PLX
+    RTL
 }

@@ -44,7 +44,7 @@ dialogstring_05D819! `[TPL:16][TPL:D]Thank you very much. I was[N]buried alive i
 -----------------------------------------------
 dialogstring_08EBB2! `Dark [NAM:10]`
 
-dialogstring_08E1EE! `[PRT:@dialogstring_08DE96]Enemies that thy sword[N]cannot reach can be[N]defeated with [NAM:11]'s[N]power, Dark [NAM:10].[FIN]If thou defeat all[N]enemies, the road can[N]always be opened.[FIN][RET]`
+dialogstring_08E1EE! `[PRT:@dialogstring_08DE96]Enemies that thy sword[N]cannot reach can be[N]defeated with [NAM:11]'s[N]power, Dark [NAM:10].[FIN]If thou defeat all[N]enemies, the road can[N]always be opened.[FIN]`
 
 dialogstring_08ED6D! `Dark [NAM:10] is a Power of[N]Darkness that is only[N]usable by [NAM:11], the[N]Warrior of Darkness.[FIN]By shooting aura power,[N]thou canst incinerate[N]enemies that are far from[N]thee.[FIN]Thou canst charge up with[N]the attack button…`
 

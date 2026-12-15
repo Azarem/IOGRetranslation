@@ -29,7 +29,7 @@ dialogstring_039935! `[TPL:E]Poured the mushroom's[N]droplets at the place[N]whe
 -------------------------------------
 ?INCLUDE 'sE6_gaia'
 -------------------------------------
-dialogstring_08E4A4! `[PRT:@dialogstring_08DE96]Thou canst make planks of[N]aura revolve around thee[N]by using [NAM:11]'s power,[N]Aura Barrier.[FIN]The enemies in the[N]mountain's holy grounds[N]are strong.[FIN]It should be significantly[N]easier to fight using this[N]power.[FIN][RET]`
+dialogstring_08E4A4! `[PRT:@dialogstring_08DE96]Thou canst make planks of[N]aura revolve around thee[N]by using [NAM:11]'s power,[N]Aura Barrier.[FIN]The enemies in the[N]mountain's holy grounds[N]are strong.[FIN]It should be significantly[N]easier to fight using this[N]power.[FIN]`
 
 ;It seems you can now use the Power of Darkness, Aura Barrier!
 

@@ -34,9 +34,9 @@ dialogstring_05D819! `[TPL:16][TPL:C]Muito obrigado![FIN][TPL:D]Eu fui soterrado
 -----------------------------------------------
 dialogstring_08EBB2! `ORBE SOMBRIA`
 
-dialogstring_08E1EE! `[PRT:@dialogstring_08DE96][CLD][TPL:F]O poder de Freedan, Orbe[N]Sombrio, pode derrotar[N]inimigos além do alcance[N]da espada.[FIN][CLD][TPL:D]Derrote todos os inimigos[N]e o caminho se abrirá.[FIN][RET]`
+dialogstring_08E1EE! `[PRT:@dialogstring_08DE96][TPL:F]O poder de Freedan, Orbe[N]Sombrio, pode derrotar[N]inimigos além do alcance[N]da espada.[FIN][CLD][TPL:17][TPL:D]Derrote todos os inimigos[N]e o caminho se abrirá.[FIN]`
 
-dialogstring_08ED6D! `[CLD][TPL:E]O Orbe Sombrio é um poder[N]que só o guerreiro Freedan[N]pode usar.[FIN][TPL:F]Ao disparar a esfera[N]flamejante, você pode[N]incinerar inimigos[N]distantes.[FIN]Segure o botão de ataque[N]para acumular energia e[N]solte-o para disparar o[N]Orbe Sombrio.`
+dialogstring_08ED6D! `O Orbe Sombrio é um poder[N]que só o guerreiro Freedan[N]pode usar.[FIN][TPL:F]Ao disparar a esfera[N]flamejante, você pode[N]incinerar inimigos[N]distantes.[FIN]Segure o botão de ataque[N]para acumular energia e[N]solte-o para disparar o[N]Orbe Sombrio.`
 
 dialogstring_0AA811! `[TPL:16][TPL:D]Tem mais gente forçada a[N]trabalhar fundo na Mina.[FIN]Use essa chave[N]para salvá-los.[END]`
 

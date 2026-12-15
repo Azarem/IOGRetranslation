@@ -51,7 +51,7 @@ dialogstring_04DC5E! `[TPL:16][TPL:F]Não preciso da ajuda de[N]ninguém. Vou sa
 -----------------------------
 ?INCLUDE 'sE6_gaia'
 -----------------------------
-dialogstring_08DE96! `[TPL:C][TPL:D]Eu sou Gaia, a fonte da[N]vida.[FIN][CLD][TPL:C][TPL:C]Dar-te-ei um conselho.[FIN]`
+dialogstring_08DE96! `[TPL:17][TPL:D]Eu sou Gaia, a fonte da[N]vida.[FIN][CLD][TPL:17][TPL:C]Dar-te-ei um conselho.[FIN]`
 
 dialogstring_08DED3! `[TPL:C][TPL:F]Ao derrotar todos os[N]inimigos em determinada[N]área, uma Joia que amplia[N]teus atributos aparecerá.[FIN][CLD][TPL:C][TPL:D]Com ela, tu ficarás mais[N]forte.[FIN][TPL:E]Aperte Start para revelar[N]o paradeiro dos teus[N]inimigos.[FIN]Use isto para rastreá-los[N]e derrote-os todos, sem[N]deixar nenhum para trás.[FIN]`
 
@@ -117,7 +117,7 @@ dialogstring_09BD92! `[PAU:1E][TPL:2][TPL:D]Uhul![N]A porta se abriu![FIN][CLD][
 
 dialogstring_08DE4D! `[TPL:C][TPL:D]Parece que está ferido.[N]Fecha teus olhos…[FIN]`
 
-dialogstring_08E98A! `[TPL:C][TPL:D]Eu sou Gaia, a fonte da[N]vida.[FIN][CLD][TPL:C][TPL:E]Tua forma é meramente[N]temporária. Fique diante[N]da estátua ao meu lado.[FIN]`
+dialogstring_08E98A! `[PRT:@dialogstring_08DE96][TPL:E]Tua forma é meramente[N]temporária. Fique diante[N]da estátua ao meu lado.[FIN]`
 
 dialogstring_08F157! `[SFX:10][TPL:D]Uma voz ecoou na mente de[N][NAM:0].[FIN][TPL:7][TPL:D][NAM:0], há tempos espero por[N]este momento.[FIN][CLD][TPL:7][TPL:E]Meu nome é [NAM:11], aquele[N]que perdura através do[N]tempo.[FIN][CLD][TPL:7][TPL:D]De agora em diante, eu o[N]ajudarei na sua jornada.[FIN]Com o tempo, você[N]compreenderá quem eu sou…[FIN][CLD][SFX:10][TPL:E]Pouco a pouco, a[N]consciência de [NAM:0][N]se esvaneceu…[END]`
 
