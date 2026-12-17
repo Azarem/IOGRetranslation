@@ -34,6 +34,10 @@ name_dictionary_en [
     &name_meal2_en        ;18
     &name_meal3_en        ;19
     &name_meal4_en        ;1A
+    &name_nickname_en     ;1B
+    &name_his_en          ;1C
+    &name_he_en           ;1D
+    &name_jackal2_en      ;1E
 ]
 
 name_will_en          `Will`
@@ -63,6 +67,10 @@ name_meal1_en         `, licorice and`
 name_meal2_en         `mouse fritters`
 name_meal3_en         `snail`
 name_meal4_en         `marsupial`
+name_nickname_en      `Old Snorehead`
+name_his_en           `His`
+name_he_en            `He`
+name_jackal2_en       `black-backed jackal`
 
 ---------------------------------------------
 
@@ -94,6 +102,10 @@ name_dictionary_jp [
     &name_meal2_jp        ;18
     &name_meal3_jp        ;19
     &name_meal4_jp        ;1A
+    &name_nickname_jp     ;1B
+    &name_her_jp          ;1C
+    &name_she_jp          ;1D
+    &name_jackal2_jp      ;1E
 ]
 
 name_will_jp          `Tim`
@@ -123,6 +135,10 @@ name_meal1_jp         `was miso`
 name_meal2_jp         `sashimi curry`
 name_meal3_jp         `meat`
 name_meal4_jp         `apple`
+name_nickname_jp      `Snot Bubble`
+name_her_jp           `Her`
+name_she_jp           `She`
+name_jackal2_jp     `black leopard`
 
 ---------------------------------------------
 
@@ -136,7 +152,6 @@ name_dictionary_command {
     TAY 
 
     LDA $0B24
-    AND #$0001
     BNE do_en_name
 
   do_jp_name:
@@ -178,7 +193,7 @@ dialogstring_0BF538! `[DLG:6,8][SIZ:A,8][SKP:2]Change Options[N]End Changes[N]Na
 
 dialogstring_0BF5AD! `[DLG:6,8][SIZ:A,8]Arrangement  OK?[N]Start Journey[N]Names[N]Button Type[N][SKP:5]   :Attack/Talk[N][SKP:5]   :Item/Cancel[N][SKP:5]   :Item Menu[N][SKP:5]   :Sprint`
 
-dialogstring_0BF625! `[DLG:D,C][SFX:0][ADR:&diary_sound_value_table,D90]`
+dialogstring_0BF625! `[DLG:D,C][SFX:0][ADR:&table_0BF667,D90]`
 
 dialogstring_0BF66B! `Japanese`
 
@@ -198,7 +213,7 @@ ApplySoundAndRemap! {
     LDA #$91
     STA $APUIO0
     REP #$20
-    BRA ApplySoundAndRemap_ButtonTypeSelect
+    BRA loc_0BE695
 }
 
 ----------------------------------------------
@@ -225,7 +240,6 @@ loc_02A1A7! {
     PHY
 
     LDA $0B24
-    AND #$01
     BNE do_en_size
 
     LDA #$^name_dictionary_jp
