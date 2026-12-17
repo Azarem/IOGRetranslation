@@ -20,20 +20,24 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: '22'
-          cache: npm
-          cache-dependency-path: |
-            package-lock.json
-            site/package-lock.json
+
+      # No lockfiles are committed, so cache the npm download cache keyed on package.json instead.
+      - uses: actions/cache@v4
+        with:
+          path: ~/.npm
+          key: npm-${{ runner.os }}-${{ hashFiles('package.json', 'site/package.json') }}
+          restore-keys: |
+            npm-${{ runner.os }}-
 
       - name: Generate static ROM package
         run: |
-          npm ci
+          npm install
           node scripts/generate-package.ts
 
       - name: Build site
         working-directory: site
         run: |
-          npm ci
+          npm install
           npm run build
 
       - uses: actions/upload-pages-artifact@v3
