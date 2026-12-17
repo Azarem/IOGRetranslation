@@ -303,35 +303,4 @@ code_08A5FA! {
     RTL
 }
 
-; =============================================================================
-; Tower of Babel Entry Switch — flag $02F0 (Babel visited)
-; =============================================================================
-; The walkable map has two overlapping Babel regions (WalkableMapLocationTable
-; entries 19 and 20, same map position):
-;   Over Babel   (scene $DC, plane jump)    enabled while flag $02F0 is CLEAR
-;   Tower of Babel (scene $DE, tower gate)  enabled once flag $02F0 is SET
-; The first visit therefore plays the plane descent; every later visit enters
-; the tower directly. $02F0 lies in the persistent world-event range
-; ($0200-$02FF, saved, never cleared by a scene change, ClearAllWramFlags or
-; game over) and has no reader or writer in the original game.
-;
-; Either scene sets it: the descent (Neil's farewell dialog actor) and the
-; tower (Olman's interaction handler). Both keep their original scene flag $01
-; handshake. Dialog strings are untouched, so the translation patches still
-; apply.
-
-code_0981E5! {
-    COP [PrintDialogString] ( &dialogstring_0981F4 )
-    COP [SetFlagByte] ( #01 )
-    COP [SetFlagWord] ( #$02F0 )
-    COP [Die]
-}
-
-code_0988D2! {
-    COP [PrintDialogString] ( &dialogstring_098903 )
-    COP [SetFlagByte] ( #01 )
-    COP [SetFlagWord] ( #$02F0 )
-    RTL
-}
-
 wmcAirplaneReadyMsg `[TPL:B]The airplane has been[N]repaired. Neil will fly[N]you anywhere from the[N]World Map![END]`

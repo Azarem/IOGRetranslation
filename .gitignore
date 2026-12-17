@@ -7,3 +7,6 @@ rebuilt
 
 # Generated static ROM package (regenerated at build time)
 site/public/data/
+
+# Lockfiles are not published; CI runs npm install
+package-lock.json

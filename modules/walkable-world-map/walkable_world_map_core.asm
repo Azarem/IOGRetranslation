@@ -209,9 +209,9 @@ WalkableMapLocationTable [
   ; 18 Nazca Plain
   #$0306  #$0294  #$0000  #4B  #$0120  #$0080  #00  #$4400
   ; 19 Over Babel — first visit: enabled while flag $02F0 (Babel visited) is CLEAR
-  #$0205  #$0204  #$02F0  #DC  #$0000  #$0000  #00  #$1100
+  #$0205  #$0204  #$00D4  #DC  #$0000  #$0000  #00  #$1100
   ; 20 Tower of Babel — later visits: enabled once flag $02F0 is SET
-  #$0205  #$0204  #$82F0  #DE  #$0078  #$00C0  #00  #$1100
+  #$0205  #$0204  #$80D4  #DE  #$0078  #$00C0  #00  #$1100
 ]
 
 ; =============================================================================
