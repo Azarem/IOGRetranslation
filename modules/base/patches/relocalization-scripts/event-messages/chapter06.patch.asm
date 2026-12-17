@@ -150,11 +150,11 @@ dialogstring_08EB68!\
 `[TPL:E][DLY:5]\
 Became able to use the[N]\
 Power of Darkness,[N]\
-[ADR:&table_08EB8F,AAC]![PAU:50][FIN]`
+[ADR:&AbilityNameTable,AAC]![PAU:50][FIN]`
 
 dialogstring_08EB85!\
 `[TPL:17][TPL:F][DLY:2]\
-[ADR:&table_08EBD3,AAC][END]`
+[ADR:&AbilityDescriptionTable,AAC][END]`
 
 dialogstring_08EBDF!\
 `The Psycho Dash is a power[N]\

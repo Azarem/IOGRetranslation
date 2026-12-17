@@ -69,43 +69,43 @@ consolestring_01E7DD! | [PTR:@item_name_table_freedan,B24]|
 
 
 // ITEM GET STRINGS
-dialogstring_01FE29! ` `
-dialogstring_01FE2B! ` `
-dialogstring_01FE2D! ` `
-dialogstring_01FE7D! `You found the Tearpot!`
-dialogstring_01FE90! `It's the Mushroom Drops!`
-dialogstring_01FEA6! ` `
-dialogstring_01FEA8! `Found a [NAM:D] [NAM:E]!`
-dialogstring_01FEBC! `Mystic Statue`
-dialogstring_01FEC6! `Mystic Statue`
-dialogstring_01FED0! `Mystic Statue`
-dialogstring_01FEDA! `Mystic Statue`
-dialogstring_01FEE4! `Mystic Statue`
-dialogstring_01FEEE! `Mystic Statue`
-dialogstring_01FEF8! `Mystic Statue`
+item_pickup_text_0B! ` `
+item_pickup_text_0C! ` `
+item_pickup_text_0D! ` `
+item_pickup_text_15! `You found the Tearpot!`
+item_pickup_text_1A! `It's the Mushroom Drops!`
+item_pickup_text_1B! ` `
+item_pickup_text_38! `Found a [NAM:D] [NAM:E]!`
+item_pickup_text_39! `Mystic Statue`
+item_pickup_text_3A! `Mystic Statue`
+item_pickup_text_3B! `Mystic Statue`
+item_pickup_text_3C! `Mystic Statue`
+item_pickup_text_3D! `Mystic Statue`
+item_pickup_text_3E! `Mystic Statue`
+item_pickup_text_3F! `Mystic Statue`
 
 
 ---------------------------------------
-dialogstring_01FF02!\
+dialog_item_full!\
 `[SFX:10][DLY:0]\
-[ADR:&item_get_dialog_table,DB8][FIN]\
+[ADR:&item_pickup_text_table,DB8][FIN]\
 \
 [CLD][TPL:C][SFX:10][DLY:0]\
 But your inventory's full![END]`
 
-dialogstring_01FF1F!\
+dialog_item_found!\
 `[SFX:10][DLY:0]\
-[ADR:&item_get_dialog_table,DB8][END]`
+[ADR:&item_pickup_text_table,DB8][END]`
 
-dialogstring_01FF2D!\
+dialog_item_chest!\
 `[SFX:10][DLY:0]\
-[ADR:&item_get_dialog_table,DB8][END]`
+[ADR:&item_pickup_text_table,DB8][END]`
 
-dialogstring_01FF36!\
+dialog_chest_empty!\
 `[TPL:C][SFX:10][DLY:0]\
 The chest is empty![END]`
 
-dialogstring_01FF48!\
+dialog_chest_locked!\
 `[TPL:C][SFX:10][DLY:0]\
 The chest is sealed.[END]`
 
@@ -185,16 +185,16 @@ dialogstring_00C993! `[TPL:D]Your inventory is full.[N]You can't carry more.[END
 ---------------
 // 00 - NONE 
     // 'consolestring_01DB3F' = Item Name Cond. ('system_strings\item_name_table')
-    // 'consolestring_01DE9E' = Item Name Equip ('system_strings\item_menu_table')
-    // 'consolestring_01E184' = Item Description ('system_strings\item_table_separator')
-    // 'dialogstring_01FDA4' = Item Get ('item_get_dialog_table') [unused]
+    // 'consolestring_01DE9E' = Item Name Equip ('system_strings\item_name_line_table')
+    // 'consolestring_01E184' = Item Description ('system_strings\non_discardable_item_bits')
+    // 'item_pickup_text_00' = Item Get ('item_pickup_text_table') [unused]
     // 'dialogstring_0384C4' = Item Use ('item_use_system')
 ---------------
 consolestring_01DB3F! ||
 consolestring_01DE9E! ||
 consolestring_01E184! |Nothing|
 
-dialogstring_01FDA4!\
+item_pickup_text_00!\
 `[TPL:C]\
 You get nothing![END]`
 
@@ -205,21 +205,21 @@ You're not equipped…[END]`
 --------------------
 // 01 - RED JEWEL
     // 'consolestring_01DB40' = Item Name Cond. ('system_strings\item_name_table')
-    // 'consolestring_01DE9F' = Item Name Equip ('system_strings\item_menu_table')
-    // 'consolestring_01E18C' = Item Description ('system_strings\item_table_separator')
-    // 'dialogstring_00C6A6' = Item Get ('hidden_red_jewel')
-    // 'dialogstring_01FDA7' = Item Get ('item_get_dialog_table')
+    // 'consolestring_01DE9F' = Item Name Equip ('system_strings\item_name_line_table')
+    // 'consolestring_01E18C' = Item Description ('system_strings\non_discardable_item_bits')
+    // 'HiddenRedJewelFoundString' = Item Get ('hidden_red_jewel')
+    // 'item_pickup_text_01' = Item Get ('item_pickup_text_table')
     // 'dialogstring_038517' = Item Use ('item_use_system')
 --------------------
 consolestring_01DB40! |Red Jewel|
 consolestring_01DE9F! |Red Jewel|
 consolestring_01E18C! |[DBL]Trade for goods[DBL]in town.|
 
-dialogstring_00C6A6!\
+HiddenRedJewelFoundString!\
 `[SFX:10][DLY:0][TPL:C]\
 You found a Red Jewel![END]`
 
-dialogstring_01FDA7!\
+item_pickup_text_01!\
 `[TPL:C]\
 You found a Red Jewel!`
 
@@ -235,9 +235,9 @@ the jewel merchant![END]`
 ---------------------
 // 02 - PRISON KEY
     // 'consolestring_01DB4B' = Item Name Cond. ('system_strings\item_name_table')
-    // 'consolestring_01DEAA' = Item Name Equip ('system_strings\item_menu_table')
-    // 'consolestring_01E1A6' = Item Description ('system_strings\item_table_separator')
-    // 'dialogstring_01FDBB' = Item Get ('item_get_dialog_table') [not used; see 'dialogstring_04D5F4']
+    // 'consolestring_01DEAA' = Item Name Equip ('system_strings\item_name_line_table')
+    // 'consolestring_01E1A6' = Item Description ('system_strings\non_discardable_item_bits')
+    // 'item_pickup_text_02' = Item Get ('item_pickup_text_table') [not used; see 'dialogstring_04D5F4']
     // 'dialogstring_03861F' = Item Use Success ('item_use_system')
     // 'dialogstring_03865D' = Item Use Failure ('item_use_system')
     // 'dialogstring_038680' = Item Use Failure ('item_use_system')
@@ -247,7 +247,7 @@ consolestring_01DB4B! |Prison Key|
 consolestring_01DEAA! |Prison Key|
 consolestring_01E1A6! |[DBL]Edward Castle[DBL]prison key.|
 
-dialogstring_01FDBB!\
+item_pickup_text_02!\
 `[TPL:C]\
 Received the Prison Key!`
 
@@ -268,9 +268,9 @@ The door is already open.[END]`
 -------------------------
 // 03 - INCAN STATUE A
     // 'consolestring_01DB51' = Item Name Cond. ('system_strings\item_name_table')
-    // 'consolestring_01DEB0' = Item Name Equip ('system_strings\item_menu_table')
-    // 'consolestring_01E1BC' = Item Description ('system_strings\item_table_separator')
-    // 'dialogstring_01FDC2' = Item Get ('item_get_dialog_table') [not used; see 'dialogstring_04D38D']
+    // 'consolestring_01DEB0' = Item Name Equip ('system_strings\item_name_line_table')
+    // 'consolestring_01E1BC' = Item Description ('system_strings\non_discardable_item_bits')
+    // 'item_pickup_text_03' = Item Get ('item_pickup_text_table') [not used; see 'dialogstring_04D38D']
     // 'dialogstring_0386BE' = Item Use Success ('item_use_system')
     // 'dialogstring_03870A' = Item Use Hint ('item_use_system')
     // 'dialogstring_038746' = Item Use Hint ('item_use_system')
@@ -282,7 +282,7 @@ consolestring_01DB51! |Incan[N] Statue A|
 consolestring_01DEB0! |Incan Statue A|
 consolestring_01E1BC! |[DBL]Statue modeled[DBL]after an Incan[DBL]god.|
 
-dialogstring_01FDC2!\
+item_pickup_text_03!\
 `[TPL:D]\
 You've found[N]\
 Incan Statue A.[END]`
@@ -313,9 +313,9 @@ shape of the statue.[END]`
 -------------------------
 // 04 - INCAN STATUE B
     // 'consolestring_01DB5C' = Item Name Cond. ('system_strings\item_name_table')
-    // 'consolestring_01DEB6' = Item Name Equip ('system_strings\item_menu_table')
-    // 'consolestring_01E1D5' = Item Description ('system_strings\item_table_separator')
-    // 'dialogstring_01FDCD' = Item Get ('item_get_dialog_table') [not used; see 'dialogstring_04FAF9']
+    // 'consolestring_01DEB6' = Item Name Equip ('system_strings\item_name_line_table')
+    // 'consolestring_01E1D5' = Item Description ('system_strings\non_discardable_item_bits')
+    // 'item_pickup_text_04' = Item Get ('item_pickup_text_table') [not used; see 'dialogstring_04FAF9']
     // 'dialogstring_0387D4' = Item Use Success ('item_use_system')
     // 'dialogstring_04FAF9' = Event Get (Chapter 07 / 'it1B_inca_statue_b') [chapter07.patch.asm]
     // 'dialogstring_04FB16' = Event Full (Chapter 07 / 'it1B_inca_statue_b') [chapter07.patch.asm]
@@ -324,7 +324,7 @@ consolestring_01DB5C! |Incan[N] Statue B|
 consolestring_01DEB6! |Incan Statue B|
 consolestring_01E1D5! |[DBL]Statue modeled[DBL]after an Incan[DBL]god.|
 
-dialogstring_01FDCD!\
+item_pickup_text_04!\
 `[TPL:D]\
 You've found[N]\
 Incan Statue B.[END]`
@@ -342,7 +342,7 @@ consolestring_01DB68! |Incan[N] Melody|
 consolestring_01DEBC! |Incan Melody|
 consolestring_01E1EE! |[DBL]Told by father[DBL]to go to Incas[DBL]with melody.|
 
-dialogstring_01FDD8!\
+item_pickup_text_05!\
 `Incan Melody`
 
 dialogstring_038836!\
@@ -364,9 +364,9 @@ dialogstring_03887A!\
 -------------------------
 // 06 - MEDICINAL HERB
     // 'consolestring_01DB78' = Item Name Cond. ('system_strings\item_name_table')
-    // 'consolestring_01DEC5' = Item Name Equip ('system_strings\item_menu_table')
-    // 'consolestring_01E21A' = Item Description ('system_strings\item_table_separator')
-    // 'dialogstring_01FDE1' = Item Get ('item_get_dialog_table')
+    // 'consolestring_01DEC5' = Item Name Equip ('system_strings\item_name_line_table')
+    // 'consolestring_01E21A' = Item Description ('system_strings\non_discardable_item_bits')
+    // 'item_pickup_text_06' = Item Get ('item_pickup_text_table')
     // 'dialogstring_0388AD' = Item Use Choice ('item_use_system')
     // 'dialogstring_0388CA' = Item Use "No" ('item_use_system')
     // 'dialogstring_0388E9' = Item Use "Yes" ('item_use_system')
@@ -375,7 +375,7 @@ consolestring_01DB78! |Medicinal[N] Herb|
 consolestring_01DEC5! |Medicinal Herb|
 consolestring_01E21A! |[DBL]Can restore[DBL]stamina (HP).|
 
-dialogstring_01FDE1!\
+item_pickup_text_06!\
 `[TPL:C]\
 Found a Medicinal Herb![END]`
 
@@ -401,7 +401,7 @@ Eating the Medicinal Herb,[N]\
     // consolestring_01DB81 = 
     // consolestring_01DECE = 
     // consolestring_01E227 = 
-    // dialogstring_01FDF1 = 
+    // item_pickup_text_07 = 
     // dialogstring_03893E = 
     // dialogstring_03897C = 
 ----------------------------
@@ -409,7 +409,7 @@ consolestring_01DB81! |Diamond[N] Block|
 consolestring_01DECE! |Diamond Block|
 consolestring_01E227! |[DBL]Diamond-shaped[DBL]block.|
 
-dialogstring_01FDF1! `[TPL:D][DLY:4]You found the[N]diamond-shaped block!`
+item_pickup_text_07! `[TPL:D][DLY:4]You found the[N]diamond-shaped block!`
 
 dialogstring_03893E!\
 `[TPL:E]There doesn't seem to be a[N]\
@@ -425,7 +425,7 @@ block in the indentation![END]`
     // consolestring_01DB8C
     // consolestring_01DED9
     // consolestring_01E23F
-    // dialogstring_01FE12
+    // item_pickup_text_08
     // dialogstring_0389FF
     // dialogstring_038A2B
     // dialogstring_038A46
@@ -436,7 +436,7 @@ consolestring_01DB8C! |Wind [N] Melody|
 consolestring_01DED9! |Wind Melody|
 consolestring_01E23F! |[DBL]Melody played by[DBL]the Incan Wind.|
 
-dialogstring_01FE12! `Wind Melody`
+item_pickup_text_08! `Wind Melody`
 
 dialogstring_0389FF!\
 `[TPL:E]Play the Flute?[N]\
@@ -471,7 +471,7 @@ consolestring_01DB9B! |[PTR:@item_name_table_lola,B24]'s[N] Melody|
 consolestring_01DEE6! |[PTR:@item_name_table_lola,B24]'s Melody|
 consolestring_01E25E! |[DBL]Melody learned[DBL]from [PTR:@item_name_table_lola,B24].|
 
-dialogstring_01FE17! `Lola's Melody`
+item_pickup_text_09! `Lola's Melody`
 
 dialogstring_038B76!\
 `[TPL:C]You don't have the flute…[END]`
@@ -508,7 +508,7 @@ consolestring_01DBAC! |Bone-in[N] Meat|
 consolestring_01DEF5! |Bone-in Meat|
 consolestring_01E276! |[DBL]Roast found in[DBL]Edward Castle[DBL]basement.|
 
-dialogstring_01FE1C! `Large Roast`
+item_pickup_text_0A! `Large Roast`
 
 dialogstring_038D85!\
 `[TPL:D]He bit off some[N]\
@@ -581,7 +581,7 @@ consolestring_01DBD8! |Crystal[N] Ball|
 consolestring_01DF1F! |Crystal Ball|
 consolestring_01E2F5! |[DBL]An object made of[DBL]crystal. Interacts[DBL]with crystal tiles.|
 
-dialogstring_01FE2F! `[TPL:D]You found[N]the Crystal Ball!`
+item_pickup_text_0E! `[TPL:D]You found[N]the Crystal Ball!`
 
 dialogstring_039057!\
 `[TPL:E]He raises the [N]\
@@ -604,7 +604,7 @@ consolestring_01DBE7! |Lift Key|
 consolestring_01DF2C! |Lift Key|
 consolestring_01E30E! |[DBL]Key for entering[DBL]the lift platform[DBL]in Diamond Mines.|
 
-dialogstring_01FE45! ` `
+item_pickup_text_0F! ` `
 
 dialogstring_0390F2!\
 `[TPL:D]He tries using [N]\
@@ -623,7 +623,7 @@ consolestring_01DBF8! |Palace[N] Key|
 consolestring_01DF3B! |Palace Key|
 consolestring_01E324! |[DBL]Opens passageway[DBL]to the continent[DBL]of Mu.|
 
-dialogstring_01FE47! `Palace Key`
+item_pickup_text_10! `Palace Key`
 
 dialogstring_039179!\
 `He tries using the key [N]\
@@ -646,7 +646,7 @@ consolestring_01DC05! |Purify[N] Stone|
 consolestring_01DF46! |Purification Stone|
 consolestring_01E337! |[DBL]A rock that can[DBL]purify fountain of[DBL]blood in palace.|
 
-dialogstring_01FE52! ` `
+item_pickup_text_11! ` `
 
 dialogstring_039244!\
 `He raises the [N]\
@@ -665,7 +665,7 @@ the spring. [END]`
 consolestring_01DF53! |Prayer Statue|
 consolestring_01E355! |[DBL]A statue brimming[DBL]with the prayers[DBL]of Mu's people.|
 
-dialogstring_01FE54! ` `
+item_pickup_text_12! ` `
 
 dialogstring_0392DE!\
 `He raises the [N]\
@@ -684,7 +684,7 @@ consolestring_01DC20! |[PTR:@item_name_table_rama,B24]'s[N] Statue|
 consolestring_01DF5D! |[PTR:@item_name_table_rama,B24]'s Statue|
 consolestring_01E377! |[DBL]Releases [PTR:@item_name_table_rama,B24]'s[DBL]imprisonment in[DBL]stone form.|
 
-dialogstring_01FE56! `You found [NAM:14]'s Statue!`
+item_pickup_text_13! `You found [NAM:14]'s Statue!`
 
 dialogstring_039370!\
 `He raises the [N]\
@@ -698,7 +698,7 @@ dialogstring_03939F!\
 -----------------------------
 // 14 - MAGIC POWDER
 -----------------------------
-dialogstring_01FE6B! `You found Magic Dust!`
+item_pickup_text_14! `You found Magic Dust!`
 
 consolestring_01DC2E! |Magic[N] Powder|
 consolestring_01DF69! |Magic Powder|
@@ -812,7 +812,7 @@ consolestring_01DC73! |Tearpot|
 consolestring_01DFA7! |Tearpot|
 consolestring_01E43A! |[DBL]Jar said to be[DBL]filled with the[DBL]tears of the gods.|
 
-dialogstring_01FE7D! `You found the Tearpot!`
+item_pickup_text_15! `You found the Tearpot!`
 
 dialogstring_039861!\
 `He tries using [N]\
@@ -831,7 +831,7 @@ consolestring_01DC7C! |Mushroom[N] Drops|
 consolestring_01DFB0! |Mushroom Drops|
 consolestring_01E452! |[DBL]Sprinkle on stalk[DBL]ends to revive a[DBL]portion of vines.|
 
-dialogstring_01FE90! `It's the Mushroom Drops!`
+item_pickup_text_1A! `It's the Mushroom Drops!`
 
 dialogstring_0398FC!\
 `He tries using the water[N]\
@@ -851,7 +851,7 @@ consolestring_01DC8C! |Bag of[N] Gold|
 consolestring_01DFBE! |Bag of Gold|
 consolestring_01E472! |[DBL]Prize from[DBL]Russian Glass.|
 
-dialogstring_01FEA6! ` `
+item_pickup_text_1B! ` `
 
 dialogstring_039961!\
 `It's the prize money[N]\
