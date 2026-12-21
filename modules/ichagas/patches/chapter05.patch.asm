@@ -61,6 +61,11 @@ dialogstring_08DED3! `[TPL:C][TPL:F]Ao derrotar todos os[N]inimigos em determina
 dialogstring_04DCBD! `[TPL:0][TPL:C][NAM:0]: Entendi…[FIN][TPL:E]Se eu derrotar todos os[N]inimigos de uma área, uma[N]joia dessa vai aparecer…[END]`
 
 -----------------------------
+?INCLUDE 'ec0E_statue'
+-----------------------------
+dialogstring_0A8858! `[TPL:0][TPL:E]Essa estátua tem o mesmo[N]formato que a da caverna[N]à beira mar…[END]`
+
+-----------------------------
 ?INCLUDE 'ec0E_lily'
 -----------------------------
 dialogstring_09AA02! `[TPL:2][TPL:9]Ai!! Isso dói![N]O que você tá fazendo…?![END]`
