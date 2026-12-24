@@ -10,7 +10,7 @@
     "type": "git",
     "url": "git+https://github.com/Azarem/IOGRetranslation.git"
   },
-  "license": "MIT",
+  "license": "GPL-3.0-or-later",
   "author": "GaiaLabs",
   "type": "module",
   "scripts": {
@@ -23,7 +23,7 @@
     "react": "^19.3.1",
     "react-dom": "^19.3.1",
     "vite": "8.4.2",
-    "@gaialabs/core": "1.0.8",
+    "@gaialabs/core": "1.0.13",
     "@vitejs/plugin-react": "6.3.1"
   },
   "devDependencies": {

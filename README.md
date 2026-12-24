@@ -236,3 +236,9 @@ To the staff of Quintet, manga creator Moto Hagio, and sci-fi/fantasy author Mar
 Even to Robert L. Jerauld and the Enix USA staff!
 
 Sometimes, we may poke fun at the original translation, but those working in localization at the time often had insufficient resources and were working on tight deadlines. Jerauld reported in a 2014 interview with Heidi Kemps at Gaming Moe, that he "wanted the story to feel natural, the characters to resonate with people, to feel familiar." Considering the love people have shown for Illusion of Gaia, I'd say they did something right!
+
+## License
+
+Licensed under the GNU General Public License, version 3 or (at your option) any later version (`GPL-3.0-or-later`); see [LICENSE](LICENSE).
+
+Game data, and disassembly derived from the ROMs, belong to their respective rights holders and are not covered by this license.

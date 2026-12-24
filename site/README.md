@@ -105,8 +105,6 @@ site/
 The application uses the following environment variables:
 
 ```env
-VITE_SUPABASE_URL=https://adwobxutnpmjbmhdxrzx.supabase.co/rest/v1
-VITE_SUPABASE_ANON_KEY=your_supabase_anon_key
 VITE_PROJECT_NAME=Illusion of Gaia: Retranslated
 ```
 
@@ -129,7 +127,7 @@ Create a `.env` file in the `site/` directory with these variables. The Supabase
 
 ## License
 
-This project is licensed under the ISC License - see the LICENSE file for details.
+Licensed under GPL-3.0-or-later; see [LICENSE](../LICENSE).
 
 ## Acknowledgments
 
